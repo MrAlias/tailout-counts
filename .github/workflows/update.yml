@@ -1,0 +1,37 @@
+name: Weekly fish counts
+on:
+  schedule:
+    # Thursday 7:41 PM Pacific in winter, 8:41 PM in summer, ahead of the weekend.
+    - cron: '41 3 * * 5'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: counts
+jobs:
+  update:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          # The write token is handed only to the last step, not to the step that reads files from other sites.
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.13'
+      - run: |
+          pip install --require-hashes --only-binary :all: -r requirements.txt
+      # Stops here, with the old file left in place, if days go missing or old totals jump.
+      - run: python3 update.py
+      - name: Save the new counts
+        env:
+          TOKEN: ${{ github.token }}
+        run: |
+          if git diff --quiet -- passage.json; then echo 'No new counts.'; exit 0; fi
+          through=$(python3 -c "import json; print(max(p['through'] for p in json.load(open('passage.json'))['places'].values()))")
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Counts through $through" -- passage.json
+          git push "https://x-access-token:$TOKEN@github.com/$GITHUB_REPOSITORY.git" HEAD:main
