@@ -1,6 +1,6 @@
 {
  "format": 1,
- "revision": 2,
+ "revision": 3,
  "checked": "2026-12-30",
  "books": [
   {
@@ -1000,6 +1000,551 @@
        "text": "Catch and release, artificial flies and lures only. The book sets no limit on brook or brown trout in streams. Do not fish for bull trout, and release any you hook."
       }
      }
+    },
+    "sm1": {
+     "name": "Santiam River, mouth to the forks",
+     "zone": "Willamette",
+     "note": "Most steelhead here from January to April are wild winter fish, which are listed as threatened.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead all year. Wild steelhead may be kept only from July 1 to August 31, 2 a day at most. 3 adult steelhead a day in all. Bait allowed April 22 to October 31. Artificial flies and lures only the rest of the year. You need a Combined Angling Tag and a Columbia River Basin Endorsement.",
+       "periods": [
+        [
+         "01-01",
+         "06-30",
+         "Hatchery steelhead only until June 30. Release wild steelhead."
+        ],
+        [
+         "07-01",
+         "08-31",
+         "Wild steelhead may be kept until August 31, 2 a day."
+        ],
+        [
+         "09-01",
+         "12-31",
+         "Hatchery steelhead only. Release wild steelhead."
+        ]
+       ]
+      },
+      "chinook": {
+       "seasons": [
+        [
+         "01-01",
+         "08-31"
+        ],
+        [
+         "10-15",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery Chinook only, 2 adult salmon a day. Release wild Chinook. Closed September 1 to October 14. Bait allowed April 22 to October 31. Artificial flies and lures only the rest of the year. You need a Combined Angling Tag and a Columbia River Basin Endorsement."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery coho only, 2 adult salmon a day. Release unclipped coho, because the zone's rules do not let you keep wild salmon. Bait allowed April 22 to October 31. Artificial flies and lures only the rest of the year. You need a Combined Angling Tag and a Columbia River Basin Endorsement.",
+       "uncertain": "The book opens this water for coho without saying hatchery or wild, but the zone's own rule bars keeping wild salmon unless an entry allows it. This app reads that as hatchery coho only. Confirm with ODFW Corvallis, 541-757-4186, before keeping an unclipped coho."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "5 hatchery trout a day, no minimum length. Release wild trout. A rainbow over 20 inches counts as a steelhead. Bait allowed."
+      }
+     }
+    },
+    "sn1": {
+     "name": "North Santiam River, mouth to the Stayton-Scio Bridge",
+     "zone": "Willamette",
+     "note": "Most steelhead here from January to April are wild winter fish, which are listed as threatened. The Little North Santiam has its own rules, which are not loaded.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead all year. Wild steelhead may be kept only from July 1 to August 31, 2 a day at most. 3 adult steelhead a day in all. Bait allowed April 22 to October 31. Artificial flies and lures only the rest of the year. You need a Combined Angling Tag and a Columbia River Basin Endorsement.",
+       "periods": [
+        [
+         "01-01",
+         "06-30",
+         "Hatchery steelhead only until June 30. Release wild steelhead."
+        ],
+        [
+         "07-01",
+         "08-31",
+         "Wild steelhead may be kept until August 31, 2 a day."
+        ],
+        [
+         "09-01",
+         "12-31",
+         "Hatchery steelhead only. Release wild steelhead."
+        ]
+       ]
+      },
+      "chinook": {
+       "seasons": [
+        [
+         "01-01",
+         "08-31"
+        ],
+        [
+         "10-15",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery Chinook only, 2 adult salmon a day. Release wild Chinook. Closed September 1 to October 14. Bait allowed April 22 to October 31. Artificial flies and lures only the rest of the year. You need a Combined Angling Tag and a Columbia River Basin Endorsement."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery coho only, 2 adult salmon a day. Release unclipped coho, because the zone's rules do not let you keep wild salmon. Bait allowed April 22 to October 31. Artificial flies and lures only the rest of the year. You need a Combined Angling Tag and a Columbia River Basin Endorsement.",
+       "uncertain": "The book opens this water for coho without saying hatchery or wild, but the zone's own rule bars keeping wild salmon unless an entry allows it. This app reads that as hatchery coho only. Confirm with ODFW Corvallis, 541-757-4186, before keeping an unclipped coho."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "5 hatchery trout a day, no minimum length. Release wild trout. A rainbow over 20 inches counts as a steelhead. Bait allowed."
+      }
+     }
+    },
+    "sn2": {
+     "name": "North Santiam River, Stayton-Scio Bridge to Packsaddle Park",
+     "zone": "Willamette",
+     "note": "Closed at Mill City from the ODFW markers, between the foot bridge and the 1st Avenue bridge, up to the falls. Closed in the Stayton power canal. Most steelhead here from January to April are wild winter fish, which are listed as threatened.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead all year. Wild steelhead may be kept only from July 1 to August 31, 2 a day at most. 3 adult steelhead a day in all. Bait allowed April 22 to October 31. Artificial flies and lures only the rest of the year. You need a Combined Angling Tag and a Columbia River Basin Endorsement.",
+       "periods": [
+        [
+         "01-01",
+         "06-30",
+         "Hatchery steelhead only until June 30. Release wild steelhead."
+        ],
+        [
+         "07-01",
+         "08-31",
+         "Wild steelhead may be kept until August 31, 2 a day."
+        ],
+        [
+         "09-01",
+         "12-31",
+         "Hatchery steelhead only. Release wild steelhead."
+        ]
+       ]
+      },
+      "chinook": {
+       "seasons": [
+        [
+         "01-01",
+         "08-31"
+        ],
+        [
+         "10-15",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery Chinook only, 2 adult salmon a day. Release wild Chinook. Closed September 1 to October 14. Bait allowed April 22 to October 31. Artificial flies and lures only the rest of the year. You need a Combined Angling Tag and a Columbia River Basin Endorsement."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "01-01",
+         "08-31"
+        ],
+        [
+         "10-15",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery coho only, 2 adult salmon a day. Release unclipped coho, because the zone's rules do not let you keep wild salmon. Closed September 1 to October 14. Bait allowed April 22 to October 31. Artificial flies and lures only the rest of the year. You need a Combined Angling Tag and a Columbia River Basin Endorsement.",
+       "uncertain": "The book opens this water for coho without saying hatchery or wild, but the zone's own rule bars keeping wild salmon unless an entry allows it. This app reads that as hatchery coho only. Confirm with ODFW Corvallis, 541-757-4186, before keeping an unclipped coho."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "5 hatchery trout a day, no minimum length. Release wild trout. A rainbow over 20 inches counts as a steelhead. Bait allowed."
+      }
+     }
+    },
+    "sn3": {
+     "name": "North Santiam River, Packsaddle Park to Minto Dam",
+     "zone": "Willamette",
+     "note": "No fishing of any kind, from the ODFW markers at Packsaddle Park up to Minto Dam.",
+     "species": {
+      "steelhead": {
+       "seasons": [],
+       "text": "Closed all year."
+      },
+      "trout": {
+       "seasons": [],
+       "text": "Closed all year."
+      }
+     }
+    },
+    "sn4": {
+     "name": "North Santiam River, Minto Dam to Big Cliff Dam",
+     "zone": "Willamette",
+     "note": "Closed from Big Cliff Dam down 400 ft. ODFW lets only wild fish past Minto Dam on purpose.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead all year. Wild steelhead may be kept only from July 1 to August 31, 2 a day at most. 3 adult steelhead a day in all. Artificial flies and lures only. You need a Combined Angling Tag and a Columbia River Basin Endorsement.",
+       "periods": [
+        [
+         "01-01",
+         "06-30",
+         "Hatchery steelhead only until June 30. Release wild steelhead."
+        ],
+        [
+         "07-01",
+         "08-31",
+         "Wild steelhead may be kept until August 31, 2 a day."
+        ],
+        [
+         "09-01",
+         "12-31",
+         "Hatchery steelhead only. Release wild steelhead."
+        ]
+       ]
+      },
+      "chinook": {
+       "seasons": [
+        [
+         "01-01",
+         "08-31"
+        ],
+        [
+         "10-15",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery Chinook only, 2 adult salmon a day. Release wild Chinook. Closed September 1 to October 14. Artificial flies and lures only. You need a Combined Angling Tag and a Columbia River Basin Endorsement."
+      },
+      "coho": {
+       "seasons": [],
+       "text": "Closed all year. The book does not open this stretch for coho."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "5 hatchery trout a day, no minimum length. Release wild trout. A rainbow over 20 inches counts as a steelhead. Artificial flies and lures only."
+      }
+     }
+    },
+    "ss1": {
+     "name": "South Santiam River, mouth to the Grant Street Bridge in Lebanon",
+     "zone": "Willamette",
+     "note": "Most steelhead here from January to April are wild winter fish, which are listed as threatened.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead all year. Wild steelhead may be kept only from July 1 to August 31, 2 a day at most. 3 adult steelhead a day in all. Bait allowed April 22 to October 31. Artificial flies and lures only the rest of the year. You need a Combined Angling Tag and a Columbia River Basin Endorsement.",
+       "periods": [
+        [
+         "01-01",
+         "06-30",
+         "Hatchery steelhead only until June 30. Release wild steelhead."
+        ],
+        [
+         "07-01",
+         "08-31",
+         "Wild steelhead may be kept until August 31, 2 a day."
+        ],
+        [
+         "09-01",
+         "12-31",
+         "Hatchery steelhead only. Release wild steelhead."
+        ]
+       ]
+      },
+      "chinook": {
+       "seasons": [
+        [
+         "01-01",
+         "08-31"
+        ],
+        [
+         "10-15",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery Chinook only, 2 adult salmon a day. Release wild Chinook. Closed September 1 to October 14. Bait allowed April 22 to October 31. Artificial flies and lures only the rest of the year. You need a Combined Angling Tag and a Columbia River Basin Endorsement."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery coho only, 2 adult salmon a day. Release unclipped coho, because the zone's rules do not let you keep wild salmon. Bait allowed April 22 to October 31. Artificial flies and lures only the rest of the year. You need a Combined Angling Tag and a Columbia River Basin Endorsement.",
+       "uncertain": "The book opens this water for coho without saying hatchery or wild, but the zone's own rule bars keeping wild salmon unless an entry allows it. This app reads that as hatchery coho only. Confirm with ODFW Corvallis, 541-757-4186, before keeping an unclipped coho."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "5 hatchery trout a day, no minimum length. Release wild trout. A rainbow over 20 inches counts as a steelhead. Bait allowed."
+      }
+     }
+    },
+    "ss2": {
+     "name": "South Santiam River, Lebanon to the Waterloo Road Bridge",
+     "zone": "Willamette",
+     "note": "Most steelhead here from January to April are wild winter fish, which are listed as threatened.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead all year. Wild steelhead may be kept only from July 1 to August 31, 2 a day at most. 3 adult steelhead a day in all. Bait allowed April 22 to October 31. Artificial flies and lures only the rest of the year. You need a Combined Angling Tag and a Columbia River Basin Endorsement.",
+       "periods": [
+        [
+         "01-01",
+         "06-30",
+         "Hatchery steelhead only until June 30. Release wild steelhead."
+        ],
+        [
+         "07-01",
+         "08-31",
+         "Wild steelhead may be kept until August 31, 2 a day."
+        ],
+        [
+         "09-01",
+         "12-31",
+         "Hatchery steelhead only. Release wild steelhead."
+        ]
+       ]
+      },
+      "chinook": {
+       "seasons": [
+        [
+         "01-01",
+         "08-31"
+        ],
+        [
+         "10-15",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery Chinook only, 2 adult salmon a day. Release wild Chinook. Closed September 1 to October 14. Bait allowed April 22 to October 31. Artificial flies and lures only the rest of the year. You need a Combined Angling Tag and a Columbia River Basin Endorsement."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "01-01",
+         "08-31"
+        ],
+        [
+         "10-15",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery coho only, 2 adult salmon a day. Release unclipped coho, because the zone's rules do not let you keep wild salmon. Closed September 1 to October 14. Bait allowed April 22 to October 31. Artificial flies and lures only the rest of the year. You need a Combined Angling Tag and a Columbia River Basin Endorsement.",
+       "uncertain": "The book opens this water for coho without saying hatchery or wild, but the zone's own rule bars keeping wild salmon unless an entry allows it. This app reads that as hatchery coho only. Confirm with ODFW Corvallis, 541-757-4186, before keeping an unclipped coho."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "5 hatchery trout a day, no minimum length. Release wild trout. A rainbow over 20 inches counts as a steelhead. Bait allowed."
+      }
+     }
+    },
+    "ss3": {
+     "name": "South Santiam River at Waterloo Falls",
+     "zone": "Willamette",
+     "note": "Fly fishing or bobber fishing only, from the Waterloo Road Bridge to 200 ft above the falls. For bobber fishing, use one single-point hook, a leader no longer than 36 inches, any weight within 36 inches of the hook, and a bobber that holds it all off the bottom.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead all year. Wild steelhead may be kept only from July 1 to August 31, 2 a day at most. 3 adult steelhead a day in all. Fly fishing or bobber fishing only. Bait allowed April 22 to October 31. Artificial flies and lures only the rest of the year. You need a Combined Angling Tag and a Columbia River Basin Endorsement.",
+       "periods": [
+        [
+         "01-01",
+         "06-30",
+         "Hatchery steelhead only until June 30. Release wild steelhead."
+        ],
+        [
+         "07-01",
+         "08-31",
+         "Wild steelhead may be kept until August 31, 2 a day."
+        ],
+        [
+         "09-01",
+         "12-31",
+         "Hatchery steelhead only. Release wild steelhead."
+        ]
+       ]
+      },
+      "chinook": {
+       "seasons": [
+        [
+         "01-01",
+         "08-31"
+        ],
+        [
+         "10-15",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery Chinook only, 2 adult salmon a day. Release wild Chinook. Closed September 1 to October 14. Fly fishing or bobber fishing only. Bait allowed April 22 to October 31. Artificial flies and lures only the rest of the year. You need a Combined Angling Tag and a Columbia River Basin Endorsement."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "01-01",
+         "08-31"
+        ],
+        [
+         "10-15",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery coho only, 2 adult salmon a day. Release unclipped coho, because the zone's rules do not let you keep wild salmon. Closed September 1 to October 14. Fly fishing or bobber fishing only. Bait allowed April 22 to October 31. Artificial flies and lures only the rest of the year. You need a Combined Angling Tag and a Columbia River Basin Endorsement.",
+       "uncertain": "The book opens this water for coho without saying hatchery or wild, but the zone's own rule bars keeping wild salmon unless an entry allows it. This app reads that as hatchery coho only. Confirm with ODFW Corvallis, 541-757-4186, before keeping an unclipped coho."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "5 hatchery trout a day, no minimum length. Release wild trout. A rainbow over 20 inches counts as a steelhead. Fly fishing or bobber fishing only. Bait allowed."
+      }
+     }
+    },
+    "ss4": {
+     "name": "South Santiam River, Waterloo Falls to Foster Dam",
+     "zone": "Willamette",
+     "note": "Closed from Foster Dam down about a quarter mile to the ODFW markers. Most steelhead here from January to April are wild winter fish, which are listed as threatened.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead all year. Wild steelhead may be kept only from July 1 to August 31, 2 a day at most. 3 adult steelhead a day in all. Bait allowed April 22 to October 31. Artificial flies and lures only the rest of the year. You need a Combined Angling Tag and a Columbia River Basin Endorsement.",
+       "periods": [
+        [
+         "01-01",
+         "06-30",
+         "Hatchery steelhead only until June 30. Release wild steelhead."
+        ],
+        [
+         "07-01",
+         "08-31",
+         "Wild steelhead may be kept until August 31, 2 a day."
+        ],
+        [
+         "09-01",
+         "12-31",
+         "Hatchery steelhead only. Release wild steelhead."
+        ]
+       ]
+      },
+      "chinook": {
+       "seasons": [
+        [
+         "01-01",
+         "08-31"
+        ],
+        [
+         "10-15",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery Chinook only, 2 adult salmon a day. Release wild Chinook. Closed September 1 to October 14. Bait allowed April 22 to October 31. Artificial flies and lures only the rest of the year. You need a Combined Angling Tag and a Columbia River Basin Endorsement."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "01-01",
+         "08-31"
+        ],
+        [
+         "10-15",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery coho only, 2 adult salmon a day. Release unclipped coho, because the zone's rules do not let you keep wild salmon. Closed September 1 to October 14. Bait allowed April 22 to October 31. Artificial flies and lures only the rest of the year. You need a Combined Angling Tag and a Columbia River Basin Endorsement.",
+       "uncertain": "The book opens this water for coho without saying hatchery or wild, but the zone's own rule bars keeping wild salmon unless an entry allows it. This app reads that as hatchery coho only. Confirm with ODFW Corvallis, 541-757-4186, before keeping an unclipped coho."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "5 hatchery trout a day, no minimum length. Release wild trout. A rainbow over 20 inches counts as a steelhead. Bait allowed."
+      }
+     }
     }
    },
    "closures": [
@@ -1280,6 +1825,66 @@
       27.9,
       27.95
      ]
+    },
+    {
+     "section": "sn2",
+     "name": "Mill City falls",
+     "closed": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "species": [
+      "steelhead",
+      "chinook",
+      "coho",
+      "trout"
+     ],
+     "approxRiverMiles": [
+      35,
+      35.3
+     ]
+    },
+    {
+     "section": "sn4",
+     "name": "below Big Cliff Dam",
+     "closed": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "species": [
+      "steelhead",
+      "chinook",
+      "coho",
+      "trout"
+     ],
+     "approxRiverMiles": [
+      45.8,
+      45.96
+     ]
+    },
+    {
+     "section": "ss4",
+     "name": "below Foster Dam",
+     "closed": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "species": [
+      "steelhead",
+      "chinook",
+      "coho",
+      "trout"
+     ],
+     "approxRiverMiles": [
+      36,
+      36.41
+     ]
     }
    ],
    "cautions": [
@@ -1356,6 +1961,51 @@
      "approxRiverMiles": [
       10.7,
       14
+     ]
+    },
+    {
+     "section": "sn2",
+     "short": "Posted closure at Mill City",
+     "text": "The river at Mill City is closed all year from the ODFW markers, between the foot bridge and the 1st Avenue bridge, up to the falls. The app's miles are an estimate, so look for the markers.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      34.8,
+      35.5
+     ]
+    },
+    {
+     "section": "sn2",
+     "short": "Closed water starts near here",
+     "text": "The river is closed all year from the ODFW markers at Packsaddle Park up to Minto Dam. The app's mile for the markers is an estimate, so look for them.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      41.2,
+      41.6
+     ]
+    },
+    {
+     "section": "ss4",
+     "short": "Posted dam closure near here",
+     "text": "The river is closed all year from Foster Dam down about a quarter mile to the ODFW markers. The app's mile for the markers is an estimate, so look for them.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      35.6,
+      36.41
      ]
     }
    ]
@@ -2349,6 +2999,551 @@
        "text": "Catch and release, artificial flies and lures only. The book sets no limit on brook or brown trout in streams. Do not fish for bull trout, and release any you hook."
       }
      }
+    },
+    "sm1": {
+     "name": "Santiam River, mouth to the forks",
+     "zone": "Willamette",
+     "note": "Most steelhead here from January to April are wild winter fish, which are listed as threatened.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead all year. Wild steelhead may be kept only from July 1 to August 31, 2 a day at most. 3 adult steelhead a day in all. Bait allowed April 22 to October 31. Artificial flies and lures only the rest of the year. You need a Combined Angling Tag and a Columbia River Basin Endorsement.",
+       "periods": [
+        [
+         "01-01",
+         "06-30",
+         "Hatchery steelhead only until June 30. Release wild steelhead."
+        ],
+        [
+         "07-01",
+         "08-31",
+         "Wild steelhead may be kept until August 31, 2 a day."
+        ],
+        [
+         "09-01",
+         "12-31",
+         "Hatchery steelhead only. Release wild steelhead."
+        ]
+       ]
+      },
+      "chinook": {
+       "seasons": [
+        [
+         "01-01",
+         "08-31"
+        ],
+        [
+         "10-15",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery Chinook only, 2 adult salmon a day. Release wild Chinook. Closed September 1 to October 14. Bait allowed April 22 to October 31. Artificial flies and lures only the rest of the year. You need a Combined Angling Tag and a Columbia River Basin Endorsement."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery coho only, 2 adult salmon a day. Release unclipped coho, because the zone's rules do not let you keep wild salmon. Bait allowed April 22 to October 31. Artificial flies and lures only the rest of the year. You need a Combined Angling Tag and a Columbia River Basin Endorsement.",
+       "uncertain": "The book opens this water for coho without saying hatchery or wild, but the zone's own rule bars keeping wild salmon unless an entry allows it. This app reads that as hatchery coho only. Confirm with ODFW Corvallis, 541-757-4186, before keeping an unclipped coho."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "5 hatchery trout a day, no minimum length. Release wild trout. A rainbow over 20 inches counts as a steelhead. Bait allowed."
+      }
+     }
+    },
+    "sn1": {
+     "name": "North Santiam River, mouth to the Stayton-Scio Bridge",
+     "zone": "Willamette",
+     "note": "Most steelhead here from January to April are wild winter fish, which are listed as threatened. The Little North Santiam has its own rules, which are not loaded.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead all year. Wild steelhead may be kept only from July 1 to August 31, 2 a day at most. 3 adult steelhead a day in all. Bait allowed April 22 to October 31. Artificial flies and lures only the rest of the year. You need a Combined Angling Tag and a Columbia River Basin Endorsement.",
+       "periods": [
+        [
+         "01-01",
+         "06-30",
+         "Hatchery steelhead only until June 30. Release wild steelhead."
+        ],
+        [
+         "07-01",
+         "08-31",
+         "Wild steelhead may be kept until August 31, 2 a day."
+        ],
+        [
+         "09-01",
+         "12-31",
+         "Hatchery steelhead only. Release wild steelhead."
+        ]
+       ]
+      },
+      "chinook": {
+       "seasons": [
+        [
+         "01-01",
+         "08-31"
+        ],
+        [
+         "10-15",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery Chinook only, 2 adult salmon a day. Release wild Chinook. Closed September 1 to October 14. Bait allowed April 22 to October 31. Artificial flies and lures only the rest of the year. You need a Combined Angling Tag and a Columbia River Basin Endorsement."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery coho only, 2 adult salmon a day. Release unclipped coho, because the zone's rules do not let you keep wild salmon. Bait allowed April 22 to October 31. Artificial flies and lures only the rest of the year. You need a Combined Angling Tag and a Columbia River Basin Endorsement.",
+       "uncertain": "The book opens this water for coho without saying hatchery or wild, but the zone's own rule bars keeping wild salmon unless an entry allows it. This app reads that as hatchery coho only. Confirm with ODFW Corvallis, 541-757-4186, before keeping an unclipped coho."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "5 hatchery trout a day, no minimum length. Release wild trout. A rainbow over 20 inches counts as a steelhead. Bait allowed."
+      }
+     }
+    },
+    "sn2": {
+     "name": "North Santiam River, Stayton-Scio Bridge to Packsaddle Park",
+     "zone": "Willamette",
+     "note": "Closed at Mill City from the ODFW markers, between the foot bridge and the 1st Avenue bridge, up to the falls. Closed in the Stayton power canal. Most steelhead here from January to April are wild winter fish, which are listed as threatened.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead all year. Wild steelhead may be kept only from July 1 to August 31, 2 a day at most. 3 adult steelhead a day in all. Bait allowed April 22 to October 31. Artificial flies and lures only the rest of the year. You need a Combined Angling Tag and a Columbia River Basin Endorsement.",
+       "periods": [
+        [
+         "01-01",
+         "06-30",
+         "Hatchery steelhead only until June 30. Release wild steelhead."
+        ],
+        [
+         "07-01",
+         "08-31",
+         "Wild steelhead may be kept until August 31, 2 a day."
+        ],
+        [
+         "09-01",
+         "12-31",
+         "Hatchery steelhead only. Release wild steelhead."
+        ]
+       ]
+      },
+      "chinook": {
+       "seasons": [
+        [
+         "01-01",
+         "08-31"
+        ],
+        [
+         "10-15",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery Chinook only, 2 adult salmon a day. Release wild Chinook. Closed September 1 to October 14. Bait allowed April 22 to October 31. Artificial flies and lures only the rest of the year. You need a Combined Angling Tag and a Columbia River Basin Endorsement."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "01-01",
+         "08-31"
+        ],
+        [
+         "10-15",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery coho only, 2 adult salmon a day. Release unclipped coho, because the zone's rules do not let you keep wild salmon. Closed September 1 to October 14. Bait allowed April 22 to October 31. Artificial flies and lures only the rest of the year. You need a Combined Angling Tag and a Columbia River Basin Endorsement.",
+       "uncertain": "The book opens this water for coho without saying hatchery or wild, but the zone's own rule bars keeping wild salmon unless an entry allows it. This app reads that as hatchery coho only. Confirm with ODFW Corvallis, 541-757-4186, before keeping an unclipped coho."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "5 hatchery trout a day, no minimum length. Release wild trout. A rainbow over 20 inches counts as a steelhead. Bait allowed."
+      }
+     }
+    },
+    "sn3": {
+     "name": "North Santiam River, Packsaddle Park to Minto Dam",
+     "zone": "Willamette",
+     "note": "No fishing of any kind, from the ODFW markers at Packsaddle Park up to Minto Dam.",
+     "species": {
+      "steelhead": {
+       "seasons": [],
+       "text": "Closed all year."
+      },
+      "trout": {
+       "seasons": [],
+       "text": "Closed all year."
+      }
+     }
+    },
+    "sn4": {
+     "name": "North Santiam River, Minto Dam to Big Cliff Dam",
+     "zone": "Willamette",
+     "note": "Closed from Big Cliff Dam down 400 ft. ODFW lets only wild fish past Minto Dam on purpose.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead all year. Wild steelhead may be kept only from July 1 to August 31, 2 a day at most. 3 adult steelhead a day in all. Artificial flies and lures only. You need a Combined Angling Tag and a Columbia River Basin Endorsement.",
+       "periods": [
+        [
+         "01-01",
+         "06-30",
+         "Hatchery steelhead only until June 30. Release wild steelhead."
+        ],
+        [
+         "07-01",
+         "08-31",
+         "Wild steelhead may be kept until August 31, 2 a day."
+        ],
+        [
+         "09-01",
+         "12-31",
+         "Hatchery steelhead only. Release wild steelhead."
+        ]
+       ]
+      },
+      "chinook": {
+       "seasons": [
+        [
+         "01-01",
+         "08-31"
+        ],
+        [
+         "10-15",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery Chinook only, 2 adult salmon a day. Release wild Chinook. Closed September 1 to October 14. Artificial flies and lures only. You need a Combined Angling Tag and a Columbia River Basin Endorsement."
+      },
+      "coho": {
+       "seasons": [],
+       "text": "Closed all year. The book does not open this stretch for coho."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "5 hatchery trout a day, no minimum length. Release wild trout. A rainbow over 20 inches counts as a steelhead. Artificial flies and lures only."
+      }
+     }
+    },
+    "ss1": {
+     "name": "South Santiam River, mouth to the Grant Street Bridge in Lebanon",
+     "zone": "Willamette",
+     "note": "Most steelhead here from January to April are wild winter fish, which are listed as threatened.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead all year. Wild steelhead may be kept only from July 1 to August 31, 2 a day at most. 3 adult steelhead a day in all. Bait allowed April 22 to October 31. Artificial flies and lures only the rest of the year. You need a Combined Angling Tag and a Columbia River Basin Endorsement.",
+       "periods": [
+        [
+         "01-01",
+         "06-30",
+         "Hatchery steelhead only until June 30. Release wild steelhead."
+        ],
+        [
+         "07-01",
+         "08-31",
+         "Wild steelhead may be kept until August 31, 2 a day."
+        ],
+        [
+         "09-01",
+         "12-31",
+         "Hatchery steelhead only. Release wild steelhead."
+        ]
+       ]
+      },
+      "chinook": {
+       "seasons": [
+        [
+         "01-01",
+         "08-31"
+        ],
+        [
+         "10-15",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery Chinook only, 2 adult salmon a day. Release wild Chinook. Closed September 1 to October 14. Bait allowed April 22 to October 31. Artificial flies and lures only the rest of the year. You need a Combined Angling Tag and a Columbia River Basin Endorsement."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery coho only, 2 adult salmon a day. Release unclipped coho, because the zone's rules do not let you keep wild salmon. Bait allowed April 22 to October 31. Artificial flies and lures only the rest of the year. You need a Combined Angling Tag and a Columbia River Basin Endorsement.",
+       "uncertain": "The book opens this water for coho without saying hatchery or wild, but the zone's own rule bars keeping wild salmon unless an entry allows it. This app reads that as hatchery coho only. Confirm with ODFW Corvallis, 541-757-4186, before keeping an unclipped coho."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "5 hatchery trout a day, no minimum length. Release wild trout. A rainbow over 20 inches counts as a steelhead. Bait allowed."
+      }
+     }
+    },
+    "ss2": {
+     "name": "South Santiam River, Lebanon to the Waterloo Road Bridge",
+     "zone": "Willamette",
+     "note": "Most steelhead here from January to April are wild winter fish, which are listed as threatened.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead all year. Wild steelhead may be kept only from July 1 to August 31, 2 a day at most. 3 adult steelhead a day in all. Bait allowed April 22 to October 31. Artificial flies and lures only the rest of the year. You need a Combined Angling Tag and a Columbia River Basin Endorsement.",
+       "periods": [
+        [
+         "01-01",
+         "06-30",
+         "Hatchery steelhead only until June 30. Release wild steelhead."
+        ],
+        [
+         "07-01",
+         "08-31",
+         "Wild steelhead may be kept until August 31, 2 a day."
+        ],
+        [
+         "09-01",
+         "12-31",
+         "Hatchery steelhead only. Release wild steelhead."
+        ]
+       ]
+      },
+      "chinook": {
+       "seasons": [
+        [
+         "01-01",
+         "08-31"
+        ],
+        [
+         "10-15",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery Chinook only, 2 adult salmon a day. Release wild Chinook. Closed September 1 to October 14. Bait allowed April 22 to October 31. Artificial flies and lures only the rest of the year. You need a Combined Angling Tag and a Columbia River Basin Endorsement."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "01-01",
+         "08-31"
+        ],
+        [
+         "10-15",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery coho only, 2 adult salmon a day. Release unclipped coho, because the zone's rules do not let you keep wild salmon. Closed September 1 to October 14. Bait allowed April 22 to October 31. Artificial flies and lures only the rest of the year. You need a Combined Angling Tag and a Columbia River Basin Endorsement.",
+       "uncertain": "The book opens this water for coho without saying hatchery or wild, but the zone's own rule bars keeping wild salmon unless an entry allows it. This app reads that as hatchery coho only. Confirm with ODFW Corvallis, 541-757-4186, before keeping an unclipped coho."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "5 hatchery trout a day, no minimum length. Release wild trout. A rainbow over 20 inches counts as a steelhead. Bait allowed."
+      }
+     }
+    },
+    "ss3": {
+     "name": "South Santiam River at Waterloo Falls",
+     "zone": "Willamette",
+     "note": "Fly fishing or bobber fishing only, from the Waterloo Road Bridge to 200 ft above the falls. For bobber fishing, use one single-point hook, a leader no longer than 36 inches, any weight within 36 inches of the hook, and a bobber that holds it all off the bottom.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead all year. Wild steelhead may be kept only from July 1 to August 31, 2 a day at most. 3 adult steelhead a day in all. Fly fishing or bobber fishing only. Bait allowed April 22 to October 31. Artificial flies and lures only the rest of the year. You need a Combined Angling Tag and a Columbia River Basin Endorsement.",
+       "periods": [
+        [
+         "01-01",
+         "06-30",
+         "Hatchery steelhead only until June 30. Release wild steelhead."
+        ],
+        [
+         "07-01",
+         "08-31",
+         "Wild steelhead may be kept until August 31, 2 a day."
+        ],
+        [
+         "09-01",
+         "12-31",
+         "Hatchery steelhead only. Release wild steelhead."
+        ]
+       ]
+      },
+      "chinook": {
+       "seasons": [
+        [
+         "01-01",
+         "08-31"
+        ],
+        [
+         "10-15",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery Chinook only, 2 adult salmon a day. Release wild Chinook. Closed September 1 to October 14. Fly fishing or bobber fishing only. Bait allowed April 22 to October 31. Artificial flies and lures only the rest of the year. You need a Combined Angling Tag and a Columbia River Basin Endorsement."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "01-01",
+         "08-31"
+        ],
+        [
+         "10-15",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery coho only, 2 adult salmon a day. Release unclipped coho, because the zone's rules do not let you keep wild salmon. Closed September 1 to October 14. Fly fishing or bobber fishing only. Bait allowed April 22 to October 31. Artificial flies and lures only the rest of the year. You need a Combined Angling Tag and a Columbia River Basin Endorsement.",
+       "uncertain": "The book opens this water for coho without saying hatchery or wild, but the zone's own rule bars keeping wild salmon unless an entry allows it. This app reads that as hatchery coho only. Confirm with ODFW Corvallis, 541-757-4186, before keeping an unclipped coho."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "5 hatchery trout a day, no minimum length. Release wild trout. A rainbow over 20 inches counts as a steelhead. Fly fishing or bobber fishing only. Bait allowed."
+      }
+     }
+    },
+    "ss4": {
+     "name": "South Santiam River, Waterloo Falls to Foster Dam",
+     "zone": "Willamette",
+     "note": "Closed from Foster Dam down about a quarter mile to the ODFW markers. Most steelhead here from January to April are wild winter fish, which are listed as threatened.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead all year. Wild steelhead may be kept only from July 1 to August 31, 2 a day at most. 3 adult steelhead a day in all. Bait allowed April 22 to October 31. Artificial flies and lures only the rest of the year. You need a Combined Angling Tag and a Columbia River Basin Endorsement.",
+       "periods": [
+        [
+         "01-01",
+         "06-30",
+         "Hatchery steelhead only until June 30. Release wild steelhead."
+        ],
+        [
+         "07-01",
+         "08-31",
+         "Wild steelhead may be kept until August 31, 2 a day."
+        ],
+        [
+         "09-01",
+         "12-31",
+         "Hatchery steelhead only. Release wild steelhead."
+        ]
+       ]
+      },
+      "chinook": {
+       "seasons": [
+        [
+         "01-01",
+         "08-31"
+        ],
+        [
+         "10-15",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery Chinook only, 2 adult salmon a day. Release wild Chinook. Closed September 1 to October 14. Bait allowed April 22 to October 31. Artificial flies and lures only the rest of the year. You need a Combined Angling Tag and a Columbia River Basin Endorsement."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "01-01",
+         "08-31"
+        ],
+        [
+         "10-15",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery coho only, 2 adult salmon a day. Release unclipped coho, because the zone's rules do not let you keep wild salmon. Closed September 1 to October 14. Bait allowed April 22 to October 31. Artificial flies and lures only the rest of the year. You need a Combined Angling Tag and a Columbia River Basin Endorsement.",
+       "uncertain": "The book opens this water for coho without saying hatchery or wild, but the zone's own rule bars keeping wild salmon unless an entry allows it. This app reads that as hatchery coho only. Confirm with ODFW Corvallis, 541-757-4186, before keeping an unclipped coho."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "5 hatchery trout a day, no minimum length. Release wild trout. A rainbow over 20 inches counts as a steelhead. Bait allowed."
+      }
+     }
     }
    },
    "closures": [
@@ -2467,6 +3662,66 @@
       27.9,
       27.95
      ]
+    },
+    {
+     "section": "sn2",
+     "name": "Mill City falls",
+     "closed": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "species": [
+      "steelhead",
+      "chinook",
+      "coho",
+      "trout"
+     ],
+     "approxRiverMiles": [
+      35,
+      35.3
+     ]
+    },
+    {
+     "section": "sn4",
+     "name": "below Big Cliff Dam",
+     "closed": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "species": [
+      "steelhead",
+      "chinook",
+      "coho",
+      "trout"
+     ],
+     "approxRiverMiles": [
+      45.8,
+      45.96
+     ]
+    },
+    {
+     "section": "ss4",
+     "name": "below Foster Dam",
+     "closed": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "species": [
+      "steelhead",
+      "chinook",
+      "coho",
+      "trout"
+     ],
+     "approxRiverMiles": [
+      36,
+      36.41
+     ]
     }
    ],
    "cautions": [
@@ -2543,6 +3798,51 @@
      "approxRiverMiles": [
       10.7,
       14
+     ]
+    },
+    {
+     "section": "sn2",
+     "short": "Posted closure at Mill City",
+     "text": "The river at Mill City is closed all year from the ODFW markers, between the foot bridge and the 1st Avenue bridge, up to the falls. The app's miles are an estimate, so look for the markers.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      34.8,
+      35.5
+     ]
+    },
+    {
+     "section": "sn2",
+     "short": "Closed water starts near here",
+     "text": "The river is closed all year from the ODFW markers at Packsaddle Park up to Minto Dam. The app's mile for the markers is an estimate, so look for them.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      41.2,
+      41.6
+     ]
+    },
+    {
+     "section": "ss4",
+     "short": "Posted dam closure near here",
+     "text": "The river is closed all year from Foster Dam down about a quarter mile to the ODFW markers. The app's mile for the markers is an estimate, so look for them.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      35.6,
+      36.41
      ]
     }
    ]
@@ -2704,6 +4004,51 @@
    "trask",
    5,
    19.38
+  ],
+  "sm1": [
+   "santiam",
+   0,
+   12.61
+  ],
+  "sn1": [
+   "nsantiam",
+   0,
+   16.6
+  ],
+  "sn2": [
+   "nsantiam",
+   16.6,
+   41.6
+  ],
+  "sn3": [
+   "nsantiam",
+   41.6,
+   42.1
+  ],
+  "sn4": [
+   "nsantiam",
+   42.1,
+   45.96
+  ],
+  "ss1": [
+   "ssantiam",
+   0,
+   16.6
+  ],
+  "ss2": [
+   "ssantiam",
+   16.6,
+   21.7
+  ],
+  "ss3": [
+   "ssantiam",
+   21.7,
+   22
+  ],
+  "ss4": [
+   "ssantiam",
+   22,
+   36.41
   ]
  }
 }
