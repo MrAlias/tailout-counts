@@ -1,6 +1,6 @@
 {
  "format": 1,
- "revision": 1,
+ "revision": 2,
  "checked": "2026-12-30",
  "books": [
   {
@@ -2556,6 +2556,22 @@
    "text": "Closed after the 2026 Austin Fire. Forest Road 46 is open, but leaving it toward the river is prohibited. The order runs through December 31, 2026, or until the Forest Service changes it.",
    "url": "https://fs.usda.gov/r06/mthood/alerts/clackamas-river-rd-fire-closures",
    "check": "The Forest Service may have extended or lifted the fire closure. Read the order before going."
+  }
+ ],
+ "notices": [
+  {
+   "river": "sandy",
+   "lo": 0,
+   "hi": 2.4,
+   "short": "Part of the land here is closed",
+   "text": "Part of the Sandy River Delta is closed. The state has shut its own land here, about 50 acres with the islands, through January 31, 2027. It has extended this before, so check its page after that too. It gives no map of which ground that is, so stay out of posted areas.",
+   "url": "https://www.oregon.gov/dsl/waterways/Pages/sandy-river-delta.aspx"
+  },
+  {
+   "river": "sandy",
+   "lo": 0,
+   "hi": 38,
+   "text": "From 10 p.m. to 5 a.m. the state closes its banks on the Sandy to everyone, fishing included. That is the strip below the ordinary high water line on both sides, whoever owns the land above, and its islands."
   }
  ],
  "spans": {
