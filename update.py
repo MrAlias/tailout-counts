@@ -157,9 +157,9 @@ def seasons(counts, last, spans):
                 continue
             b = min(b, date.fromisoformat(last))
             span = [(a + timedelta(n)).isoformat() for n in range((b - a).days + 1)]
-            daily = [days.get(d, [0, 0]) for d in span]
-            total = sum(n for n, _ in daily)
-            years[y] = {'hatchery': round(sum(h for _, h in daily) / total, 3) if total > 0 else None, 'counts': [n for n, _ in daily]}
+            daily = [days.get(d) for d in span]
+            total = sum(d[0] for d in daily if d)
+            years[y] = {'hatchery': round(sum(d[1] for d in daily if d) / total, 3) if total > 0 else None, 'counts': [d[0] if d else None for d in daily]}
         out[run] = {'from': start, 'to': end, 'years': years}
     return out
 
@@ -170,6 +170,11 @@ def merge(old, new):
         years = {**old.get(run, {}).get('years', {}), **{str(y): v for y, v in r['years'].items()}}
         r['years'] = dict(sorted(years.items()))
     return new
+
+
+def fish(counts):
+    """Adults counted. Days that nobody counted are None."""
+    return sum(n or 0 for n in counts)
 
 
 def check(old, new, today):
@@ -188,12 +193,12 @@ def check(old, new, today):
                     wrong.append(f"{place['name']}, {run} {year}: days are missing")
                     continue
                 # Both agencies correct recent counts, but never by much.
-                a, b = sum(v['counts']), sum(now['counts'][:len(v['counts'])])
+                a, b = fish(v['counts']), fish(now['counts'][:len(v['counts'])])
                 if abs(a - b) > max(100, 0.1 * abs(a)):
                     wrong.append(f"{place['name']}, {run} {year}: the count for the same days went from {a} to {b}")
         for run, r in place['runs'].items():
             for year, v in r['years'].items():
-                if sum(v['counts']) < -50 or max(v['counts'], default=0) > 20000:
+                if fish(v['counts']) < -50 or max((n or 0 for n in v['counts']), default=0) > 20000:
                     wrong.append(f"{place['name']}, {run} {year}: impossible counts")
     return wrong
 
@@ -206,7 +211,7 @@ if __name__ == '__main__':
     pge, pge_last = north_fork()
     odfw, odfw_last = falls()
     data = {
-        'about': 'Adult fish counted each day of each season, 0 where no count was taken. Years are the year a season starts. Sources: PGE and ODFW, linked below. Built by https://github.com/MrAlias/tailout-counts.',
+        'about': 'Adult fish counted each day of each season, null where no count was taken. Years are the year a season starts. Sources: PGE and ODFW, linked below. Built by https://github.com/MrAlias/tailout-counts.',
         'places': {
             'northFork': {'name': 'North Fork Dam, Clackamas', 'by': 'PGE', 'url': PGE_PAGE, 'through': pge_last, 'runs': merge(old['northFork']['runs'], seasons(pge, pge_last, SEASONS))},
             'falls': {'name': 'Willamette Falls', 'by': 'ODFW', 'url': ODFW_PAGE, 'through': odfw_last, 'runs': merge(old['falls']['runs'], seasons(odfw, odfw_last, FALLS_SEASONS))},
@@ -222,4 +227,4 @@ if __name__ == '__main__':
     for p in data['places'].values():
         print(p['name'], 'through', p['through'])
         for run, r in p['runs'].items():
-            print(' ', run, {y: (sum(v['counts']), v['hatchery']) for y, v in r['years'].items()})
+            print(' ', run, {y: (fish(v['counts']), v['hatchery']) for y, v in r['years'].items()})

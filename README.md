@@ -24,4 +24,4 @@ python3 update.py
 
 `places` holds `northFork` and `falls`. Each has `through`, the last day counted, and `runs`. A run has the first and last day of its season (`from` and `to`, as month-day) and `years`, named by the year the season starts. A year has `counts`, one number per day from the first day of the season, and `hatchery`, the share of fish with a clipped fin.
 
-A 0 can mean no fish or no count that day. Negative numbers are ODFW's own corrections. Seasons before the first full one are left out.
+A `null` is a day nobody counted. Seasons that the agencies no longer list keep the 0 they were saved with. Negative numbers are ODFW's own corrections. Seasons before the first full one are left out.
