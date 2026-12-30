@@ -42,6 +42,7 @@ This is not an official source. Go by [ODFW's regulations](https://myodfw.com/ar
 | Sandy River | Oregon state laser survey, September 2012 |
 | Nehalem Bay | U.S. Geological Survey, sonar, June 2019 |
 | Santiam, North Santiam and South Santiam rivers | U.S. Geological Survey, laser, August and September 2023 |
+| McKenzie River | U.S. Geological Survey, laser, July 2021 |
 
 Rivers move, so depths change. These maps are not a guide to safe wading or boating.
 

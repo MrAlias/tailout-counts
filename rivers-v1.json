@@ -1,6 +1,6 @@
 {
  "format": 1,
- "revision": 2,
+ "revision": 3,
  "rules": 4,
  "needs": 1,
  "shared": {
@@ -171,8 +171,8 @@
    },
    "needs": 1,
    "data": {
-    "path": "rivers/mckenzie-5aec5190d4c1.json",
-    "sha256": "5aec5190d4c1b3864e510a97b1a3d43114d919796402f434aa01a524f040853b"
+    "path": "rivers/mckenzie-81fec2bdae67.json",
+    "sha256": "81fec2bdae6704737c11902e40421d0a7a6dc866ec64b362935845a08902d3a5"
    },
    "land": {
     "path": "rivers/mckenzie-land-d77d85633b9d.json",
