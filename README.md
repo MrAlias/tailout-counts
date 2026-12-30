@@ -31,3 +31,15 @@ A `null` is a day nobody counted. Seasons that the agencies no longer list keep 
 [`rules-v1.json`](https://raw.githubusercontent.com/MrAlias/tailout-counts/main/rules-v1.json) holds the fishing rules and closed areas that the app shows, in plain words. `checked` is the last day they were compared with ODFW's updates and the closure orders. It is written by a script in the app's own repo, so do not edit it here.
 
 This is not an official source. Go by [ODFW's regulations](https://myodfw.com/articles/regulation-updates), the closure orders and the posted signs.
+
+## River depth maps
+
+`depth/` holds the depth maps that the app downloads. Each file is a set of map tiles drawn from a public survey, and its name holds the start of its SHA-256. The app's own repo writes them, so do not edit or delete them here: older versions of the app still ask for the old files.
+
+| Map | Survey |
+|---|---|
+| Clackamas River | U.S. Geological Survey, laser, September 2024 |
+| Sandy River | Oregon state laser survey, September 2012 |
+| Nehalem Bay | U.S. Geological Survey, sonar, June 2019 |
+
+Rivers move, so depths change. These maps are not a guide to safe wading or boating.
