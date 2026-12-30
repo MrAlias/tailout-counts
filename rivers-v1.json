@@ -1,11 +1,11 @@
 {
  "format": 1,
- "revision": 1,
- "rules": 3,
+ "revision": 2,
+ "rules": 4,
  "needs": 1,
  "shared": {
-  "path": "rivers/shared-70a7792e3583.json",
-  "sha256": "70a7792e35834db8907adb25e260e84f321894302617d1e952063425b5029c72"
+  "path": "rivers/shared-b3a0490dc6ca.json",
+  "sha256": "b3a0490dc6cac81a1c9ff87831d55c0e316878a32f2308fbb89477b09a1d4d34"
  },
  "systems": [
   {
@@ -134,8 +134,8 @@
     "sha256": "3b174c33d5be101f9111775c02d88468d97f95fff9457f2e672cb6c5c98281fc"
    },
    "land": {
-    "path": "rivers/nsantiam-land-81497826f095.json",
-    "sha256": "81497826f095453369a431224e3adfb2a687a0466970e4e62d20a44f6b288d13"
+    "path": "rivers/nsantiam-land-33127543c4f4.json",
+    "sha256": "33127543c4f47eab1f84c563f5faed059dab27a73d463a6972f9635895e91bb7"
    }
   },
   {
@@ -147,6 +147,36 @@
    "data": {
     "path": "rivers/ssantiam-14cb9ba92f5e.json",
     "sha256": "14cb9ba92f5e98b4700cc4033a8c7408d325e0ba37cb474eb9c0b31eba4f7aed"
+   }
+  },
+  {
+   "id": "molalla",
+   "rivers": {
+    "molalla": "Molalla River"
+   },
+   "needs": 1,
+   "data": {
+    "path": "rivers/molalla-22801c678a84.json",
+    "sha256": "22801c678a8435a691e439ff943eaca66c51d5fd0b39f2a6444a6516d231c296"
+   },
+   "land": {
+    "path": "rivers/molalla-land-9fc6ab869cd0.json",
+    "sha256": "9fc6ab869cd054a3c9baf6e76031eaabee2bc9434f8320813716e007f38532b7"
+   }
+  },
+  {
+   "id": "mckenzie",
+   "rivers": {
+    "mckenzie": "McKenzie River"
+   },
+   "needs": 1,
+   "data": {
+    "path": "rivers/mckenzie-5aec5190d4c1.json",
+    "sha256": "5aec5190d4c1b3864e510a97b1a3d43114d919796402f434aa01a524f040853b"
+   },
+   "land": {
+    "path": "rivers/mckenzie-land-d77d85633b9d.json",
+    "sha256": "d77d85633b9d5af4b13bfbe62fa634c2179635c3d2a7da677c49a02196be9212"
    }
   }
  ]

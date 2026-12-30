@@ -1,6 +1,6 @@
 {
  "format": 1,
- "revision": 3,
+ "revision": 4,
  "checked": "2026-12-30",
  "books": [
   {
@@ -1545,6 +1545,300 @@
        "text": "5 hatchery trout a day, no minimum length. Release wild trout. A rainbow over 20 inches counts as a steelhead. Bait allowed."
       }
      }
+    },
+    "mo1": {
+     "name": "Molalla River, mouth to Turner Creek Bridge",
+     "zone": "Willamette",
+     "note": "Turner Creek Bridge is not on every map. This app takes it to be the South Fork Molalla Road bridge near mile 36. The river moves its bed below Highway 211, so the line on the map can be several hundred feet off there. Tributaries have their own rules, which are not loaded.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead all year. Wild steelhead may be kept only from July 1 to August 31, 2 a day at most. 3 adult steelhead a day in all. Bait allowed May 15 to July 15. Artificial flies and lures only the rest of the year. You need a Combined Angling Tag and a Columbia River Basin Endorsement.",
+       "periods": [
+        [
+         "01-01",
+         "06-30",
+         "Hatchery steelhead only until June 30. Release wild steelhead."
+        ],
+        [
+         "07-01",
+         "08-31",
+         "Wild steelhead may be kept until August 31, 2 a day."
+        ],
+        [
+         "09-01",
+         "12-31",
+         "Hatchery steelhead only. Release wild steelhead."
+        ]
+       ]
+      },
+      "chinook": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery Chinook only, 2 adult salmon a day. Release wild Chinook. Bait allowed May 15 to July 15. Artificial flies and lures only the rest of the year. You need a Combined Angling Tag and a Columbia River Basin Endorsement."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery coho only, 2 adult salmon a day. Release unclipped coho, because the zone's rules do not let you keep wild salmon. Bait allowed May 15 to July 15. Artificial flies and lures only the rest of the year. You need a Combined Angling Tag and a Columbia River Basin Endorsement.",
+       "uncertain": "The book opens this water for coho without saying hatchery or wild, but the zone's own rule bars keeping wild salmon unless an entry allows it. This app reads that as hatchery coho only. Confirm with ODFW Clackamas, 971-673-6000, before keeping an unclipped coho."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "Catch and release. Bait allowed until July 15, then artificial flies and lures only. A rainbow over 20 inches counts as a steelhead. The book sets no limit on brook or brown trout in streams."
+      }
+     }
+    },
+    "mo2": {
+     "name": "Upper Molalla River, above Turner Creek Bridge",
+     "zone": "Willamette",
+     "note": "The book's Molalla entry stops at Turner Creek Bridge, so the zone rules apply above it. This app takes that to be the South Fork Molalla Road bridge near mile 36.",
+     "species": {
+      "steelhead": {
+       "seasons": [],
+       "text": "Closed all year for salmon and steelhead."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "Catch and release, artificial flies and lures only. The book sets no limit on brook or brown trout in streams."
+      }
+     }
+    },
+    "mk1": {
+     "name": "McKenzie River, mouth to Hayden Bridge",
+     "zone": "Willamette",
+     "note": "Tributaries have their own rules, which are not loaded.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead, and wild steelhead over 24 inches long. 3 adult steelhead a day, and at most 2 of them wild. Release smaller wild steelhead. Artificial flies and lures only. You need a Combined Angling Tag and a Columbia River Basin Endorsement."
+      },
+      "chinook": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery Chinook only, 2 adult salmon a day. Release wild Chinook. Artificial flies and lures only. You need a Combined Angling Tag and a Columbia River Basin Endorsement."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "10-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery coho only, 2 adult salmon a day. Release unclipped coho, because the zone's rules do not let you keep wild salmon. Artificial flies and lures only. You need a Combined Angling Tag and a Columbia River Basin Endorsement.",
+       "uncertain": "The book opens this water for coho without saying hatchery or wild, but the zone's own rule bars keeping wild salmon unless an entry allows it. This app reads that as hatchery coho only. Confirm with ODFW Springfield, 541-726-3515, before keeping an unclipped coho."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "5 hatchery trout a day, no minimum length. Release wild trout, brook trout too. A rainbow over 20 inches counts as a steelhead. Do not fish for bull trout, and release any you hook. Artificial flies and lures only."
+      }
+     }
+    },
+    "mk2": {
+     "name": "McKenzie River, Hayden Bridge to Hendricks Bridge",
+     "zone": "Willamette",
+     "note": "The Walterville Canal comes back in on this stretch, and part of it is closed. Tributaries have their own rules, which are not loaded.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead, and wild steelhead over 24 inches long. 3 adult steelhead a day, and at most 2 of them wild. Release smaller wild steelhead. Bait allowed only May 1 to June 15, with single-point hooks that have a gap of 5/8 inch to 1 inch. Artificial flies and lures only the rest of the year. You need a Combined Angling Tag and a Columbia River Basin Endorsement."
+      },
+      "chinook": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery Chinook only, 2 adult salmon a day. Release wild Chinook. Bait allowed only May 1 to June 15, with single-point hooks that have a gap of 5/8 inch to 1 inch. Artificial flies and lures only the rest of the year. You need a Combined Angling Tag and a Columbia River Basin Endorsement."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "10-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery coho only, 2 adult salmon a day. Release unclipped coho, because the zone's rules do not let you keep wild salmon. Artificial flies and lures only. You need a Combined Angling Tag and a Columbia River Basin Endorsement.",
+       "uncertain": "The book opens this water for coho without saying hatchery or wild, but the zone's own rule bars keeping wild salmon unless an entry allows it. This app reads that as hatchery coho only. Confirm with ODFW Springfield, 541-726-3515, before keeping an unclipped coho."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "5 hatchery trout a day, no minimum length. Release wild trout, brook trout too. A rainbow over 20 inches counts as a steelhead. Do not fish for bull trout, and release any you hook. Artificial flies and lures only."
+      }
+     }
+    },
+    "mk3": {
+     "name": "McKenzie River, Hendricks Bridge to Leaburg Dam",
+     "zone": "Willamette",
+     "note": "Closed within 200 ft below Leaburg Dam and in the tailrace of the Leaburg powerhouse. The Leaburg Canal is closed for about 600 ft from the dam. From the dam down to Trout Creek, about a mile, any weight must be within 6 ft of the lowest hook.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead, and wild steelhead over 24 inches long. 3 adult steelhead a day, and at most 2 of them wild. Release smaller wild steelhead. Bait allowed April 22 to October 31. Artificial flies and lures only the rest of the year. You need a Combined Angling Tag and a Columbia River Basin Endorsement."
+      },
+      "chinook": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery Chinook only, 2 adult salmon a day. Release wild Chinook. Bait allowed April 22 to October 31. Artificial flies and lures only the rest of the year. You need a Combined Angling Tag and a Columbia River Basin Endorsement."
+      },
+      "coho": {
+       "seasons": [],
+       "text": "Closed all year. The book does not open this stretch for coho."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "5 hatchery trout a day, no minimum length. Release wild trout, brook trout too. A rainbow over 20 inches counts as a steelhead. Do not fish for bull trout, and release any you hook. Bait allowed April 22 to October 31. Artificial flies and lures only the rest of the year."
+      }
+     }
+    },
+    "mk4": {
+     "name": "Leaburg Lake",
+     "zone": "Willamette",
+     "note": "The lake behind Leaburg Dam. Closed within 200 ft above the dam. With a Two-Rod Validation you may use two rods.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead, and wild steelhead over 24 inches long. 3 adult steelhead a day, and at most 2 of them wild. Release smaller wild steelhead. Bait allowed April 22 to October 31. Artificial flies and lures only the rest of the year. You need a Combined Angling Tag and a Columbia River Basin Endorsement."
+      },
+      "salmon": {
+       "seasons": [],
+       "text": "Closed all year. The book does not open this stretch for salmon."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "5 hatchery trout a day, no minimum length. Release wild trout. Keep only 1 trout over 20 inches a day. Do not fish for bull trout, and release any you hook. Bait allowed April 22 to October 31. Artificial flies and lures only the rest of the year."
+      }
+     }
+    },
+    "mk5": {
+     "name": "McKenzie River, Leaburg Lake to Forest Glen",
+     "zone": "Willamette",
+     "note": "Bait is allowed only below the Forest Glen boat ramp. Lists of ramps put it at two spots about half a mile apart, so this app ends the stretch at the lower one.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead, and wild steelhead over 24 inches long. 3 adult steelhead a day, and at most 2 of them wild. Release smaller wild steelhead. Bait allowed April 22 to October 31. Artificial flies and lures only the rest of the year. You need a Combined Angling Tag and a Columbia River Basin Endorsement."
+      },
+      "salmon": {
+       "seasons": [],
+       "text": "Closed all year. The book does not open this stretch for salmon."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "5 hatchery trout a day, no minimum length. Release wild trout, brook trout too. A rainbow over 20 inches counts as a steelhead. Do not fish for bull trout, and release any you hook. Bait allowed April 22 to October 31. Artificial flies and lures only the rest of the year."
+      }
+     }
+    },
+    "mk6": {
+     "name": "Upper McKenzie River, Forest Glen to Trail Bridge Dam",
+     "zone": "Willamette",
+     "note": "Closed from Trail Bridge Dam down to 200 ft below the entrance of the Carmen Spawning Channel, and in the channel itself. The map stops at the dam.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead, and wild steelhead over 24 inches long. 3 adult steelhead a day, and at most 2 of them wild. Release smaller wild steelhead. Artificial flies and lures only. You need a Combined Angling Tag and a Columbia River Basin Endorsement."
+      },
+      "salmon": {
+       "seasons": [],
+       "text": "Closed all year. The book does not open this stretch for salmon."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "5 hatchery trout a day, no minimum length. Release wild trout, brook trout too. A rainbow over 20 inches counts as a steelhead. Do not fish for bull trout, and release any you hook. Artificial flies and lures only."
+      }
+     }
     }
    },
    "closures": [
@@ -1885,6 +2179,66 @@
       36,
       36.41
      ]
+    },
+    {
+     "section": "mk3",
+     "name": "below Leaburg Dam",
+     "closed": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "species": [
+      "steelhead",
+      "chinook",
+      "coho",
+      "trout"
+     ],
+     "approxRiverMiles": [
+      35.4,
+      35.5
+     ]
+    },
+    {
+     "section": "mk4",
+     "name": "above Leaburg Dam",
+     "closed": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "species": [
+      "steelhead",
+      "chinook",
+      "coho",
+      "trout"
+     ],
+     "approxRiverMiles": [
+      35.5,
+      35.6
+     ]
+    },
+    {
+     "section": "mk6",
+     "name": "below Trail Bridge Dam",
+     "closed": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "species": [
+      "steelhead",
+      "chinook",
+      "coho",
+      "trout"
+     ],
+     "approxRiverMiles": [
+      77.8,
+      78.35
+     ]
     }
    ],
    "cautions": [
@@ -2006,6 +2360,111 @@
      "approxRiverMiles": [
       35.6,
       36.41
+     ]
+    },
+    {
+     "section": "mk3",
+     "short": "Closed below Leaburg Dam",
+     "text": "The river is closed all year within 200 ft below Leaburg Dam. The app's miles are an estimate, so look for signs.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      35.2,
+      35.5
+     ]
+    },
+    {
+     "section": "mk4",
+     "short": "Closed near Leaburg Dam",
+     "text": "The lake is closed all year within 200 ft above Leaburg Dam. Stay well clear of the dam in a boat.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      35.5,
+      35.9
+     ]
+    },
+    {
+     "section": "mk3",
+     "short": "Closed tailrace near here",
+     "text": "The tailrace of the Leaburg powerhouse, where its water comes back to the river near mile 29.8, is closed all year. The river is open, but not within 200 ft of a weir or fish barrier.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      29.5,
+      30.1
+     ]
+    },
+    {
+     "section": "mk6",
+     "short": "Closed water starts near here",
+     "text": "The river is closed all year from 200 ft below the Carmen Spawning Channel up to Trail Bridge Dam. The app's mile for the channel is an estimate, so look for signs.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      77.4,
+      78.35
+     ]
+    },
+    {
+     "section": "mk3",
+     "short": "Closed near a fish ladder",
+     "text": "No fishing within 200 ft of the entrance of the McKenzie Hatchery fish ladder, all year. The app puts it near mile 33.2, which is an estimate, so look for signs.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      32.8,
+      33.6
+     ]
+    },
+    {
+     "section": "mk2",
+     "short": "Closed canal near here",
+     "text": "Part of the Walterville Canal, which comes back to the river near mile 17.6, is closed all year between its salmon weir and the river. The river is open, but not within 200 ft of a weir or fish barrier.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      17.3,
+      17.9
+     ]
+    },
+    {
+     "section": "mk3",
+     "short": "Closed canal near here",
+     "text": "The Walterville Bypass Canal, which runs beside the river between about miles 24 and 27, is closed all year from its salmon weir up to the river. The river is open, but not within 200 ft of a weir or fish barrier.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      24.3,
+      27.1
      ]
     }
    ]
@@ -3544,6 +4003,300 @@
        "text": "5 hatchery trout a day, no minimum length. Release wild trout. A rainbow over 20 inches counts as a steelhead. Bait allowed."
       }
      }
+    },
+    "mo1": {
+     "name": "Molalla River, mouth to Turner Creek Bridge",
+     "zone": "Willamette",
+     "note": "Turner Creek Bridge is not on every map. This app takes it to be the South Fork Molalla Road bridge near mile 36. The river moves its bed below Highway 211, so the line on the map can be several hundred feet off there. Tributaries have their own rules, which are not loaded.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead all year. Wild steelhead may be kept only from July 1 to August 31, 2 a day at most. 3 adult steelhead a day in all. Bait allowed May 15 to July 15. Artificial flies and lures only the rest of the year. You need a Combined Angling Tag and a Columbia River Basin Endorsement.",
+       "periods": [
+        [
+         "01-01",
+         "06-30",
+         "Hatchery steelhead only until June 30. Release wild steelhead."
+        ],
+        [
+         "07-01",
+         "08-31",
+         "Wild steelhead may be kept until August 31, 2 a day."
+        ],
+        [
+         "09-01",
+         "12-31",
+         "Hatchery steelhead only. Release wild steelhead."
+        ]
+       ]
+      },
+      "chinook": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery Chinook only, 2 adult salmon a day. Release wild Chinook. Bait allowed May 15 to July 15. Artificial flies and lures only the rest of the year. You need a Combined Angling Tag and a Columbia River Basin Endorsement."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery coho only, 2 adult salmon a day. Release unclipped coho, because the zone's rules do not let you keep wild salmon. Bait allowed May 15 to July 15. Artificial flies and lures only the rest of the year. You need a Combined Angling Tag and a Columbia River Basin Endorsement.",
+       "uncertain": "The book opens this water for coho without saying hatchery or wild, but the zone's own rule bars keeping wild salmon unless an entry allows it. This app reads that as hatchery coho only. Confirm with ODFW Clackamas, 971-673-6000, before keeping an unclipped coho."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "Catch and release. Bait allowed until July 15, then artificial flies and lures only. A rainbow over 20 inches counts as a steelhead. The book sets no limit on brook or brown trout in streams."
+      }
+     }
+    },
+    "mo2": {
+     "name": "Upper Molalla River, above Turner Creek Bridge",
+     "zone": "Willamette",
+     "note": "The book's Molalla entry stops at Turner Creek Bridge, so the zone rules apply above it. This app takes that to be the South Fork Molalla Road bridge near mile 36.",
+     "species": {
+      "steelhead": {
+       "seasons": [],
+       "text": "Closed all year for salmon and steelhead."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "Catch and release, artificial flies and lures only. The book sets no limit on brook or brown trout in streams."
+      }
+     }
+    },
+    "mk1": {
+     "name": "McKenzie River, mouth to Hayden Bridge",
+     "zone": "Willamette",
+     "note": "Tributaries have their own rules, which are not loaded.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead, and wild steelhead over 24 inches long. 3 adult steelhead a day, and at most 2 of them wild. Release smaller wild steelhead. Artificial flies and lures only. You need a Combined Angling Tag and a Columbia River Basin Endorsement."
+      },
+      "chinook": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery Chinook only, 2 adult salmon a day. Release wild Chinook. Artificial flies and lures only. You need a Combined Angling Tag and a Columbia River Basin Endorsement."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "10-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery coho only, 2 adult salmon a day. Release unclipped coho, because the zone's rules do not let you keep wild salmon. Artificial flies and lures only. You need a Combined Angling Tag and a Columbia River Basin Endorsement.",
+       "uncertain": "The book opens this water for coho without saying hatchery or wild, but the zone's own rule bars keeping wild salmon unless an entry allows it. This app reads that as hatchery coho only. Confirm with ODFW Springfield, 541-726-3515, before keeping an unclipped coho."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "5 hatchery trout a day, no minimum length. Release wild trout, brook trout too. A rainbow over 20 inches counts as a steelhead. Do not fish for bull trout, and release any you hook. Artificial flies and lures only."
+      }
+     }
+    },
+    "mk2": {
+     "name": "McKenzie River, Hayden Bridge to Hendricks Bridge",
+     "zone": "Willamette",
+     "note": "The Walterville Canal comes back in on this stretch, and part of it is closed. Tributaries have their own rules, which are not loaded.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead, and wild steelhead over 24 inches long. 3 adult steelhead a day, and at most 2 of them wild. Release smaller wild steelhead. Bait allowed only May 1 to June 15, with single-point hooks that have a gap of 5/8 inch to 1 inch. Artificial flies and lures only the rest of the year. You need a Combined Angling Tag and a Columbia River Basin Endorsement."
+      },
+      "chinook": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery Chinook only, 2 adult salmon a day. Release wild Chinook. Bait allowed only May 1 to June 15, with single-point hooks that have a gap of 5/8 inch to 1 inch. Artificial flies and lures only the rest of the year. You need a Combined Angling Tag and a Columbia River Basin Endorsement."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "10-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery coho only, 2 adult salmon a day. Release unclipped coho, because the zone's rules do not let you keep wild salmon. Artificial flies and lures only. You need a Combined Angling Tag and a Columbia River Basin Endorsement.",
+       "uncertain": "The book opens this water for coho without saying hatchery or wild, but the zone's own rule bars keeping wild salmon unless an entry allows it. This app reads that as hatchery coho only. Confirm with ODFW Springfield, 541-726-3515, before keeping an unclipped coho."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "5 hatchery trout a day, no minimum length. Release wild trout, brook trout too. A rainbow over 20 inches counts as a steelhead. Do not fish for bull trout, and release any you hook. Artificial flies and lures only."
+      }
+     }
+    },
+    "mk3": {
+     "name": "McKenzie River, Hendricks Bridge to Leaburg Dam",
+     "zone": "Willamette",
+     "note": "Closed within 200 ft below Leaburg Dam and in the tailrace of the Leaburg powerhouse. The Leaburg Canal is closed for about 600 ft from the dam. From the dam down to Trout Creek, about a mile, any weight must be within 6 ft of the lowest hook.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead, and wild steelhead over 24 inches long. 3 adult steelhead a day, and at most 2 of them wild. Release smaller wild steelhead. Bait allowed April 22 to October 31. Artificial flies and lures only the rest of the year. You need a Combined Angling Tag and a Columbia River Basin Endorsement."
+      },
+      "chinook": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery Chinook only, 2 adult salmon a day. Release wild Chinook. Bait allowed April 22 to October 31. Artificial flies and lures only the rest of the year. You need a Combined Angling Tag and a Columbia River Basin Endorsement."
+      },
+      "coho": {
+       "seasons": [],
+       "text": "Closed all year. The book does not open this stretch for coho."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "5 hatchery trout a day, no minimum length. Release wild trout, brook trout too. A rainbow over 20 inches counts as a steelhead. Do not fish for bull trout, and release any you hook. Bait allowed April 22 to October 31. Artificial flies and lures only the rest of the year."
+      }
+     }
+    },
+    "mk4": {
+     "name": "Leaburg Lake",
+     "zone": "Willamette",
+     "note": "The lake behind Leaburg Dam. Closed within 200 ft above the dam. With a Two-Rod Validation you may use two rods.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead, and wild steelhead over 24 inches long. 3 adult steelhead a day, and at most 2 of them wild. Release smaller wild steelhead. Bait allowed April 22 to October 31. Artificial flies and lures only the rest of the year. You need a Combined Angling Tag and a Columbia River Basin Endorsement."
+      },
+      "salmon": {
+       "seasons": [],
+       "text": "Closed all year. The book does not open this stretch for salmon."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "5 hatchery trout a day, no minimum length. Release wild trout. Keep only 1 trout over 20 inches a day. Do not fish for bull trout, and release any you hook. Bait allowed April 22 to October 31. Artificial flies and lures only the rest of the year."
+      }
+     }
+    },
+    "mk5": {
+     "name": "McKenzie River, Leaburg Lake to Forest Glen",
+     "zone": "Willamette",
+     "note": "Bait is allowed only below the Forest Glen boat ramp. Lists of ramps put it at two spots about half a mile apart, so this app ends the stretch at the lower one.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead, and wild steelhead over 24 inches long. 3 adult steelhead a day, and at most 2 of them wild. Release smaller wild steelhead. Bait allowed April 22 to October 31. Artificial flies and lures only the rest of the year. You need a Combined Angling Tag and a Columbia River Basin Endorsement."
+      },
+      "salmon": {
+       "seasons": [],
+       "text": "Closed all year. The book does not open this stretch for salmon."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "5 hatchery trout a day, no minimum length. Release wild trout, brook trout too. A rainbow over 20 inches counts as a steelhead. Do not fish for bull trout, and release any you hook. Bait allowed April 22 to October 31. Artificial flies and lures only the rest of the year."
+      }
+     }
+    },
+    "mk6": {
+     "name": "Upper McKenzie River, Forest Glen to Trail Bridge Dam",
+     "zone": "Willamette",
+     "note": "Closed from Trail Bridge Dam down to 200 ft below the entrance of the Carmen Spawning Channel, and in the channel itself. The map stops at the dam.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead, and wild steelhead over 24 inches long. 3 adult steelhead a day, and at most 2 of them wild. Release smaller wild steelhead. Artificial flies and lures only. You need a Combined Angling Tag and a Columbia River Basin Endorsement."
+      },
+      "salmon": {
+       "seasons": [],
+       "text": "Closed all year. The book does not open this stretch for salmon."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "5 hatchery trout a day, no minimum length. Release wild trout, brook trout too. A rainbow over 20 inches counts as a steelhead. Do not fish for bull trout, and release any you hook. Artificial flies and lures only."
+      }
+     }
     }
    },
    "closures": [
@@ -3722,6 +4475,66 @@
       36,
       36.41
      ]
+    },
+    {
+     "section": "mk3",
+     "name": "below Leaburg Dam",
+     "closed": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "species": [
+      "steelhead",
+      "chinook",
+      "coho",
+      "trout"
+     ],
+     "approxRiverMiles": [
+      35.4,
+      35.5
+     ]
+    },
+    {
+     "section": "mk4",
+     "name": "above Leaburg Dam",
+     "closed": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "species": [
+      "steelhead",
+      "chinook",
+      "coho",
+      "trout"
+     ],
+     "approxRiverMiles": [
+      35.5,
+      35.6
+     ]
+    },
+    {
+     "section": "mk6",
+     "name": "below Trail Bridge Dam",
+     "closed": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "species": [
+      "steelhead",
+      "chinook",
+      "coho",
+      "trout"
+     ],
+     "approxRiverMiles": [
+      77.8,
+      78.35
+     ]
     }
    ],
    "cautions": [
@@ -3843,6 +4656,111 @@
      "approxRiverMiles": [
       35.6,
       36.41
+     ]
+    },
+    {
+     "section": "mk3",
+     "short": "Closed below Leaburg Dam",
+     "text": "The river is closed all year within 200 ft below Leaburg Dam. The app's miles are an estimate, so look for signs.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      35.2,
+      35.5
+     ]
+    },
+    {
+     "section": "mk4",
+     "short": "Closed near Leaburg Dam",
+     "text": "The lake is closed all year within 200 ft above Leaburg Dam. Stay well clear of the dam in a boat.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      35.5,
+      35.9
+     ]
+    },
+    {
+     "section": "mk3",
+     "short": "Closed tailrace near here",
+     "text": "The tailrace of the Leaburg powerhouse, where its water comes back to the river near mile 29.8, is closed all year. The river is open, but not within 200 ft of a weir or fish barrier.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      29.5,
+      30.1
+     ]
+    },
+    {
+     "section": "mk6",
+     "short": "Closed water starts near here",
+     "text": "The river is closed all year from 200 ft below the Carmen Spawning Channel up to Trail Bridge Dam. The app's mile for the channel is an estimate, so look for signs.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      77.4,
+      78.35
+     ]
+    },
+    {
+     "section": "mk3",
+     "short": "Closed near a fish ladder",
+     "text": "No fishing within 200 ft of the entrance of the McKenzie Hatchery fish ladder, all year. The app puts it near mile 33.2, which is an estimate, so look for signs.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      32.8,
+      33.6
+     ]
+    },
+    {
+     "section": "mk2",
+     "short": "Closed canal near here",
+     "text": "Part of the Walterville Canal, which comes back to the river near mile 17.6, is closed all year between its salmon weir and the river. The river is open, but not within 200 ft of a weir or fish barrier.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      17.3,
+      17.9
+     ]
+    },
+    {
+     "section": "mk3",
+     "short": "Closed canal near here",
+     "text": "The Walterville Bypass Canal, which runs beside the river between about miles 24 and 27, is closed all year from its salmon weir up to the river. The river is open, but not within 200 ft of a weir or fish barrier.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      24.3,
+      27.1
      ]
     }
    ]
@@ -4049,6 +4967,46 @@
    "ssantiam",
    22,
    36.41
+  ],
+  "mo1": [
+   "molalla",
+   0,
+   36.3
+  ],
+  "mo2": [
+   "molalla",
+   36.3,
+   41
+  ],
+  "mk1": [
+   "mckenzie",
+   0,
+   11.1
+  ],
+  "mk2": [
+   "mckenzie",
+   11.1,
+   20.9
+  ],
+  "mk3": [
+   "mckenzie",
+   20.9,
+   35.5
+  ],
+  "mk4": [
+   "mckenzie",
+   35.5,
+   37.1
+  ],
+  "mk5": [
+   "mckenzie",
+   37.1,
+   53.8
+  ],
+  "mk6": [
+   "mckenzie",
+   53.8,
+   78.35
   ]
  }
 }
