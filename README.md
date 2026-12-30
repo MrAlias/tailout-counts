@@ -44,3 +44,9 @@ This is not an official source. Go by [ODFW's regulations](https://myodfw.com/ar
 | Santiam, North Santiam and South Santiam rivers | U.S. Geological Survey, laser, August and September 2023 |
 
 Rivers move, so depths change. These maps are not a guide to safe wading or boating.
+
+## Rivers
+
+[`rivers-v1.json`](https://raw.githubusercontent.com/MrAlias/tailout-counts/main/rivers-v1.json) lists the files in `rivers/`, which hold what the app knows about each river: its line, pools, gauges, usual water, catch, ways to reach it, and the land beside it. The app's own repo writes them, so do not edit or delete them here.
+
+They are worked out from public records of the U.S. Geological Survey, the Oregon Department of Fish and Wildlife, the Forest Service, the Bureau of Land Management, NorWeST and Oregon's state and local governments, and from maps © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright). None of them runs or endorses this. Signs and closure orders decide where people may go.

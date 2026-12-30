@@ -1,0 +1,153 @@
+{
+ "format": 1,
+ "revision": 1,
+ "rules": 3,
+ "needs": 1,
+ "shared": {
+  "path": "rivers/shared-70a7792e3583.json",
+  "sha256": "70a7792e35834db8907adb25e260e84f321894302617d1e952063425b5029c72"
+ },
+ "systems": [
+  {
+   "id": "clackamas",
+   "rivers": {
+    "clackamas": "Clackamas River",
+    "eagle": "Eagle Creek"
+   },
+   "needs": 1,
+   "data": {
+    "path": "rivers/clackamas-ebb413a378bd.json",
+    "sha256": "ebb413a378bdcbf3005f7cb2898948438cd6f643563c9f380e10233e4a90f320"
+   },
+   "land": {
+    "path": "rivers/clackamas-land-7c76863bfdc6.json",
+    "sha256": "7c76863bfdc612028a061821b13688d7541477d6ea4e95785cd174b60dd63b64"
+   }
+  },
+  {
+   "id": "breitenbush",
+   "rivers": {
+    "breitenbush": "Breitenbush River"
+   },
+   "needs": 1,
+   "data": {
+    "path": "rivers/breitenbush-5d9c313c6f12.json",
+    "sha256": "5d9c313c6f1225e3ad4f24c2178f75f4e887b4abb8bfa10edac30876c5858fb2"
+   },
+   "land": {
+    "path": "rivers/breitenbush-land-094f67c8818b.json",
+    "sha256": "094f67c8818bf6a286c8bc705386bd0e7332ec2814066b20931178292597ea67"
+   }
+  },
+  {
+   "id": "sandy",
+   "rivers": {
+    "sandy": "Sandy River"
+   },
+   "needs": 1,
+   "data": {
+    "path": "rivers/sandy-c6d77f5c71bb.json",
+    "sha256": "c6d77f5c71bba4b3717635a1c394afe27d0b10336d22579c47f4250d990764f9"
+   },
+   "land": {
+    "path": "rivers/sandy-land-1f46ccec5e7f.json",
+    "sha256": "1f46ccec5e7f545fe1c5341290aece2ef3d1a7a508838b4be90549e6d5d91684"
+   }
+  },
+  {
+   "id": "wilson",
+   "rivers": {
+    "wilson": "Wilson River"
+   },
+   "needs": 1,
+   "data": {
+    "path": "rivers/wilson-3f1f89d33d54.json",
+    "sha256": "3f1f89d33d543fcf894287f09d4bf36d30b65b1b6b37636522309d278ce0ec35"
+   }
+  },
+  {
+   "id": "nehalem",
+   "rivers": {
+    "nehalem": "Nehalem River",
+    "nfnehalem": "North Fork Nehalem River"
+   },
+   "needs": 1,
+   "data": {
+    "path": "rivers/nehalem-6be8fca8fd53.json",
+    "sha256": "6be8fca8fd537e5dd212233d8b497fe2a0c4069d4a2b212cde036606de0ea72b"
+   },
+   "land": {
+    "path": "rivers/nehalem-land-7e4994f11a1b.json",
+    "sha256": "7e4994f11a1b8814f94b132b834b05fb8e50b161859ba6635704421ac5925c85"
+   }
+  },
+  {
+   "id": "nestucca",
+   "rivers": {
+    "nestucca": "Nestucca River",
+    "threerivers": "Three Rivers"
+   },
+   "needs": 1,
+   "data": {
+    "path": "rivers/nestucca-f2ea6d81154c.json",
+    "sha256": "f2ea6d81154c2e2efb28c92e9268e3656839b1e1b364a33a3f611c0ed69e791a"
+   },
+   "land": {
+    "path": "rivers/nestucca-land-82b6bee9c202.json",
+    "sha256": "82b6bee9c2022dc8e069b65a5d36c181a940f6f556ed341f7913e2115b4f225c"
+   }
+  },
+  {
+   "id": "trask",
+   "rivers": {
+    "trask": "Trask River"
+   },
+   "needs": 1,
+   "data": {
+    "path": "rivers/trask-c15022c2511f.json",
+    "sha256": "c15022c2511f0675ed21f6f1daba4d63e3fcd467445008a0971721a4399ec893"
+   },
+   "land": {
+    "path": "rivers/trask-land-c5728f144ff0.json",
+    "sha256": "c5728f144ff05dcf90885ceb5a316c920e12befa0597f23ffa77bdba1699f0f3"
+   }
+  },
+  {
+   "id": "santiam",
+   "rivers": {
+    "santiam": "Santiam River"
+   },
+   "needs": 1,
+   "data": {
+    "path": "rivers/santiam-c9dfcd675fe3.json",
+    "sha256": "c9dfcd675fe3c59f4469984c651756228654908a28e5811a779f9b0359744bb1"
+   }
+  },
+  {
+   "id": "nsantiam",
+   "rivers": {
+    "nsantiam": "North Santiam River"
+   },
+   "needs": 1,
+   "data": {
+    "path": "rivers/nsantiam-3b174c33d5be.json",
+    "sha256": "3b174c33d5be101f9111775c02d88468d97f95fff9457f2e672cb6c5c98281fc"
+   },
+   "land": {
+    "path": "rivers/nsantiam-land-81497826f095.json",
+    "sha256": "81497826f095453369a431224e3adfb2a687a0466970e4e62d20a44f6b288d13"
+   }
+  },
+  {
+   "id": "ssantiam",
+   "rivers": {
+    "ssantiam": "South Santiam River"
+   },
+   "needs": 1,
+   "data": {
+    "path": "rivers/ssantiam-14cb9ba92f5e.json",
+    "sha256": "14cb9ba92f5e98b4700cc4033a8c7408d325e0ba37cb474eb9c0b31eba4f7aed"
+   }
+  }
+ ]
+}
