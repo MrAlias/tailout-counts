@@ -25,3 +25,9 @@ python3 update.py
 `places` holds `northFork` and `falls`. Each has `through`, the last day counted, and `runs`. A run has the first and last day of its season (`from` and `to`, as month-day) and `years`, named by the year the season starts. A year has `counts`, one number per day from the first day of the season, and `hatchery`, the share of fish with a clipped fin.
 
 A `null` is a day nobody counted. Seasons that the agencies no longer list keep the 0 they were saved with. Negative numbers are ODFW's own corrections. Seasons before the first full one are left out.
+
+## Rules and closures
+
+[`rules-v1.json`](https://raw.githubusercontent.com/MrAlias/tailout-counts/main/rules-v1.json) holds the fishing rules and closed areas that the app shows, in plain words. `checked` is the last day they were compared with ODFW's updates and the closure orders. It is written by a script in the app's own repo, so do not edit it here.
+
+This is not an official source. Go by [ODFW's regulations](https://myodfw.com/articles/regulation-updates), the closure orders and the posted signs.
