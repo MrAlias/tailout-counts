@@ -1,11 +1,11 @@
 {
  "format": 1,
- "revision": 6,
- "rules": 7,
+ "revision": 8,
+ "rules": 8,
  "needs": 1,
  "shared": {
-  "path": "rivers/shared-8f936df83718.json",
-  "sha256": "8f936df83718fd4fb5c522972f44f58b232c247f8fe11a5c7d928e0e6d5f719d"
+  "path": "rivers/shared-2b0857aa1540.json",
+  "sha256": "2b0857aa1540ec1de79575e973f6fb76118f7eb261a34d751a2b00c6a4cb4161"
  },
  "systems": [
   {
@@ -16,8 +16,8 @@
    },
    "needs": 1,
    "data": {
-    "path": "rivers/clackamas-ebb413a378bd.json",
-    "sha256": "ebb413a378bdcbf3005f7cb2898948438cd6f643563c9f380e10233e4a90f320"
+    "path": "rivers/clackamas-7fa323b12969.json",
+    "sha256": "7fa323b12969d206f1b4af3e161667065a85718131e48707064a3b80d5a7aeef"
    },
    "land": {
     "path": "rivers/clackamas-land-15d8d75e90f6.json",
@@ -46,8 +46,8 @@
    },
    "needs": 1,
    "data": {
-    "path": "rivers/sandy-c6d77f5c71bb.json",
-    "sha256": "c6d77f5c71bba4b3717635a1c394afe27d0b10336d22579c47f4250d990764f9"
+    "path": "rivers/sandy-af6ae9f6fea7.json",
+    "sha256": "af6ae9f6fea7ca9b8da2ea570fb2f616ede33c413b9e9fb60039aacaeeda93fc"
    },
    "land": {
     "path": "rivers/sandy-land-6591f68e4d90.json",
@@ -119,8 +119,8 @@
    },
    "needs": 1,
    "data": {
-    "path": "rivers/santiam-c9dfcd675fe3.json",
-    "sha256": "c9dfcd675fe3c59f4469984c651756228654908a28e5811a779f9b0359744bb1"
+    "path": "rivers/santiam-a90557136747.json",
+    "sha256": "a90557136747120244bf473b85d9d4cff94514175d255d8e1826b4037caa5fd1"
    }
   },
   {
@@ -130,8 +130,8 @@
    },
    "needs": 1,
    "data": {
-    "path": "rivers/nsantiam-3b174c33d5be.json",
-    "sha256": "3b174c33d5be101f9111775c02d88468d97f95fff9457f2e672cb6c5c98281fc"
+    "path": "rivers/nsantiam-6729fedf60b7.json",
+    "sha256": "6729fedf60b72d26ff993c8c203c1f8a36233a101c851b6fc209d4ef84869e2d"
    },
    "land": {
     "path": "rivers/nsantiam-land-33127543c4f4.json",
@@ -145,8 +145,8 @@
    },
    "needs": 1,
    "data": {
-    "path": "rivers/ssantiam-14cb9ba92f5e.json",
-    "sha256": "14cb9ba92f5e98b4700cc4033a8c7408d325e0ba37cb474eb9c0b31eba4f7aed"
+    "path": "rivers/ssantiam-4ba656d10427.json",
+    "sha256": "4ba656d10427758a91d7770a28b29351191ed9aabb662d7531417bb862499571"
    }
   },
   {
@@ -171,8 +171,8 @@
    },
    "needs": 1,
    "data": {
-    "path": "rivers/mckenzie-1749cf73dabe.json",
-    "sha256": "1749cf73dabe6dd5e6b045e9d1e8385375053aa0fd344c51dc74e647e35fac3e"
+    "path": "rivers/mckenzie-6ad440a2a320.json",
+    "sha256": "6ad440a2a3207853f8ad1436c3a09581a9d5a2db448d85f2a36d094d4c93cefa"
    },
    "land": {
     "path": "rivers/mckenzie-land-63837a3ffbc3.json",
@@ -186,8 +186,8 @@
    },
    "needs": 1,
    "data": {
-    "path": "rivers/mfwillamette-6310ada286db.json",
-    "sha256": "6310ada286db3f769eb616cba1221d56d90d45c8c524220796b3d4d10761c6bf"
+    "path": "rivers/mfwillamette-730617306c2b.json",
+    "sha256": "730617306c2b0de5469c43516ee254482f75a3ffe9cf9df4ecc486d779714ba1"
    },
    "land": {
     "path": "rivers/mfwillamette-land-8be62de3c5c6.json",
@@ -240,6 +240,54 @@
    "land": {
     "path": "rivers/siuslaw-land-67de166108a5.json",
     "sha256": "67de166108a53da093f20508cd088296bbdf3012e34e94ad4fd6f8d176821159"
+   }
+  },
+  {
+   "id": "necanicum",
+   "rivers": {
+    "necanicum": "Necanicum River"
+   },
+   "needs": 3,
+   "data": {
+    "path": "rivers/necanicum-9c271d14a390.json",
+    "sha256": "9c271d14a3900f021e89df97147792ee373a53f289a17dc4a54e153f4aae2f1a"
+   },
+   "land": {
+    "path": "rivers/necanicum-land-637950dc6d1e.json",
+    "sha256": "637950dc6d1efbe84400331074bb2b01196f835190bd0534a6f18b6695547c1f"
+   }
+  },
+  {
+   "id": "lowercolumbia",
+   "rivers": {
+    "bigcreek": "Big Creek",
+    "gnatcreek": "Gnat Creek",
+    "klaskanine": "Klaskanine River",
+    "nfklaskanine": "North Fork Klaskanine River"
+   },
+   "needs": 3,
+   "data": {
+    "path": "rivers/lowercolumbia-822c68a6a868.json",
+    "sha256": "822c68a6a868aabcad4c295d94f46f5a1127be571a5a18bff959d49b23a7ab93"
+   },
+   "land": {
+    "path": "rivers/lowercolumbia-land-c1f4ad1c8763.json",
+    "sha256": "c1f4ad1c876370cb0c60e04ad096be6c0dbbb524fab09cf05f56246b36140236"
+   }
+  },
+  {
+   "id": "salmonriver",
+   "rivers": {
+    "salmonriver": "Salmon River"
+   },
+   "needs": 3,
+   "data": {
+    "path": "rivers/salmonriver-a4107dd0e4ef.json",
+    "sha256": "a4107dd0e4efb1c2eaddb6cfc2c4d569bd0651eb6bfd41c2839da8358a902c26"
+   },
+   "land": {
+    "path": "rivers/salmonriver-land-a418dee855db.json",
+    "sha256": "a418dee855dbdc87911472a58b450fea59572f1855102cb7194bcd3a24d3bb68"
    }
   }
  ]

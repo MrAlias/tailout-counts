@@ -1,6 +1,6 @@
 {
  "format": 1,
- "revision": 7,
+ "revision": 8,
  "checked": "2026-12-30",
  "books": [
   {
@@ -1338,6 +1338,490 @@
         [
          "05-22",
          "08-31"
+        ]
+       ],
+       "text": "2 trout a day, 8 inch minimum, only 1 of them over 20 inches. A rainbow over 16 inches counts as a steelhead, so release it unless it is a hatchery fish and steelhead are open. Artificial flies and lures only from May 22 to August 31 above tidewater."
+      }
+     }
+    },
+    "ne1": {
+     "name": "Necanicum River, mouth to the Highway 53 bridge",
+     "zone": "Northwest",
+     "note": "Closed to all fishing from April 1 to May 21. Every tributary is closed, apart from the tidewater of Neawanna Creek below the 12th Avenue bridge, which has the same rules as the river. The river above the Highway 53 bridge is closed.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ],
+        [
+         "05-22",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead only. Release wild steelhead. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. Artificial flies and lures only from May 22 to August 31 above tidewater."
+      },
+      "chinook": {
+       "seasons": [
+        [
+         "05-22",
+         "12-31"
+        ]
+       ],
+       "text": "2 adult salmon and steelhead a day combined. Artificial flies and lures only from May 22 to August 31 above tidewater. Seasons and limits for wild Chinook are set each year, so check ODFW's updates before you go."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ],
+        [
+         "05-22",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery coho only, and only while Chinook or steelhead are open here. Release wild coho. 2 adult salmon and steelhead a day combined. Artificial flies and lures only from May 22 to August 31 above tidewater. ODFW decides before September each year whether to open a wild coho season, so check its updates."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "2 trout a day, 8 inch minimum, only 1 of them over 20 inches. A rainbow over 16 inches counts as a steelhead, so release it unless it is a hatchery fish and steelhead are open. Artificial flies and lures only from May 22 to August 31 above tidewater."
+      }
+     }
+    },
+    "bi1": {
+     "name": "Big Creek, railroad trestle to the hatchery deadline",
+     "zone": "Northwest",
+     "note": "Closed to all fishing from August 16 to October 15. The hatchery deadline is posted. The app puts it at the hatchery, near mile 3.3, by estimate. Below the railroad trestle the Columbia River rules for Knappa Slough apply, and they are not loaded.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "08-15"
+        ],
+        [
+         "10-16",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead only. Release wild steelhead. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag and a Columbia River Basin Endorsement. Bait allowed."
+      },
+      "chinook": {
+       "seasons": [
+        [
+         "01-01",
+         "08-15"
+        ],
+        [
+         "10-16",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery Chinook only. Release wild Chinook. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag and a Columbia River Basin Endorsement. Bait allowed."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "01-01",
+         "08-15"
+        ],
+        [
+         "10-16",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery coho only, and only while Chinook or steelhead are open here. Release wild coho. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag and a Columbia River Basin Endorsement. Bait allowed."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "08-15"
+        ],
+        [
+         "10-16",
+         "10-31"
+        ]
+       ],
+       "text": "2 trout a day, 8 inch minimum, only 1 of them over 20 inches. A rainbow over 16 inches counts as a steelhead, so release it unless it is a hatchery fish and steelhead are open. Bait allowed."
+      }
+     }
+    },
+    "gn1": {
+     "name": "Gnat Creek, below the Aldrich Point Road bridge",
+     "zone": "Northwest",
+     "note": "This water is part of the Blind Slough and Knappa Slough Select Area, under the Columbia River rules. ODFW can change those during the year, so check its updates. Creeks that run in and are not listed in the book are closed for salmon and steelhead. Trout fishing in them follows the zone season, May 22 to October 31.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead only. Release wild steelhead. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag and a Columbia River Basin Endorsement. Bait allowed in tidewater. Barbed hooks are allowed here."
+      },
+      "chinook": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery Chinook only. Release wild Chinook. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag and a Columbia River Basin Endorsement. Bait allowed in tidewater. Barbed hooks are allowed here."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery coho only, and only while Chinook or steelhead are open here. Release wild coho. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag and a Columbia River Basin Endorsement. Bait allowed in tidewater. Barbed hooks are allowed here."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "2 trout a day, 8 inch minimum, only 1 of them over 20 inches. A rainbow over 16 inches counts as a steelhead, so release it unless it is a hatchery fish and steelhead are open. Bait allowed in tidewater."
+      }
+     }
+    },
+    "gn2": {
+     "name": "Gnat Creek, Aldrich Point Road bridge to the falls",
+     "zone": "Northwest",
+     "note": "The map stops near the hatchery. The open water ends at the falls, which the app has not placed. Above them the creek has no salmon or steelhead season. Creeks that run in and are not listed in the book are closed for salmon and steelhead. Trout fishing in them follows the zone season, May 22 to October 31.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead only. Release wild steelhead. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag and a Columbia River Basin Endorsement. Bait allowed."
+      },
+      "chinook": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery Chinook only. Release wild Chinook. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag and a Columbia River Basin Endorsement. Bait allowed."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery coho only, and only while Chinook or steelhead are open here. Release wild coho. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag and a Columbia River Basin Endorsement. Bait allowed."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "2 trout a day, 8 inch minimum, only 1 of them over 20 inches. A rainbow over 16 inches counts as a steelhead, so release it unless it is a hatchery fish and steelhead are open. Bait allowed."
+      }
+     }
+    },
+    "kl1": {
+     "name": "Klaskanine River, mouth to the Youngs River Loop bridge",
+     "zone": "Northwest",
+     "note": "This is tidewater. Creeks that run in and are not listed in the book are closed for salmon and steelhead. Trout fishing in them follows the zone season, May 22 to October 31.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead only. Release wild steelhead. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag and a Columbia River Basin Endorsement. Bait allowed."
+      },
+      "chinook": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery Chinook only. Release wild Chinook. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag and a Columbia River Basin Endorsement. Bait allowed."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery coho only, and only while Chinook or steelhead are open here. Release wild coho. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag and a Columbia River Basin Endorsement. Bait allowed."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "2 trout a day, 8 inch minimum, only 1 of them over 20 inches. A rainbow over 16 inches counts as a steelhead, so release it unless it is a hatchery fish and steelhead are open. Bait allowed."
+      }
+     }
+    },
+    "kl2": {
+     "name": "Klaskanine River, Youngs River Loop bridge to the forks",
+     "zone": "Northwest",
+     "note": "Closed for salmon and steelhead from August 16 to October 15. Creeks that run in and are not listed in the book are closed for salmon and steelhead. Trout fishing in them follows the zone season, May 22 to October 31.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "08-15"
+        ],
+        [
+         "10-16",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead only. Release wild steelhead. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag and a Columbia River Basin Endorsement. Bait allowed."
+      },
+      "chinook": {
+       "seasons": [
+        [
+         "01-01",
+         "08-15"
+        ],
+        [
+         "10-16",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery Chinook only. Release wild Chinook. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag and a Columbia River Basin Endorsement. Bait allowed."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "01-01",
+         "08-15"
+        ],
+        [
+         "10-16",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery coho only, and only while Chinook or steelhead are open here. Release wild coho. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag and a Columbia River Basin Endorsement. Bait allowed."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "2 trout a day, 8 inch minimum, only 1 of them over 20 inches. A rainbow over 16 inches counts as a steelhead, so release it unless it is a hatchery fish and steelhead are open. Bait allowed."
+      }
+     }
+    },
+    "nk1": {
+     "name": "North Fork Klaskanine River, mouth to the hatchery dam",
+     "zone": "Northwest",
+     "note": "Closed for salmon and steelhead from August 16 to October 15. From August 1 to November 30 all fishing is closed between the posted hatchery deadline and the dam. Creeks that run in and are not listed in the book are closed for salmon and steelhead. Trout fishing in them follows the zone season, May 22 to October 31.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "08-15"
+        ],
+        [
+         "10-16",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead only. Release wild steelhead. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag and a Columbia River Basin Endorsement. Bait allowed."
+      },
+      "chinook": {
+       "seasons": [
+        [
+         "01-01",
+         "08-15"
+        ],
+        [
+         "10-16",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery Chinook only. Release wild Chinook. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag and a Columbia River Basin Endorsement. Bait allowed."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "01-01",
+         "08-15"
+        ],
+        [
+         "10-16",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery coho only, and only while Chinook or steelhead are open here. Release wild coho. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag and a Columbia River Basin Endorsement. Bait allowed."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "2 trout a day, 8 inch minimum, only 1 of them over 20 inches. A rainbow over 16 inches counts as a steelhead, so release it unless it is a hatchery fish and steelhead are open. Bait allowed."
+      }
+     }
+    },
+    "sa1": {
+     "name": "Salmon River, mouth to the Knight Park boat ramp",
+     "zone": "Northwest",
+     "note": "Creeks that run in and are not listed in the book are closed for salmon and steelhead. Trout fishing in them follows the zone season, May 22 to October 31.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ],
+        [
+         "08-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead, and wild steelhead up to 1 a day and 3 a year. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. Artificial flies and lures only from May 22 to August 31 above tidewater."
+      },
+      "chinook": {
+       "seasons": [
+        [
+         "08-01",
+         "12-31"
+        ]
+       ],
+       "text": "2 adult salmon and steelhead a day combined. Artificial flies and lures only from May 22 to August 31 above tidewater. From August 1 to December 31, keep no more than 10 adult wild Chinook in all from the Salmon River. Seasons and limits for wild Chinook are set each year, so check ODFW's updates before you go."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ],
+        [
+         "08-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery coho only, and only while Chinook or steelhead are open here. Release wild coho. 2 adult salmon and steelhead a day combined. Artificial flies and lures only from May 22 to August 31 above tidewater. ODFW decides before September each year whether to open a wild coho season, so check its updates."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "2 trout a day, 8 inch minimum, only 1 of them over 20 inches. A rainbow over 16 inches counts as a steelhead, so release it unless it is a hatchery fish and steelhead are open. Artificial flies and lures only from May 22 to August 31 above tidewater."
+      }
+     }
+    },
+    "sa2": {
+     "name": "Salmon River, Knight Park to the bridge near milepost 9",
+     "zone": "Northwest",
+     "note": "For bobber fishing from September 1 to December 31, use one single-point hook, a leader no longer than 36 inches, any weight within 36 inches of the hook, and a bobber that holds it all off the bottom. Creeks that run in and are not listed in the book are closed for salmon and steelhead. Trout fishing in them follows the zone season, May 22 to October 31.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ],
+        [
+         "08-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead, and wild steelhead up to 1 a day and 3 a year. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. Artificial flies and lures only from May 22 to August 31 above tidewater. From September 1 to December 31, use only a metal lure with a single-point hook, or fly fish, or bobber fish."
+      },
+      "chinook": {
+       "seasons": [
+        [
+         "08-01",
+         "12-31"
+        ]
+       ],
+       "text": "2 adult salmon and steelhead a day combined. Artificial flies and lures only from May 22 to August 31 above tidewater. From September 1 to December 31, use only a metal lure with a single-point hook, or fly fish, or bobber fish. From August 1 to December 31, keep no more than 10 adult wild Chinook in all from the Salmon River. Seasons and limits for wild Chinook are set each year, so check ODFW's updates before you go."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ],
+        [
+         "08-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery coho only, and only while Chinook or steelhead are open here. Release wild coho. 2 adult salmon and steelhead a day combined. Artificial flies and lures only from May 22 to August 31 above tidewater. From September 1 to December 31, use only a metal lure with a single-point hook, or fly fish, or bobber fish. ODFW decides before September each year whether to open a wild coho season, so check its updates."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "2 trout a day, 8 inch minimum, only 1 of them over 20 inches. A rainbow over 16 inches counts as a steelhead, so release it unless it is a hatchery fish and steelhead are open. Artificial flies and lures only from May 22 to August 31 above tidewater. From September 1 to December 31, use only a metal lure with a single-point hook, or fly fish, or bobber fish."
+      }
+     }
+    },
+    "sa3": {
+     "name": "Salmon River, bridge near milepost 9 to Sulphur Creek",
+     "zone": "Northwest",
+     "note": "The river above Sulphur Creek is not listed for salmon or steelhead. Creeks that run in and are not listed in the book are closed for salmon and steelhead. Trout fishing in them follows the zone season, May 22 to October 31.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ],
+        [
+         "08-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead, and wild steelhead up to 1 a day and 3 a year. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. Artificial flies and lures only from May 22 to August 31 above tidewater."
+      },
+      "salmon": {
+       "seasons": [],
+       "text": "Closed all year for salmon."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
         ]
        ],
        "text": "2 trout a day, 8 inch minimum, only 1 of them over 20 inches. A rainbow over 16 inches counts as a steelhead, so release it unless it is a hatchery fish and steelhead are open. Artificial flies and lures only from May 22 to August 31 above tidewater."
@@ -2726,6 +3210,44 @@
      ]
     },
     {
+     "section": "nk1",
+     "name": "Klaskanine Hatchery deadline",
+     "closed": [
+      [
+       "08-01",
+       "11-30"
+      ]
+     ],
+     "species": [
+      "steelhead",
+      "chinook",
+      "coho",
+      "trout"
+     ],
+     "approxRiverMiles": [
+      1.8,
+      1.9
+     ]
+    },
+    {
+     "section": "ne1",
+     "name": "December 2026 Chinook",
+     "closed": [
+      [
+       "12-01",
+       "12-31"
+      ]
+     ],
+     "species": [
+      "chinook"
+     ],
+     "whole": true,
+     "approxRiverMiles": [
+      0,
+      18.6
+     ]
+    },
+    {
      "section": "c2",
      "name": "Faraday Powerhouse",
      "closed": [
@@ -2986,6 +3508,36 @@
      "approxRiverMiles": [
       5,
       5.4
+     ]
+    },
+    {
+     "section": "nk1",
+     "short": "Posted hatchery closure near here",
+     "text": "From August 1 to November 30 all fishing is closed from the posted Klaskanine Hatchery deadline up to the hatchery dam. The app's miles for both are estimates, so look for ODFW's markers.",
+     "dates": [
+      [
+       "08-01",
+       "11-30"
+      ]
+     ],
+     "approxRiverMiles": [
+      1.5,
+      1.9
+     ]
+    },
+    {
+     "section": "bi1",
+     "short": "Hatchery deadline near here",
+     "text": "Fishing for salmon and steelhead ends at the posted Big Creek Hatchery deadline. The app's mile for it is an estimate, so look for the marker.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      3,
+      3.3
      ]
     },
     {
@@ -4503,6 +5055,490 @@
       }
      }
     },
+    "ne1": {
+     "name": "Necanicum River, mouth to the Highway 53 bridge",
+     "zone": "Northwest",
+     "note": "Closed to all fishing from April 1 to May 21. Every tributary is closed, apart from the tidewater of Neawanna Creek below the 12th Avenue bridge, which has the same rules as the river. The river above the Highway 53 bridge is closed.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ],
+        [
+         "05-22",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead only. Release wild steelhead. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. Artificial flies and lures only from May 22 to August 31 above tidewater."
+      },
+      "chinook": {
+       "seasons": [
+        [
+         "05-22",
+         "12-31"
+        ]
+       ],
+       "text": "2 adult salmon and steelhead a day combined. Artificial flies and lures only from May 22 to August 31 above tidewater. Seasons and limits for wild Chinook are set each year, so check ODFW's updates before you go."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ],
+        [
+         "05-22",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery coho only, and only while Chinook or steelhead are open here. Release wild coho. 2 adult salmon and steelhead a day combined. Artificial flies and lures only from May 22 to August 31 above tidewater. ODFW decides before September each year whether to open a wild coho season, so check its updates."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "2 trout a day, 8 inch minimum, only 1 of them over 20 inches. A rainbow over 16 inches counts as a steelhead, so release it unless it is a hatchery fish and steelhead are open. Artificial flies and lures only from May 22 to August 31 above tidewater."
+      }
+     }
+    },
+    "bi1": {
+     "name": "Big Creek, railroad trestle to the hatchery deadline",
+     "zone": "Northwest",
+     "note": "Closed to all fishing from August 16 to October 15. The hatchery deadline is posted. The app puts it at the hatchery, near mile 3.3, by estimate. Below the railroad trestle the Columbia River rules for Knappa Slough apply, and they are not loaded.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "08-15"
+        ],
+        [
+         "10-16",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead only. Release wild steelhead. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag and a Columbia River Basin Endorsement. Bait allowed."
+      },
+      "chinook": {
+       "seasons": [
+        [
+         "01-01",
+         "08-15"
+        ],
+        [
+         "10-16",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery Chinook only. Release wild Chinook. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag and a Columbia River Basin Endorsement. Bait allowed."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "01-01",
+         "08-15"
+        ],
+        [
+         "10-16",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery coho only, and only while Chinook or steelhead are open here. Release wild coho. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag and a Columbia River Basin Endorsement. Bait allowed."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "08-15"
+        ],
+        [
+         "10-16",
+         "10-31"
+        ]
+       ],
+       "text": "2 trout a day, 8 inch minimum, only 1 of them over 20 inches. A rainbow over 16 inches counts as a steelhead, so release it unless it is a hatchery fish and steelhead are open. Bait allowed."
+      }
+     }
+    },
+    "gn1": {
+     "name": "Gnat Creek, below the Aldrich Point Road bridge",
+     "zone": "Northwest",
+     "note": "This water is part of the Blind Slough and Knappa Slough Select Area, under the Columbia River rules. ODFW can change those during the year, so check its updates. Creeks that run in and are not listed in the book are closed for salmon and steelhead. Trout fishing in them follows the zone season, May 22 to October 31.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead only. Release wild steelhead. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag and a Columbia River Basin Endorsement. Bait allowed in tidewater. Barbed hooks are allowed here."
+      },
+      "chinook": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery Chinook only. Release wild Chinook. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag and a Columbia River Basin Endorsement. Bait allowed in tidewater. Barbed hooks are allowed here."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery coho only, and only while Chinook or steelhead are open here. Release wild coho. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag and a Columbia River Basin Endorsement. Bait allowed in tidewater. Barbed hooks are allowed here."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "2 trout a day, 8 inch minimum, only 1 of them over 20 inches. A rainbow over 16 inches counts as a steelhead, so release it unless it is a hatchery fish and steelhead are open. Bait allowed in tidewater."
+      }
+     }
+    },
+    "gn2": {
+     "name": "Gnat Creek, Aldrich Point Road bridge to the falls",
+     "zone": "Northwest",
+     "note": "The map stops near the hatchery. The open water ends at the falls, which the app has not placed. Above them the creek has no salmon or steelhead season. Creeks that run in and are not listed in the book are closed for salmon and steelhead. Trout fishing in them follows the zone season, May 22 to October 31.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead only. Release wild steelhead. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag and a Columbia River Basin Endorsement. Bait allowed."
+      },
+      "chinook": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery Chinook only. Release wild Chinook. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag and a Columbia River Basin Endorsement. Bait allowed."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery coho only, and only while Chinook or steelhead are open here. Release wild coho. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag and a Columbia River Basin Endorsement. Bait allowed."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "2 trout a day, 8 inch minimum, only 1 of them over 20 inches. A rainbow over 16 inches counts as a steelhead, so release it unless it is a hatchery fish and steelhead are open. Bait allowed."
+      }
+     }
+    },
+    "kl1": {
+     "name": "Klaskanine River, mouth to the Youngs River Loop bridge",
+     "zone": "Northwest",
+     "note": "This is tidewater. Creeks that run in and are not listed in the book are closed for salmon and steelhead. Trout fishing in them follows the zone season, May 22 to October 31.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead only. Release wild steelhead. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag and a Columbia River Basin Endorsement. Bait allowed."
+      },
+      "chinook": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery Chinook only. Release wild Chinook. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag and a Columbia River Basin Endorsement. Bait allowed."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery coho only, and only while Chinook or steelhead are open here. Release wild coho. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag and a Columbia River Basin Endorsement. Bait allowed."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "2 trout a day, 8 inch minimum, only 1 of them over 20 inches. A rainbow over 16 inches counts as a steelhead, so release it unless it is a hatchery fish and steelhead are open. Bait allowed."
+      }
+     }
+    },
+    "kl2": {
+     "name": "Klaskanine River, Youngs River Loop bridge to the forks",
+     "zone": "Northwest",
+     "note": "Closed for salmon and steelhead from August 16 to October 15. Creeks that run in and are not listed in the book are closed for salmon and steelhead. Trout fishing in them follows the zone season, May 22 to October 31.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "08-15"
+        ],
+        [
+         "10-16",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead only. Release wild steelhead. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag and a Columbia River Basin Endorsement. Bait allowed."
+      },
+      "chinook": {
+       "seasons": [
+        [
+         "01-01",
+         "08-15"
+        ],
+        [
+         "10-16",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery Chinook only. Release wild Chinook. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag and a Columbia River Basin Endorsement. Bait allowed."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "01-01",
+         "08-15"
+        ],
+        [
+         "10-16",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery coho only, and only while Chinook or steelhead are open here. Release wild coho. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag and a Columbia River Basin Endorsement. Bait allowed."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "2 trout a day, 8 inch minimum, only 1 of them over 20 inches. A rainbow over 16 inches counts as a steelhead, so release it unless it is a hatchery fish and steelhead are open. Bait allowed."
+      }
+     }
+    },
+    "nk1": {
+     "name": "North Fork Klaskanine River, mouth to the hatchery dam",
+     "zone": "Northwest",
+     "note": "Closed for salmon and steelhead from August 16 to October 15. From August 1 to November 30 all fishing is closed between the posted hatchery deadline and the dam. Creeks that run in and are not listed in the book are closed for salmon and steelhead. Trout fishing in them follows the zone season, May 22 to October 31.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "08-15"
+        ],
+        [
+         "10-16",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead only. Release wild steelhead. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag and a Columbia River Basin Endorsement. Bait allowed."
+      },
+      "chinook": {
+       "seasons": [
+        [
+         "01-01",
+         "08-15"
+        ],
+        [
+         "10-16",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery Chinook only. Release wild Chinook. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag and a Columbia River Basin Endorsement. Bait allowed."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "01-01",
+         "08-15"
+        ],
+        [
+         "10-16",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery coho only, and only while Chinook or steelhead are open here. Release wild coho. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag and a Columbia River Basin Endorsement. Bait allowed."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "2 trout a day, 8 inch minimum, only 1 of them over 20 inches. A rainbow over 16 inches counts as a steelhead, so release it unless it is a hatchery fish and steelhead are open. Bait allowed."
+      }
+     }
+    },
+    "sa1": {
+     "name": "Salmon River, mouth to the Knight Park boat ramp",
+     "zone": "Northwest",
+     "note": "Creeks that run in and are not listed in the book are closed for salmon and steelhead. Trout fishing in them follows the zone season, May 22 to October 31.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ],
+        [
+         "08-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead, and wild steelhead up to 1 a day and 3 a year. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. Artificial flies and lures only from May 22 to August 31 above tidewater."
+      },
+      "chinook": {
+       "seasons": [
+        [
+         "08-01",
+         "12-31"
+        ]
+       ],
+       "text": "2 adult salmon and steelhead a day combined. Artificial flies and lures only from May 22 to August 31 above tidewater. Seasons and limits for wild Chinook are set each year, so check ODFW's updates before you go."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ],
+        [
+         "08-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery coho only, and only while Chinook or steelhead are open here. Release wild coho. 2 adult salmon and steelhead a day combined. Artificial flies and lures only from May 22 to August 31 above tidewater. ODFW decides before September each year whether to open a wild coho season, so check its updates."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "2 trout a day, 8 inch minimum, only 1 of them over 20 inches. A rainbow over 16 inches counts as a steelhead, so release it unless it is a hatchery fish and steelhead are open. Artificial flies and lures only from May 22 to August 31 above tidewater."
+      }
+     }
+    },
+    "sa2": {
+     "name": "Salmon River, Knight Park to the bridge near milepost 9",
+     "zone": "Northwest",
+     "note": "For bobber fishing from September 1 to December 31, use one single-point hook, a leader no longer than 36 inches, any weight within 36 inches of the hook, and a bobber that holds it all off the bottom. Creeks that run in and are not listed in the book are closed for salmon and steelhead. Trout fishing in them follows the zone season, May 22 to October 31.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ],
+        [
+         "08-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead, and wild steelhead up to 1 a day and 3 a year. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. Artificial flies and lures only from May 22 to August 31 above tidewater. From September 1 to December 31, use only a metal lure with a single-point hook, or fly fish, or bobber fish."
+      },
+      "chinook": {
+       "seasons": [
+        [
+         "08-01",
+         "12-31"
+        ]
+       ],
+       "text": "2 adult salmon and steelhead a day combined. Artificial flies and lures only from May 22 to August 31 above tidewater. From September 1 to December 31, use only a metal lure with a single-point hook, or fly fish, or bobber fish. Seasons and limits for wild Chinook are set each year, so check ODFW's updates before you go."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ],
+        [
+         "08-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery coho only, and only while Chinook or steelhead are open here. Release wild coho. 2 adult salmon and steelhead a day combined. Artificial flies and lures only from May 22 to August 31 above tidewater. From September 1 to December 31, use only a metal lure with a single-point hook, or fly fish, or bobber fish. ODFW decides before September each year whether to open a wild coho season, so check its updates."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "2 trout a day, 8 inch minimum, only 1 of them over 20 inches. A rainbow over 16 inches counts as a steelhead, so release it unless it is a hatchery fish and steelhead are open. Artificial flies and lures only from May 22 to August 31 above tidewater. From September 1 to December 31, use only a metal lure with a single-point hook, or fly fish, or bobber fish."
+      }
+     }
+    },
+    "sa3": {
+     "name": "Salmon River, bridge near milepost 9 to Sulphur Creek",
+     "zone": "Northwest",
+     "note": "The river above Sulphur Creek is not listed for salmon or steelhead. Creeks that run in and are not listed in the book are closed for salmon and steelhead. Trout fishing in them follows the zone season, May 22 to October 31.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ],
+        [
+         "08-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead, and wild steelhead up to 1 a day and 3 a year. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. Artificial flies and lures only from May 22 to August 31 above tidewater."
+      },
+      "salmon": {
+       "seasons": [],
+       "text": "Closed all year for salmon."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "2 trout a day, 8 inch minimum, only 1 of them over 20 inches. A rainbow over 16 inches counts as a steelhead, so release it unless it is a hatchery fish and steelhead are open. Artificial flies and lures only from May 22 to August 31 above tidewater."
+      }
+     }
+    },
     "c1": {
      "name": "Clackamas River, mouth to River Mill Dam",
      "zone": "Willamette",
@@ -5723,6 +6759,26 @@
      ]
     },
     {
+     "section": "nk1",
+     "name": "Klaskanine Hatchery deadline",
+     "closed": [
+      [
+       "08-01",
+       "11-30"
+      ]
+     ],
+     "species": [
+      "steelhead",
+      "chinook",
+      "coho",
+      "trout"
+     ],
+     "approxRiverMiles": [
+      1.8,
+      1.9
+     ]
+    },
+    {
      "section": "c2",
      "name": "Faraday Powerhouse",
      "closed": [
@@ -5983,6 +7039,36 @@
      "approxRiverMiles": [
       5,
       5.4
+     ]
+    },
+    {
+     "section": "nk1",
+     "short": "Posted hatchery closure near here",
+     "text": "From August 1 to November 30 all fishing is closed from the posted Klaskanine Hatchery deadline up to the hatchery dam. The app's miles for both are estimates, so look for ODFW's markers.",
+     "dates": [
+      [
+       "08-01",
+       "11-30"
+      ]
+     ],
+     "approxRiverMiles": [
+      1.5,
+      1.9
+     ]
+    },
+    {
+     "section": "bi1",
+     "short": "Hatchery deadline near here",
+     "text": "Fishing for salmon and steelhead ends at the posted Big Creek Hatchery deadline. The app's mile for it is an estimate, so look for the marker.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      3,
+      3.3
      ]
     },
     {
@@ -6490,6 +7576,56 @@
    "lakecr",
    2.5,
    17.9
+  ],
+  "ne1": [
+   "necanicum",
+   0,
+   18.6
+  ],
+  "bi1": [
+   "bigcreek",
+   0,
+   3.3
+  ],
+  "gn1": [
+   "gnatcreek",
+   0,
+   1.3
+  ],
+  "gn2": [
+   "gnatcreek",
+   1.3,
+   4.8
+  ],
+  "kl1": [
+   "klaskanine",
+   0,
+   1.6
+  ],
+  "kl2": [
+   "klaskanine",
+   1.6,
+   2.9
+  ],
+  "nk1": [
+   "nfklaskanine",
+   0,
+   1.9
+  ],
+  "sa1": [
+   "salmonriver",
+   0,
+   0.9
+  ],
+  "sa2": [
+   "salmonriver",
+   0.9,
+   13.4
+  ],
+  "sa3": [
+   "salmonriver",
+   13.4,
+   13.9
   ]
  }
 }
