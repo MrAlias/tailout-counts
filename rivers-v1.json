@@ -1,11 +1,11 @@
 {
  "format": 1,
- "revision": 17,
+ "revision": 18,
  "rules": 14,
  "needs": 1,
  "shared": {
-  "path": "rivers/shared-84a6baebef7d.json",
-  "sha256": "84a6baebef7d7c4d992594d78970b27e79afd3061fd3b70a5429aa842d3eed82"
+  "path": "rivers/shared-d2a9d34265a1.json",
+  "sha256": "d2a9d34265a17caf3021422efcb7aeca48d3090ff4f223fd58e04785545a83f7"
  },
  "systems": [
   {
