@@ -1,6 +1,6 @@
 {
  "format": 1,
- "revision": 10,
+ "revision": 11,
  "checked": "2026-12-30",
  "books": [
   {
@@ -409,6 +409,188 @@
         ]
        ],
        "text": "Up to 5 hatchery rainbow trout a day, each at least 8 inches long. Release wild rainbow trout. A rainbow over 20 inches counts as a steelhead. Bull trout are closed, so release any you catch. Bait allowed."
+      }
+     }
+    },
+    "um1": {
+     "name": "Umatilla River, Highway 730 bridge to Threemile Dam",
+     "zone": "Northeast",
+     "note": "Below the Highway 730 bridge the Columbia River's rules apply. ODFW's Pendleton office is 541-276-2344.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "04-30"
+        ],
+        [
+         "09-01",
+         "12-31"
+        ]
+       ],
+       "text": "September 1 to April 30. Hatchery steelhead only. From November 13, 2026 to April 30, 2027 the limit is 1 a day. Before that, 3 adult steelhead, coho and fall Chinook a day in all. Release wild steelhead. You need a Combined Angling Tag and a Columbia River Basin Endorsement. Bait allowed.",
+       "periods": [
+        [
+         "01-01",
+         "04-30",
+         "Hatchery steelhead only. 3 adult steelhead, coho and fall Chinook a day in all."
+        ],
+        [
+         "09-01",
+         "11-12",
+         "Hatchery steelhead only. 3 adult steelhead, coho and fall Chinook a day in all."
+        ],
+        [
+         "11-13",
+         "12-31",
+         "Hatchery steelhead, 1 a day from November 13."
+        ]
+       ]
+      },
+      "chinook": {
+       "seasons": [
+        [
+         "04-16",
+         "06-10"
+        ],
+        [
+         "09-01",
+         "11-30"
+        ]
+       ],
+       "text": "April 16 to June 10: hatchery spring Chinook only, 2 adults and 5 jacks a day. September 1 to November 30: fall Chinook. 3 adult steelhead, coho and fall Chinook a day in all. 5 jack salmon a day. You need a Combined Angling Tag and a Columbia River Basin Endorsement. Bait allowed.",
+       "periods": [
+        [
+         "04-16",
+         "06-10",
+         "Hatchery spring Chinook only until June 10. 2 adults and 5 jacks a day."
+        ],
+        [
+         "09-01",
+         "11-30",
+         "Open for fall Chinook. 3 adult steelhead, coho and fall Chinook a day in all. 5 jack salmon."
+        ]
+       ],
+       "uncertain": "ODFW can close Chinook here early. In 2026 it closed the spring season on May 30 and the fall season on September 22. Check its updates before you go."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "09-01",
+         "11-30"
+        ]
+       ],
+       "text": "September 1 to November 30. 3 adult steelhead, coho and fall Chinook a day in all. 5 jack salmon a day. You need a Combined Angling Tag and a Columbia River Basin Endorsement. Bait allowed."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "May 22 to October 31. 2 trout a day, each at least 8 inches long. A rainbow over 20 inches counts as a steelhead. Bull trout are closed, so release any you catch. Bait allowed."
+      }
+     }
+    },
+    "um2": {
+     "name": "Umatilla River, Threemile Dam to the reservation line, above the Highway 11 bridge",
+     "zone": "Northeast",
+     "note": "The Umatilla Indian Reservation starts about 0.7 miles above the Highway 11 bridge in Pendleton. Fishing there takes a tribal permit: 541-276-3165.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "04-30"
+        ],
+        [
+         "09-01",
+         "12-31"
+        ]
+       ],
+       "text": "September 1 to April 30. Hatchery steelhead only. 3 adult steelhead, coho and fall Chinook a day in all. Release wild steelhead. You need a Combined Angling Tag and a Columbia River Basin Endorsement. Bait allowed."
+      },
+      "chinook": {
+       "seasons": [
+        [
+         "04-16",
+         "06-30"
+        ],
+        [
+         "09-01",
+         "11-30"
+        ]
+       ],
+       "text": "April 16 to June 30: hatchery spring Chinook only, 2 adults and 5 jacks a day. September 1 to November 30: fall Chinook. 3 adult steelhead, coho and fall Chinook a day in all. 5 jack salmon a day. You need a Combined Angling Tag and a Columbia River Basin Endorsement. Bait allowed.",
+       "periods": [
+        [
+         "04-16",
+         "06-30",
+         "Hatchery spring Chinook only until June 30. 2 adults and 5 jacks a day."
+        ],
+        [
+         "09-01",
+         "11-30",
+         "Open for fall Chinook. 3 adult steelhead, coho and fall Chinook a day in all. 5 jack salmon."
+        ]
+       ],
+       "uncertain": "ODFW can close Chinook here early. In 2026 it closed the spring season on May 30. Check its updates before you go."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "09-01",
+         "11-30"
+        ]
+       ],
+       "text": "September 1 to November 30. 3 adult steelhead, coho and fall Chinook a day in all. 5 jack salmon a day. You need a Combined Angling Tag and a Columbia River Basin Endorsement. Bait allowed."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "May 22 to October 31. 2 trout a day, each at least 8 inches long. A rainbow over 20 inches counts as a steelhead. Bull trout are closed, so release any you catch. Bait allowed."
+      }
+     }
+    },
+    "im1": {
+     "name": "Imnaha River, mouth to Big Sheep Creek",
+     "zone": "Northeast",
+     "note": "Above Big Sheep Creek, at the town of Imnaha, the river is closed to steelhead.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "04-30"
+        ],
+        [
+         "09-01",
+         "12-31"
+        ]
+       ],
+       "text": "September 1 to April 30. Hatchery steelhead only, 3 a day. Release wild steelhead. You need a Combined Angling Tag and a Columbia River Basin Endorsement. Bait allowed."
+      },
+      "chinook": {
+       "seasons": [],
+       "text": "Closed all year for Chinook, unless ODFW opens a season."
+      },
+      "coho": {
+       "seasons": [],
+       "text": "Closed all year for coho."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Up to 5 hatchery rainbow trout a day, each at least 8 inches long. Release wild rainbow trout. A rainbow over 20 inches counts as a steelhead. You may fish for bull trout, but release every one. From May 1 to August 31, the hook gap may be no more than 3/8 inch. Bait allowed."
       }
      }
     },
@@ -3503,6 +3685,60 @@
      ]
     },
     {
+     "section": "um1",
+     "name": "Spring Chinook closed from May 30, 2026",
+     "closed": [
+      [
+       "05-30",
+       "06-30"
+      ]
+     ],
+     "species": [
+      "chinook"
+     ],
+     "whole": true,
+     "approxRiverMiles": [
+      0,
+      3.35
+     ]
+    },
+    {
+     "section": "um2",
+     "name": "Spring Chinook closed from May 30, 2026",
+     "closed": [
+      [
+       "05-30",
+       "06-30"
+      ]
+     ],
+     "species": [
+      "chinook"
+     ],
+     "whole": true,
+     "approxRiverMiles": [
+      3.35,
+      56
+     ]
+    },
+    {
+     "section": "um1",
+     "name": "Fall Chinook closed from September 22, 2026",
+     "closed": [
+      [
+       "09-22",
+       "11-30"
+      ]
+     ],
+     "species": [
+      "chinook"
+     ],
+     "whole": true,
+     "approxRiverMiles": [
+      0,
+      3.35
+     ]
+    },
+    {
      "section": "w2",
      "name": "December 2026 Chinook",
      "closed": [
@@ -4065,6 +4301,36 @@
      "approxRiverMiles": [
       69.7,
       101.6
+     ]
+    },
+    {
+     "section": "um1",
+     "short": "Little water in summer",
+     "text": "Farms take most of the river in summer. Near the mouth it usually runs at about 80 cfs in early August, so expect shallow, warm water and few fish.",
+     "dates": [
+      [
+       "07-01",
+       "09-15"
+      ]
+     ],
+     "approxRiverMiles": [
+      0,
+      3.35
+     ]
+    },
+    {
+     "section": "im1",
+     "short": "Rough dirt road below the pavement",
+     "text": "About 6.5 miles north of Imnaha the pavement ends. Dug Bar Road is steep, one lane wide and slippery when wet or frozen. Take a vehicle with high clearance and no trailer.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      0,
+      16.8
      ]
     },
     {
@@ -4774,6 +5040,183 @@
         ]
        ],
        "text": "Up to 5 hatchery rainbow trout a day, each at least 8 inches long. Release wild rainbow trout. A rainbow over 20 inches counts as a steelhead. Bull trout are closed, so release any you catch. Bait allowed."
+      }
+     }
+    },
+    "um1": {
+     "name": "Umatilla River, Highway 730 bridge to Threemile Dam",
+     "zone": "Northeast",
+     "note": "Below the Highway 730 bridge the Columbia River's rules apply. ODFW's Pendleton office is 541-276-2344.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "04-30"
+        ],
+        [
+         "09-01",
+         "12-31"
+        ]
+       ],
+       "text": "September 1 to April 30. Hatchery steelhead only. From November 13, 2026 to April 30, 2027 the limit is 1 a day. Otherwise 3 adult steelhead, coho and fall Chinook a day in all. Release wild steelhead. You need a Combined Angling Tag and a Columbia River Basin Endorsement. Bait allowed.",
+       "periods": [
+        [
+         "01-01",
+         "04-30",
+         "Hatchery steelhead, 1 a day until April 30."
+        ],
+        [
+         "09-01",
+         "12-31",
+         "Hatchery steelhead only. 3 adult steelhead, coho and fall Chinook a day in all."
+        ]
+       ]
+      },
+      "chinook": {
+       "seasons": [
+        [
+         "04-16",
+         "06-10"
+        ],
+        [
+         "09-01",
+         "11-30"
+        ]
+       ],
+       "text": "April 16 to June 10: hatchery spring Chinook only, 2 adults and 5 jacks a day. September 1 to November 30: fall Chinook. 3 adult steelhead, coho and fall Chinook a day in all. 5 jack salmon a day. You need a Combined Angling Tag and a Columbia River Basin Endorsement. Bait allowed.",
+       "periods": [
+        [
+         "04-16",
+         "06-10",
+         "Hatchery spring Chinook only until June 10. 2 adults and 5 jacks a day."
+        ],
+        [
+         "09-01",
+         "11-30",
+         "Open for fall Chinook. 3 adult steelhead, coho and fall Chinook a day in all. 5 jack salmon."
+        ]
+       ],
+       "uncertain": "ODFW can close Chinook here early. In 2026 it closed the spring season on May 30 and the fall season on September 22. Check its updates before you go."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "09-01",
+         "11-30"
+        ]
+       ],
+       "text": "September 1 to November 30. 3 adult steelhead, coho and fall Chinook a day in all. 5 jack salmon a day. You need a Combined Angling Tag and a Columbia River Basin Endorsement. Bait allowed."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "May 22 to October 31. 2 trout a day, each at least 8 inches long. A rainbow over 20 inches counts as a steelhead. Bull trout are closed, so release any you catch. Bait allowed."
+      }
+     }
+    },
+    "um2": {
+     "name": "Umatilla River, Threemile Dam to the reservation line, above the Highway 11 bridge",
+     "zone": "Northeast",
+     "note": "The Umatilla Indian Reservation starts about 0.7 miles above the Highway 11 bridge in Pendleton. Fishing there takes a tribal permit: 541-276-3165.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "04-30"
+        ],
+        [
+         "09-01",
+         "12-31"
+        ]
+       ],
+       "text": "September 1 to April 30. Hatchery steelhead only. 3 adult steelhead, coho and fall Chinook a day in all. Release wild steelhead. You need a Combined Angling Tag and a Columbia River Basin Endorsement. Bait allowed."
+      },
+      "chinook": {
+       "seasons": [
+        [
+         "04-16",
+         "06-30"
+        ],
+        [
+         "09-01",
+         "11-30"
+        ]
+       ],
+       "text": "April 16 to June 30: hatchery spring Chinook only, 2 adults and 5 jacks a day. September 1 to November 30: fall Chinook. 3 adult steelhead, coho and fall Chinook a day in all. 5 jack salmon a day. You need a Combined Angling Tag and a Columbia River Basin Endorsement. Bait allowed.",
+       "periods": [
+        [
+         "04-16",
+         "06-30",
+         "Hatchery spring Chinook only until June 30. 2 adults and 5 jacks a day."
+        ],
+        [
+         "09-01",
+         "11-30",
+         "Open for fall Chinook. 3 adult steelhead, coho and fall Chinook a day in all. 5 jack salmon."
+        ]
+       ],
+       "uncertain": "ODFW can close Chinook here early. In 2026 it closed the spring season on May 30. Check its updates before you go."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "09-01",
+         "11-30"
+        ]
+       ],
+       "text": "September 1 to November 30. 3 adult steelhead, coho and fall Chinook a day in all. 5 jack salmon a day. You need a Combined Angling Tag and a Columbia River Basin Endorsement. Bait allowed."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "May 22 to October 31. 2 trout a day, each at least 8 inches long. A rainbow over 20 inches counts as a steelhead. Bull trout are closed, so release any you catch. Bait allowed."
+      }
+     }
+    },
+    "im1": {
+     "name": "Imnaha River, mouth to Big Sheep Creek",
+     "zone": "Northeast",
+     "note": "Above Big Sheep Creek, at the town of Imnaha, the river is closed to steelhead.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "04-30"
+        ],
+        [
+         "09-01",
+         "12-31"
+        ]
+       ],
+       "text": "September 1 to April 30. Hatchery steelhead only, 3 a day. Release wild steelhead. You need a Combined Angling Tag and a Columbia River Basin Endorsement. Bait allowed."
+      },
+      "chinook": {
+       "seasons": [],
+       "text": "Closed all year for Chinook, unless ODFW opens a season."
+      },
+      "coho": {
+       "seasons": [],
+       "text": "Closed all year for coho."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Up to 5 hatchery rainbow trout a day, each at least 8 inches long. Release wild rainbow trout. A rainbow over 20 inches counts as a steelhead. You may fish for bull trout, but release every one. From May 1 to August 31, the hook gap may be no more than 3/8 inch. Bait allowed."
       }
      }
     },
@@ -8200,6 +8643,36 @@
      ]
     },
     {
+     "section": "um1",
+     "short": "Little water in summer",
+     "text": "Farms take most of the river in summer. Near the mouth it usually runs at about 80 cfs in early August, so expect shallow, warm water and few fish.",
+     "dates": [
+      [
+       "07-01",
+       "09-15"
+      ]
+     ],
+     "approxRiverMiles": [
+      0,
+      3.35
+     ]
+    },
+    {
+     "section": "im1",
+     "short": "Rough dirt road below the pavement",
+     "text": "About 6.5 miles north of Imnaha the pavement ends. Dug Bar Road is steep, one lane wide and slippery when wet or frozen. Take a vehicle with high clearance and no trailer.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      0,
+      16.8
+     ]
+    },
+    {
      "section": "h1",
      "short": "Posted hatchery closure near here",
      "text": "Water from the posted Cedar Creek Hatchery deadline up to the weir is closed. From June 1 to July 15 the water just below it is for anglers 17 and under only. The app's miles for both are estimates, so look for ODFW's markers.",
@@ -8934,6 +9407,21 @@
    "wallowa",
    7.6,
    41
+  ],
+  "um1": [
+   "umatilla",
+   0,
+   3.35
+  ],
+  "um2": [
+   "umatilla",
+   3.35,
+   56
+  ],
+  "im1": [
+   "imnaha",
+   0,
+   23.5
   ]
  }
 }
