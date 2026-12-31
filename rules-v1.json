@@ -1,6 +1,6 @@
 {
  "format": 1,
- "revision": 6,
+ "revision": 7,
  "checked": "2026-12-30",
  "books": [
   {
@@ -770,7 +770,7 @@
     "si1": {
      "name": "Siletz River and Bay, up to the marker above Ojalla Bridge",
      "zone": "Northwest",
-     "note": "The boundary is a marker sign about 1,200 ft above Ojalla Bridge. The app places it by estimate, so look for the sign. Tributaries are closed unless the book lists them. Drift Creek and Schooner Creek, which run into the bay, have their own rules.",
+     "note": "The boundary is a marker sign about 1,200 ft above Ojalla Bridge. The app places it by estimate, so look for the sign. Creeks that run in and are not listed in the book are closed for salmon and steelhead. Trout fishing in them follows the zone season, May 22 to October 31. Drift Creek and Schooner Creek, which run into the bay, have their own rules.",
      "species": {
       "steelhead": {
        "seasons": [
@@ -825,7 +825,7 @@
     "si2": {
      "name": "Siletz River, marker above Ojalla Bridge to the Illahee boat ramp",
      "zone": "Northwest",
-     "note": "The boundary is a marker sign about 1,200 ft above Ojalla Bridge. The app places it by estimate, so look for the sign. Closed to Chinook from August 1 to October 6. Tributaries are closed unless the book lists them.",
+     "note": "The boundary is a marker sign about 1,200 ft above Ojalla Bridge. The app places it by estimate, so look for the sign. Closed to Chinook from August 1 to October 6. Creeks that run in and are not listed in the book are closed for salmon and steelhead. Trout fishing in them follows the zone season, May 22 to October 31.",
      "species": {
       "steelhead": {
        "seasons": [
@@ -884,7 +884,7 @@
     "si3": {
      "name": "Siletz River, Illahee boat ramp to Moonshine boat ramp",
      "zone": "Northwest",
-     "note": "Closed to Chinook from August 1 to March 31. The upper end is a deadline marker at the Moonshine boat ramp. Tributaries are closed unless the book lists them.",
+     "note": "Closed to Chinook from August 1 to March 31. The upper end is a deadline marker at the Moonshine boat ramp. Creeks that run in and are not listed in the book are closed for salmon and steelhead. Trout fishing in them follows the zone season, May 22 to October 31.",
      "species": {
       "steelhead": {
        "seasons": [
@@ -1071,6 +1071,273 @@
         [
          "05-22",
          "10-31"
+        ]
+       ],
+       "text": "2 trout a day, 8 inch minimum, only 1 of them over 20 inches. A rainbow over 16 inches counts as a steelhead, so release it unless it is a hatchery fish and steelhead are open. Artificial flies and lures only from May 22 to August 31 above tidewater."
+      }
+     }
+    },
+    "sw1": {
+     "name": "Siuslaw River and Bay, up to Lake Creek",
+     "zone": "Northwest",
+     "note": "Creeks that run in and are not listed in the book are closed for salmon and steelhead. Trout fishing in them follows the zone season, May 22 to October 31. The North Fork, Lake Creek and Sweet Creek have their own rules.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ],
+        [
+         "08-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead only. Release wild steelhead. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. Artificial flies and lures only from May 22 to August 31 above tidewater."
+      },
+      "chinook": {
+       "seasons": [
+        [
+         "08-01",
+         "12-31"
+        ]
+       ],
+       "text": "August 1 to December 31. 2 adult salmon and steelhead a day combined. Artificial flies and lures only from May 22 to August 31 above tidewater. From August 1 to December 31, keep no more than 1 adult wild Chinook a day, and 5 in all, from the Siuslaw, its North Fork and Sweet Creek. Seasons and limits for wild Chinook are set each year, so check ODFW's updates before you go."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ],
+        [
+         "08-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery coho only, and only while Chinook or steelhead are open here. Release wild coho. 2 adult salmon and steelhead a day combined. Artificial flies and lures only from May 22 to August 31 above tidewater. ODFW decides before September each year whether to open a wild coho season, so check its updates."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "2 trout a day, 8 inch minimum, only 1 of them over 20 inches. A rainbow over 16 inches counts as a steelhead, so release it unless it is a hatchery fish and steelhead are open. Artificial flies and lures only from May 22 to August 31 above tidewater."
+      }
+     }
+    },
+    "sw2": {
+     "name": "Siuslaw River, Lake Creek to Whittaker Creek",
+     "zone": "Northwest",
+     "note": "Creeks that run in and are not listed in the book are closed for salmon and steelhead. Trout fishing in them follows the zone season, May 22 to October 31. Whittaker Creek and the creeks that run into it are closed all year.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ],
+        [
+         "12-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead only. Release wild steelhead. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. Artificial flies and lures only from May 22 to August 31 above tidewater."
+      },
+      "salmon": {
+       "seasons": [],
+       "text": "Closed all year for salmon."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "2 trout a day, 8 inch minimum, only 1 of them over 20 inches. A rainbow over 16 inches counts as a steelhead, so release it unless it is a hatchery fish and steelhead are open. Artificial flies and lures only from May 22 to August 31 above tidewater."
+      }
+     }
+    },
+    "sw3": {
+     "name": "Siuslaw River, above Whittaker Creek",
+     "zone": "Northwest",
+     "note": "Closed to all fishing from October 1 to November 30. Creeks that run in and are not listed in the book are closed for salmon and steelhead. Trout fishing in them follows the zone season, May 22 to October 31. Whittaker Creek and the creeks that run into it are closed all year.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ],
+        [
+         "12-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead only. Release wild steelhead. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. Artificial flies and lures only from May 22 to August 31 above tidewater."
+      },
+      "salmon": {
+       "seasons": [],
+       "text": "Closed all year for salmon."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "09-30"
+        ]
+       ],
+       "text": "2 trout a day, 8 inch minimum, only 1 of them over 20 inches. A rainbow over 16 inches counts as a steelhead, so release it unless it is a hatchery fish and steelhead are open. Artificial flies and lures only from May 22 to August 31 above tidewater."
+      }
+     }
+    },
+    "ns1": {
+     "name": "North Fork Siuslaw River, mouth to Meadows Bridge",
+     "zone": "Northwest",
+     "note": "The boundary is Meadows Bridge, which the book puts at milepost 11 on North Fork Siuslaw Road. The 2027 book's map shows it about where the county bridge at milepost 11.5 stands, so the app uses that bridge. Just below that bridge, check with ODFW before fishing for Chinook, or for steelhead from August 1 to November 30. Every tributary is closed.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ],
+        [
+         "08-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead only. Release wild steelhead. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. Artificial flies and lures only from May 22 to August 31 above tidewater."
+      },
+      "chinook": {
+       "seasons": [
+        [
+         "08-01",
+         "12-31"
+        ]
+       ],
+       "text": "August 1 to December 31. 2 adult salmon and steelhead a day combined. Artificial flies and lures only from May 22 to August 31 above tidewater. From August 1 to December 31, keep no more than 1 adult wild Chinook a day, and 5 in all, from the Siuslaw, its North Fork and Sweet Creek. Seasons and limits for wild Chinook are set each year, so check ODFW's updates before you go."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ],
+        [
+         "08-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery coho only, and only while Chinook or steelhead are open here. Release wild coho. 2 adult salmon and steelhead a day combined. Artificial flies and lures only from May 22 to August 31 above tidewater. ODFW decides before September each year whether to open a wild coho season, so check its updates."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "2 trout a day, 8 inch minimum, only 1 of them over 20 inches. A rainbow over 16 inches counts as a steelhead, so release it unless it is a hatchery fish and steelhead are open. Artificial flies and lures only from May 22 to August 31 above tidewater."
+      }
+     }
+    },
+    "ns2": {
+     "name": "North Fork Siuslaw River, above Meadows Bridge",
+     "zone": "Northwest",
+     "note": "The boundary is Meadows Bridge, which the book puts at milepost 11 on North Fork Siuslaw Road. The 2027 book's map shows it about where the county bridge at milepost 11.5 stands, so the app uses that bridge. Just below that bridge, check with ODFW before fishing for Chinook, or for steelhead from August 1 to November 30. Every tributary is closed.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ],
+        [
+         "12-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead only. Release wild steelhead. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. Artificial flies and lures only from May 22 to August 31 above tidewater."
+      },
+      "salmon": {
+       "seasons": [],
+       "text": "Closed all year for salmon."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "2 trout a day, 8 inch minimum, only 1 of them over 20 inches. A rainbow over 16 inches counts as a steelhead, so release it unless it is a hatchery fish and steelhead are open. Artificial flies and lures only from May 22 to August 31 above tidewater."
+      }
+     }
+    },
+    "lc1": {
+     "name": "Lake Creek, mouth to Indian Creek",
+     "zone": "Northwest",
+     "note": "Tributaries are closed unless the book lists them.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ],
+        [
+         "12-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead only. Release wild steelhead. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. Artificial flies and lures only from May 22 to August 31 above tidewater."
+      },
+      "salmon": {
+       "seasons": [],
+       "text": "Closed all year for salmon."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "2 trout a day, 8 inch minimum, only 1 of them over 20 inches. A rainbow over 16 inches counts as a steelhead, so release it unless it is a hatchery fish and steelhead are open. Artificial flies and lures only from May 22 to August 31 above tidewater."
+      }
+     }
+    },
+    "lc2": {
+     "name": "Lake Creek, Indian Creek to Fish Creek",
+     "zone": "Northwest",
+     "note": "Closed to all fishing from September 1 to November 30. Tributaries are closed unless the book lists them. This map stops at Fish Creek, and the book does not list the creek above it.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ],
+        [
+         "12-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead only. Release wild steelhead. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. Artificial flies and lures only from May 22 to August 31 above tidewater."
+      },
+      "salmon": {
+       "seasons": [],
+       "text": "Closed all year for salmon."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "08-31"
         ]
        ],
        "text": "2 trout a day, 8 inch minimum, only 1 of them over 20 inches. A rainbow over 16 inches counts as a steelhead, so release it unless it is a hatchery fish and steelhead are open. Artificial flies and lures only from May 22 to August 31 above tidewater."
@@ -3662,7 +3929,7 @@
     "si1": {
      "name": "Siletz River and Bay, up to the marker above Ojalla Bridge",
      "zone": "Northwest",
-     "note": "The boundary is a marker sign about 1,200 ft above Ojalla Bridge. The app places it by estimate, so look for the sign. Tributaries are closed unless the book lists them. Drift Creek and Schooner Creek, which run into the bay, have their own rules.",
+     "note": "The boundary is a marker sign about 1,200 ft above Ojalla Bridge. The app places it by estimate, so look for the sign. Creeks that run in and are not listed in the book are closed for salmon and steelhead. Trout fishing in them follows the zone season, May 22 to October 31. Drift Creek and Schooner Creek, which run into the bay, have their own rules.",
      "species": {
       "steelhead": {
        "seasons": [
@@ -3717,7 +3984,7 @@
     "si2": {
      "name": "Siletz River, marker above Ojalla Bridge to the Illahee boat ramp",
      "zone": "Northwest",
-     "note": "The boundary is a marker sign about 1,200 ft above Ojalla Bridge. The app places it by estimate, so look for the sign. Closed to Chinook from August 1 to October 6. Tributaries are closed unless the book lists them.",
+     "note": "The boundary is a marker sign about 1,200 ft above Ojalla Bridge. The app places it by estimate, so look for the sign. Closed to Chinook from August 1 to October 6. Creeks that run in and are not listed in the book are closed for salmon and steelhead. Trout fishing in them follows the zone season, May 22 to October 31.",
      "species": {
       "steelhead": {
        "seasons": [
@@ -3776,7 +4043,7 @@
     "si3": {
      "name": "Siletz River, Illahee boat ramp to Moonshine boat ramp",
      "zone": "Northwest",
-     "note": "Closed to Chinook from August 1 to March 31. The upper end is a deadline marker at the Moonshine boat ramp. Tributaries are closed unless the book lists them.",
+     "note": "Closed to Chinook from August 1 to March 31. The upper end is a deadline marker at the Moonshine boat ramp. Creeks that run in and are not listed in the book are closed for salmon and steelhead. Trout fishing in them follows the zone season, May 22 to October 31.",
      "species": {
       "steelhead": {
        "seasons": [
@@ -3963,6 +4230,273 @@
         [
          "05-22",
          "10-31"
+        ]
+       ],
+       "text": "2 trout a day, 8 inch minimum, only 1 of them over 20 inches. A rainbow over 16 inches counts as a steelhead, so release it unless it is a hatchery fish and steelhead are open. Artificial flies and lures only from May 22 to August 31 above tidewater."
+      }
+     }
+    },
+    "sw1": {
+     "name": "Siuslaw River and Bay, up to Lake Creek",
+     "zone": "Northwest",
+     "note": "Creeks that run in and are not listed in the book are closed for salmon and steelhead. Trout fishing in them follows the zone season, May 22 to October 31. The North Fork, Lake Creek and Sweet Creek have their own rules.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ],
+        [
+         "08-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead only. Release wild steelhead. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. Artificial flies and lures only from May 22 to August 31 above tidewater."
+      },
+      "chinook": {
+       "seasons": [
+        [
+         "08-01",
+         "12-31"
+        ]
+       ],
+       "text": "August 1 to December 31. 2 adult salmon and steelhead a day combined. Artificial flies and lures only from May 22 to August 31 above tidewater. Seasons and limits for wild Chinook are set each year, so check ODFW's updates before you go."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ],
+        [
+         "08-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery coho only, and only while Chinook or steelhead are open here. Release wild coho. 2 adult salmon and steelhead a day combined. Artificial flies and lures only from May 22 to August 31 above tidewater. ODFW decides before September each year whether to open a wild coho season, so check its updates."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "2 trout a day, 8 inch minimum, only 1 of them over 20 inches. A rainbow over 16 inches counts as a steelhead, so release it unless it is a hatchery fish and steelhead are open. Artificial flies and lures only from May 22 to August 31 above tidewater."
+      }
+     }
+    },
+    "sw2": {
+     "name": "Siuslaw River, Lake Creek to Whittaker Creek",
+     "zone": "Northwest",
+     "note": "Creeks that run in and are not listed in the book are closed for salmon and steelhead. Trout fishing in them follows the zone season, May 22 to October 31. Whittaker Creek and the creeks that run into it are closed all year.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ],
+        [
+         "12-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead only. Release wild steelhead. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. Artificial flies and lures only from May 22 to August 31 above tidewater."
+      },
+      "salmon": {
+       "seasons": [],
+       "text": "Closed all year for salmon."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "2 trout a day, 8 inch minimum, only 1 of them over 20 inches. A rainbow over 16 inches counts as a steelhead, so release it unless it is a hatchery fish and steelhead are open. Artificial flies and lures only from May 22 to August 31 above tidewater."
+      }
+     }
+    },
+    "sw3": {
+     "name": "Siuslaw River, above Whittaker Creek",
+     "zone": "Northwest",
+     "note": "Closed to all fishing from October 1 to November 30. Creeks that run in and are not listed in the book are closed for salmon and steelhead. Trout fishing in them follows the zone season, May 22 to October 31. Whittaker Creek and the creeks that run into it are closed all year.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ],
+        [
+         "12-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead only. Release wild steelhead. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. Artificial flies and lures only from May 22 to August 31 above tidewater."
+      },
+      "salmon": {
+       "seasons": [],
+       "text": "Closed all year for salmon."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "09-30"
+        ]
+       ],
+       "text": "2 trout a day, 8 inch minimum, only 1 of them over 20 inches. A rainbow over 16 inches counts as a steelhead, so release it unless it is a hatchery fish and steelhead are open. Artificial flies and lures only from May 22 to August 31 above tidewater."
+      }
+     }
+    },
+    "ns1": {
+     "name": "North Fork Siuslaw River, mouth to Meadows Bridge",
+     "zone": "Northwest",
+     "note": "The boundary is Meadows Bridge, which the book puts at milepost 11 on North Fork Siuslaw Road. The book's map shows it about where the county bridge at milepost 11.5 stands, so the app uses that bridge. Just below that bridge, check with ODFW before fishing for Chinook, or for steelhead from August 1 to November 30. Every tributary is closed.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ],
+        [
+         "08-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead only. Release wild steelhead. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. Artificial flies and lures only from May 22 to August 31 above tidewater."
+      },
+      "chinook": {
+       "seasons": [
+        [
+         "08-01",
+         "12-31"
+        ]
+       ],
+       "text": "August 1 to December 31. 2 adult salmon and steelhead a day combined. Artificial flies and lures only from May 22 to August 31 above tidewater. Seasons and limits for wild Chinook are set each year, so check ODFW's updates before you go."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ],
+        [
+         "08-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery coho only, and only while Chinook or steelhead are open here. Release wild coho. 2 adult salmon and steelhead a day combined. Artificial flies and lures only from May 22 to August 31 above tidewater. ODFW decides before September each year whether to open a wild coho season, so check its updates."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "2 trout a day, 8 inch minimum, only 1 of them over 20 inches. A rainbow over 16 inches counts as a steelhead, so release it unless it is a hatchery fish and steelhead are open. Artificial flies and lures only from May 22 to August 31 above tidewater."
+      }
+     }
+    },
+    "ns2": {
+     "name": "North Fork Siuslaw River, above Meadows Bridge",
+     "zone": "Northwest",
+     "note": "The boundary is Meadows Bridge, which the book puts at milepost 11 on North Fork Siuslaw Road. The book's map shows it about where the county bridge at milepost 11.5 stands, so the app uses that bridge. Just below that bridge, check with ODFW before fishing for Chinook, or for steelhead from August 1 to November 30. Every tributary is closed.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ],
+        [
+         "12-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead only. Release wild steelhead. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. Artificial flies and lures only from May 22 to August 31 above tidewater."
+      },
+      "salmon": {
+       "seasons": [],
+       "text": "Closed all year for salmon."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "2 trout a day, 8 inch minimum, only 1 of them over 20 inches. A rainbow over 16 inches counts as a steelhead, so release it unless it is a hatchery fish and steelhead are open. Artificial flies and lures only from May 22 to August 31 above tidewater."
+      }
+     }
+    },
+    "lc1": {
+     "name": "Lake Creek, mouth to Indian Creek",
+     "zone": "Northwest",
+     "note": "Tributaries are closed unless the book lists them.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ],
+        [
+         "12-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead only. Release wild steelhead. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. Artificial flies and lures only from May 22 to August 31 above tidewater."
+      },
+      "salmon": {
+       "seasons": [],
+       "text": "Closed all year for salmon."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "2 trout a day, 8 inch minimum, only 1 of them over 20 inches. A rainbow over 16 inches counts as a steelhead, so release it unless it is a hatchery fish and steelhead are open. Artificial flies and lures only from May 22 to August 31 above tidewater."
+      }
+     }
+    },
+    "lc2": {
+     "name": "Lake Creek, Indian Creek to Fish Creek",
+     "zone": "Northwest",
+     "note": "Closed to all fishing from September 1 to November 30. Tributaries are closed unless the book lists them. This map stops at Fish Creek, and the book does not list the creek above it.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ],
+        [
+         "12-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead only. Release wild steelhead. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. Artificial flies and lures only from May 22 to August 31 above tidewater."
+      },
+      "salmon": {
+       "seasons": [],
+       "text": "Closed all year for salmon."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "08-31"
         ]
        ],
        "text": "2 trout a day, 8 inch minimum, only 1 of them over 20 inches. A rainbow over 16 inches counts as a steelhead, so release it unless it is a hatchery fish and steelhead are open. Artificial flies and lures only from May 22 to August 31 above tidewater."
@@ -5921,6 +6455,41 @@
    "nfalsea",
    0,
    5.4
+  ],
+  "sw1": [
+   "siuslaw",
+   0,
+   28.9
+  ],
+  "sw2": [
+   "siuslaw",
+   28.9,
+   46.2
+  ],
+  "sw3": [
+   "siuslaw",
+   46.2,
+   66.9
+  ],
+  "ns1": [
+   "nfsiuslaw",
+   0,
+   17.7
+  ],
+  "ns2": [
+   "nfsiuslaw",
+   17.7,
+   22
+  ],
+  "lc1": [
+   "lakecr",
+   0,
+   2.5
+  ],
+  "lc2": [
+   "lakecr",
+   2.5,
+   17.9
   ]
  }
 }

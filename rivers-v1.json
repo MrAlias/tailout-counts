@@ -1,11 +1,11 @@
 {
  "format": 1,
- "revision": 5,
- "rules": 6,
+ "revision": 6,
+ "rules": 7,
  "needs": 1,
  "shared": {
-  "path": "rivers/shared-f82f207faf29.json",
-  "sha256": "f82f207faf2991d59504225ef0e26e504eafb33d79a93a4fb8cf403a3c64a0f2"
+  "path": "rivers/shared-8f936df83718.json",
+  "sha256": "8f936df83718fd4fb5c522972f44f58b232c247f8fe11a5c7d928e0e6d5f719d"
  },
  "systems": [
   {
@@ -20,8 +20,8 @@
     "sha256": "ebb413a378bdcbf3005f7cb2898948438cd6f643563c9f380e10233e4a90f320"
    },
    "land": {
-    "path": "rivers/clackamas-land-7c76863bfdc6.json",
-    "sha256": "7c76863bfdc612028a061821b13688d7541477d6ea4e95785cd174b60dd63b64"
+    "path": "rivers/clackamas-land-15d8d75e90f6.json",
+    "sha256": "15d8d75e90f6c4a0335155b12f25db2505f98b07b3a4177f0f0a35e678c9678b"
    }
   },
   {
@@ -50,8 +50,8 @@
     "sha256": "c6d77f5c71bba4b3717635a1c394afe27d0b10336d22579c47f4250d990764f9"
    },
    "land": {
-    "path": "rivers/sandy-land-1f46ccec5e7f.json",
-    "sha256": "1f46ccec5e7f545fe1c5341290aece2ef3d1a7a508838b4be90549e6d5d91684"
+    "path": "rivers/sandy-land-6591f68e4d90.json",
+    "sha256": "6591f68e4d90e8eb3aef27aac2de0d83a339be2333df02a2610035cde2cb2f8e"
    }
   },
   {
@@ -160,8 +160,8 @@
     "sha256": "22801c678a8435a691e439ff943eaca66c51d5fd0b39f2a6444a6516d231c296"
    },
    "land": {
-    "path": "rivers/molalla-land-9fc6ab869cd0.json",
-    "sha256": "9fc6ab869cd054a3c9baf6e76031eaabee2bc9434f8320813716e007f38532b7"
+    "path": "rivers/molalla-land-4abfbf876ffc.json",
+    "sha256": "4abfbf876ffc047eb5a644b4658bf49ec452bb0a2efdec1936c16a89ac9b5a2c"
    }
   },
   {
@@ -171,12 +171,12 @@
    },
    "needs": 1,
    "data": {
-    "path": "rivers/mckenzie-81fec2bdae67.json",
-    "sha256": "81fec2bdae6704737c11902e40421d0a7a6dc866ec64b362935845a08902d3a5"
+    "path": "rivers/mckenzie-1749cf73dabe.json",
+    "sha256": "1749cf73dabe6dd5e6b045e9d1e8385375053aa0fd344c51dc74e647e35fac3e"
    },
    "land": {
-    "path": "rivers/mckenzie-land-d77d85633b9d.json",
-    "sha256": "d77d85633b9d5af4b13bfbe62fa634c2179635c3d2a7da677c49a02196be9212"
+    "path": "rivers/mckenzie-land-63837a3ffbc3.json",
+    "sha256": "63837a3ffbc340d4c387976a7946bd60f3f64f633406637271163e1562243495"
    }
   },
   {
@@ -217,12 +217,29 @@
    },
    "needs": 2,
    "data": {
-    "path": "rivers/alsea-9c20f9d494bb.json",
-    "sha256": "9c20f9d494bbb70cd86728ccf01fca2fb4e828f43981267462837d197501112b"
+    "path": "rivers/alsea-8303d81f036a.json",
+    "sha256": "8303d81f036a5505ee9c2ce87bac495b5c2c86ea1385712acfddff7b436820a6"
    },
    "land": {
     "path": "rivers/alsea-land-c478962e582d.json",
     "sha256": "c478962e582d093d47a050a01566086fda2a77b55524bfd4af72034d970a3a8c"
+   }
+  },
+  {
+   "id": "siuslaw",
+   "rivers": {
+    "siuslaw": "Siuslaw River",
+    "nfsiuslaw": "North Fork Siuslaw River",
+    "lakecr": "Lake Creek"
+   },
+   "needs": 1,
+   "data": {
+    "path": "rivers/siuslaw-0abdc9d37f53.json",
+    "sha256": "0abdc9d37f53d8b91ea227ebe09f85ec02a578ffb3155e29da256675bd19e74f"
+   },
+   "land": {
+    "path": "rivers/siuslaw-land-67de166108a5.json",
+    "sha256": "67de166108a53da093f20508cd088296bbdf3012e34e94ad4fd6f8d176821159"
    }
   }
  ]
