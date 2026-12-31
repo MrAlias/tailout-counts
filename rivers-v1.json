@@ -1,11 +1,11 @@
 {
  "format": 1,
- "revision": 4,
- "rules": 5,
+ "revision": 5,
+ "rules": 6,
  "needs": 1,
  "shared": {
-  "path": "rivers/shared-3b709e5cdc3e.json",
-  "sha256": "3b709e5cdc3e46438a08f5dbf0ea0196737364ff697def5c2e50284fd6b3ebb1"
+  "path": "rivers/shared-f82f207faf29.json",
+  "sha256": "f82f207faf2991d59504225ef0e26e504eafb33d79a93a4fb8cf403a3c64a0f2"
  },
  "systems": [
   {
@@ -61,8 +61,8 @@
    },
    "needs": 1,
    "data": {
-    "path": "rivers/wilson-3f1f89d33d54.json",
-    "sha256": "3f1f89d33d543fcf894287f09d4bf36d30b65b1b6b37636522309d278ce0ec35"
+    "path": "rivers/wilson-a587fe34d7a9.json",
+    "sha256": "a587fe34d7a9ad67064d16e5132402d610d30bb592d438b3ec5a49d252d11ef8"
    }
   },
   {
@@ -192,6 +192,37 @@
    "land": {
     "path": "rivers/mfwillamette-land-8be62de3c5c6.json",
     "sha256": "8be62de3c5c656687e1e14676c57ea4d6701d96f1dab23e524e83502c1760e56"
+   }
+  },
+  {
+   "id": "siletz",
+   "rivers": {
+    "siletz": "Siletz River"
+   },
+   "needs": 1,
+   "data": {
+    "path": "rivers/siletz-ed1cfa0370f2.json",
+    "sha256": "ed1cfa0370f2d13b3fd4449416e9cf5be2c66d9d95c79bcbf282f40711a44a35"
+   },
+   "land": {
+    "path": "rivers/siletz-land-32ffd61eddb0.json",
+    "sha256": "32ffd61eddb0c951314bf46e3653935ab4f2162f857233fef84495a8b1202e05"
+   }
+  },
+  {
+   "id": "alsea",
+   "rivers": {
+    "alsea": "Alsea River",
+    "nfalsea": "North Fork Alsea River"
+   },
+   "needs": 2,
+   "data": {
+    "path": "rivers/alsea-9c20f9d494bb.json",
+    "sha256": "9c20f9d494bbb70cd86728ccf01fca2fb4e828f43981267462837d197501112b"
+   },
+   "land": {
+    "path": "rivers/alsea-land-c478962e582d.json",
+    "sha256": "c478962e582d093d47a050a01566086fda2a77b55524bfd4af72034d970a3a8c"
    }
   }
  ]

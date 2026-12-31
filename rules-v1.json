@@ -1,6 +1,6 @@
 {
  "format": 1,
- "revision": 5,
+ "revision": 6,
  "checked": "2026-12-30",
  "books": [
   {
@@ -764,6 +764,316 @@
         ]
        ],
        "text": "2 trout a day, 8 inch minimum, only 1 of them over 20 inches. A rainbow over 16 inches counts as a steelhead, so release it unless it is a hatchery fish and steelhead are open. Bait allowed."
+      }
+     }
+    },
+    "si1": {
+     "name": "Siletz River and Bay, up to the marker above Ojalla Bridge",
+     "zone": "Northwest",
+     "note": "The boundary is a marker sign about 1,200 ft above Ojalla Bridge. The app places it by estimate, so look for the sign. Tributaries are closed unless the book lists them. Drift Creek and Schooner Creek, which run into the bay, have their own rules.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead only. Release wild steelhead. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. Bait allowed."
+      },
+      "chinook": {
+       "seasons": [
+        [
+         "04-01",
+         "12-31"
+        ]
+       ],
+       "text": "April 1 to December 31. Until July 31, no more than 1 wild Chinook a day and 2 for the season. 2 adult salmon and steelhead a day combined. Bait allowed. From August 1 to December 31, keep no more than 10 adult wild Chinook in all from the Siletz, Drift Creek and Schooner Creek. Seasons and limits for wild Chinook are set each year, so check ODFW's updates before you go.",
+       "periods": [
+        [
+         "04-01",
+         "07-31",
+         "1 wild Chinook a day and 2 for the season until July 31."
+        ],
+        [
+         "08-01",
+         "12-31",
+         "No more than 10 adult wild Chinook from August 1 to December 31, in all from the Siletz, Drift Creek and Schooner Creek."
+        ]
+       ]
+      },
+      "coho": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery coho only, and only while Chinook or steelhead are open here. Release wild coho. 2 adult salmon and steelhead a day combined. Bait allowed. ODFW decides before September each year whether to open a wild coho season, so check its updates."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "2 trout a day, 8 inch minimum, only 1 of them over 20 inches. A rainbow over 16 inches counts as a steelhead, so release it unless it is a hatchery fish and steelhead are open. Bait allowed."
+      }
+     }
+    },
+    "si2": {
+     "name": "Siletz River, marker above Ojalla Bridge to the Illahee boat ramp",
+     "zone": "Northwest",
+     "note": "The boundary is a marker sign about 1,200 ft above Ojalla Bridge. The app places it by estimate, so look for the sign. Closed to Chinook from August 1 to October 6. Tributaries are closed unless the book lists them.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead only. Release wild steelhead. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. Bait allowed."
+      },
+      "chinook": {
+       "seasons": [
+        [
+         "04-01",
+         "07-31"
+        ],
+        [
+         "10-07",
+         "12-31"
+        ]
+       ],
+       "text": "April 1 to July 31, and October 7 to December 31. Until July 31, no more than 1 wild Chinook a day and 2 for the season. 2 adult salmon and steelhead a day combined. Bait allowed. From August 1 to December 31, keep no more than 10 adult wild Chinook in all from the Siletz, Drift Creek and Schooner Creek. Seasons and limits for wild Chinook are set each year, so check ODFW's updates before you go.",
+       "periods": [
+        [
+         "04-01",
+         "07-31",
+         "1 wild Chinook a day and 2 for the season until July 31."
+        ],
+        [
+         "10-07",
+         "12-31",
+         "No more than 10 adult wild Chinook from August 1 to December 31, in all from the Siletz, Drift Creek and Schooner Creek."
+        ]
+       ]
+      },
+      "coho": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery coho only, and only while Chinook or steelhead are open here. Release wild coho. 2 adult salmon and steelhead a day combined. Bait allowed. ODFW decides before September each year whether to open a wild coho season, so check its updates."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "2 trout a day, 8 inch minimum, only 1 of them over 20 inches. A rainbow over 16 inches counts as a steelhead, so release it unless it is a hatchery fish and steelhead are open. Bait allowed."
+      }
+     }
+    },
+    "si3": {
+     "name": "Siletz River, Illahee boat ramp to Moonshine boat ramp",
+     "zone": "Northwest",
+     "note": "Closed to Chinook from August 1 to March 31. The upper end is a deadline marker at the Moonshine boat ramp. Tributaries are closed unless the book lists them.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead only. Release wild steelhead. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. Bait allowed."
+      },
+      "chinook": {
+       "seasons": [
+        [
+         "04-01",
+         "07-31"
+        ]
+       ],
+       "text": "April 1 to July 31. Until July 31, no more than 1 wild Chinook a day and 2 for the season. 2 adult salmon and steelhead a day combined. Bait allowed. Seasons and limits for wild Chinook are set each year, so check ODFW's updates before you go.",
+       "periods": [
+        [
+         "04-01",
+         "07-31",
+         "1 wild Chinook a day and 2 for the season until July 31."
+        ]
+       ]
+      },
+      "coho": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery coho only, and only while Chinook or steelhead are open here. Release wild coho. 2 adult salmon and steelhead a day combined. Bait allowed. ODFW decides before September each year whether to open a wild coho season, so check its updates."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "2 trout a day, 8 inch minimum, only 1 of them over 20 inches. A rainbow over 16 inches counts as a steelhead, so release it unless it is a hatchery fish and steelhead are open. Bait allowed."
+      }
+     }
+    },
+    "si4": {
+     "name": "Siletz River, Moonshine boat ramp to 900 ft below Siletz Falls",
+     "zone": "Northwest",
+     "note": "The river is closed to all fishing from a painted boulder 900 ft below Siletz Falls upward, and so are the tributaries above the falls. This map stops there. The app places the boulder by estimate, so look for it.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead only. Release wild steelhead. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. Bait allowed."
+      },
+      "salmon": {
+       "seasons": [],
+       "text": "Closed all year for salmon."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "2 trout a day, 8 inch minimum, only 1 of them over 20 inches. A rainbow over 16 inches counts as a steelhead, so release it unless it is a hatchery fish and steelhead are open. Bait allowed."
+      }
+     }
+    },
+    "al1": {
+     "name": "Alsea River and Bay, up to River Edge boat landing",
+     "zone": "Northwest",
+     "note": "Tributaries are closed unless the book lists them. Drift Creek, Five Rivers and Fall Creek have their own rules.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "04-30"
+        ],
+        [
+         "11-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead only. Release wild steelhead. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. Artificial flies and lures only from May 22 to August 31 above tidewater."
+      },
+      "chinook": {
+       "seasons": [
+        [
+         "08-01",
+         "12-31"
+        ]
+       ],
+       "text": "August 1 to December 31. 2 adult salmon and steelhead a day combined. Artificial flies and lures only from May 22 to August 31 above tidewater. From August 1 to December 31, keep no more than 10 adult wild Chinook in all from the Alsea and Drift Creek. Seasons and limits for wild Chinook are set each year, so check ODFW's updates before you go."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "01-01",
+         "04-30"
+        ],
+        [
+         "08-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery coho only, and only while Chinook or steelhead are open here. Release wild coho. 2 adult salmon and steelhead a day combined. Artificial flies and lures only from May 22 to August 31 above tidewater. ODFW decides before September each year whether to open a wild coho season, so check its updates."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "2 trout a day, 8 inch minimum, only 1 of them over 20 inches. A rainbow over 16 inches counts as a steelhead, so release it unless it is a hatchery fish and steelhead are open. Artificial flies and lures only from May 22 to August 31 above tidewater."
+      }
+     }
+    },
+    "al2": {
+     "name": "Alsea River, River Edge boat landing to the forks",
+     "zone": "Northwest",
+     "note": "No fishing from a boat or any floating device above Mill Creek, near the town of Alsea. Tributaries are closed unless the book lists them. Drift Creek, Five Rivers and Fall Creek have their own rules.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "04-30"
+        ],
+        [
+         "11-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead only. Release wild steelhead. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. Artificial flies and lures only from May 22 to August 31 above tidewater."
+      },
+      "salmon": {
+       "seasons": [],
+       "text": "Closed all year for salmon."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "2 trout a day, 8 inch minimum, only 1 of them over 20 inches. A rainbow over 16 inches counts as a steelhead, so release it unless it is a hatchery fish and steelhead are open. Artificial flies and lures only from May 22 to August 31 above tidewater."
+      }
+     }
+    },
+    "an1": {
+     "name": "North Fork Alsea River, mouth to Alsea Hatchery",
+     "zone": "Northwest",
+     "note": "No fishing from a boat or any floating device. No fishing within 100 ft of the Alsea Hatchery fishway, by the book's entry for this river, and the statewide rule says 200 ft. The river is closed above the deadline marker just above the fishway, where this map stops.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "04-30"
+        ],
+        [
+         "12-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead only. Release wild steelhead. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. Artificial flies and lures only from May 22 to August 31 above tidewater."
+      },
+      "salmon": {
+       "seasons": [],
+       "text": "Closed all year for salmon."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "2 trout a day, 8 inch minimum, only 1 of them over 20 inches. A rainbow over 16 inches counts as a steelhead, so release it unless it is a hatchery fish and steelhead are open. Artificial flies and lures only from May 22 to August 31 above tidewater."
       }
      }
     },
@@ -2129,6 +2439,26 @@
      ]
     },
     {
+     "section": "an1",
+     "name": "Alsea Hatchery deadline",
+     "closed": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "species": [
+      "steelhead",
+      "chinook",
+      "coho",
+      "trout"
+     ],
+     "approxRiverMiles": [
+      5.1,
+      5.4
+     ]
+    },
+    {
      "section": "c2",
      "name": "Faraday Powerhouse",
      "closed": [
@@ -2344,6 +2674,51 @@
      "approxRiverMiles": [
       11.9,
       12.5
+     ]
+    },
+    {
+     "section": "al2",
+     "short": "No fishing from a boat near here",
+     "text": "Fishing from a boat or any floating device is not allowed above Mill Creek, near the town of Alsea. The county boat landing is at the creek.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      46.4,
+      47.84
+     ]
+    },
+    {
+     "section": "si4",
+     "short": "Closed just above here",
+     "text": "All fishing is closed from a painted boulder 900 ft below Siletz Falls upward. The app's mile for it is an estimate, so look for the boulder.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      65.8,
+      66.1
+     ]
+    },
+    {
+     "section": "an1",
+     "short": "Hatchery deadline near here",
+     "text": "No fishing near the Alsea Hatchery fishway, and the river is closed above the deadline marker just above it. The app's mile for the marker is an estimate, so look for it.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      5,
+      5.4
      ]
     },
     {
@@ -3281,6 +3656,316 @@
         ]
        ],
        "text": "2 trout a day, 8 inch minimum, only 1 of them over 20 inches. A rainbow over 16 inches counts as a steelhead, so release it unless it is a hatchery fish and steelhead are open. Bait allowed."
+      }
+     }
+    },
+    "si1": {
+     "name": "Siletz River and Bay, up to the marker above Ojalla Bridge",
+     "zone": "Northwest",
+     "note": "The boundary is a marker sign about 1,200 ft above Ojalla Bridge. The app places it by estimate, so look for the sign. Tributaries are closed unless the book lists them. Drift Creek and Schooner Creek, which run into the bay, have their own rules.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead only. Release wild steelhead. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. Bait allowed."
+      },
+      "chinook": {
+       "seasons": [
+        [
+         "04-01",
+         "12-31"
+        ]
+       ],
+       "text": "April 1 to December 31. Until July 31, no more than 1 wild Chinook a day and 2 for the season. 2 adult salmon and steelhead a day combined. Bait allowed. Seasons and limits for wild Chinook are set each year, so check ODFW's updates before you go.",
+       "periods": [
+        [
+         "04-01",
+         "07-31",
+         "1 wild Chinook a day and 2 for the season until July 31."
+        ],
+        [
+         "08-01",
+         "12-31",
+         "Open for fall Chinook."
+        ]
+       ]
+      },
+      "coho": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery coho only, and only while Chinook or steelhead are open here. Release wild coho. 2 adult salmon and steelhead a day combined. Bait allowed. ODFW decides before September each year whether to open a wild coho season, so check its updates."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "2 trout a day, 8 inch minimum, only 1 of them over 20 inches. A rainbow over 16 inches counts as a steelhead, so release it unless it is a hatchery fish and steelhead are open. Bait allowed."
+      }
+     }
+    },
+    "si2": {
+     "name": "Siletz River, marker above Ojalla Bridge to the Illahee boat ramp",
+     "zone": "Northwest",
+     "note": "The boundary is a marker sign about 1,200 ft above Ojalla Bridge. The app places it by estimate, so look for the sign. Closed to Chinook from August 1 to October 6. Tributaries are closed unless the book lists them.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead only. Release wild steelhead. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. Bait allowed."
+      },
+      "chinook": {
+       "seasons": [
+        [
+         "04-01",
+         "07-31"
+        ],
+        [
+         "10-07",
+         "12-31"
+        ]
+       ],
+       "text": "April 1 to July 31, and October 7 to December 31. Until July 31, no more than 1 wild Chinook a day and 2 for the season. 2 adult salmon and steelhead a day combined. Bait allowed. Seasons and limits for wild Chinook are set each year, so check ODFW's updates before you go.",
+       "periods": [
+        [
+         "04-01",
+         "07-31",
+         "1 wild Chinook a day and 2 for the season until July 31."
+        ],
+        [
+         "10-07",
+         "12-31",
+         "Open for fall Chinook."
+        ]
+       ]
+      },
+      "coho": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery coho only, and only while Chinook or steelhead are open here. Release wild coho. 2 adult salmon and steelhead a day combined. Bait allowed. ODFW decides before September each year whether to open a wild coho season, so check its updates."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "2 trout a day, 8 inch minimum, only 1 of them over 20 inches. A rainbow over 16 inches counts as a steelhead, so release it unless it is a hatchery fish and steelhead are open. Bait allowed."
+      }
+     }
+    },
+    "si3": {
+     "name": "Siletz River, Illahee boat ramp to Moonshine boat ramp",
+     "zone": "Northwest",
+     "note": "Closed to Chinook from August 1 to March 31. The upper end is a deadline marker at the Moonshine boat ramp. Tributaries are closed unless the book lists them.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead only. Release wild steelhead. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. Bait allowed."
+      },
+      "chinook": {
+       "seasons": [
+        [
+         "04-01",
+         "07-31"
+        ]
+       ],
+       "text": "April 1 to July 31. Until July 31, no more than 1 wild Chinook a day and 2 for the season. 2 adult salmon and steelhead a day combined. Bait allowed. Seasons and limits for wild Chinook are set each year, so check ODFW's updates before you go.",
+       "periods": [
+        [
+         "04-01",
+         "07-31",
+         "1 wild Chinook a day and 2 for the season until July 31."
+        ]
+       ]
+      },
+      "coho": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery coho only, and only while Chinook or steelhead are open here. Release wild coho. 2 adult salmon and steelhead a day combined. Bait allowed. ODFW decides before September each year whether to open a wild coho season, so check its updates."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "2 trout a day, 8 inch minimum, only 1 of them over 20 inches. A rainbow over 16 inches counts as a steelhead, so release it unless it is a hatchery fish and steelhead are open. Bait allowed."
+      }
+     }
+    },
+    "si4": {
+     "name": "Siletz River, Moonshine boat ramp to 900 ft below Siletz Falls",
+     "zone": "Northwest",
+     "note": "The river is closed to all fishing from a painted boulder 900 ft below Siletz Falls upward, and so are the tributaries above the falls. This map stops there. The app places the boulder by estimate, so look for it.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead only. Release wild steelhead. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. Bait allowed."
+      },
+      "salmon": {
+       "seasons": [],
+       "text": "Closed all year for salmon."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "2 trout a day, 8 inch minimum, only 1 of them over 20 inches. A rainbow over 16 inches counts as a steelhead, so release it unless it is a hatchery fish and steelhead are open. Bait allowed."
+      }
+     }
+    },
+    "al1": {
+     "name": "Alsea River and Bay, up to River Edge boat landing",
+     "zone": "Northwest",
+     "note": "Tributaries are closed unless the book lists them. Drift Creek, Five Rivers and Fall Creek have their own rules.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "04-30"
+        ],
+        [
+         "11-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead only. Release wild steelhead. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. Artificial flies and lures only from May 22 to August 31 above tidewater."
+      },
+      "chinook": {
+       "seasons": [
+        [
+         "08-01",
+         "12-31"
+        ]
+       ],
+       "text": "August 1 to December 31. 2 adult salmon and steelhead a day combined. Artificial flies and lures only from May 22 to August 31 above tidewater. Seasons and limits for wild Chinook are set each year, so check ODFW's updates before you go."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "01-01",
+         "04-30"
+        ],
+        [
+         "08-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery coho only, and only while Chinook or steelhead are open here. Release wild coho. 2 adult salmon and steelhead a day combined. Artificial flies and lures only from May 22 to August 31 above tidewater. ODFW decides before September each year whether to open a wild coho season, so check its updates."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "2 trout a day, 8 inch minimum, only 1 of them over 20 inches. A rainbow over 16 inches counts as a steelhead, so release it unless it is a hatchery fish and steelhead are open. Artificial flies and lures only from May 22 to August 31 above tidewater."
+      }
+     }
+    },
+    "al2": {
+     "name": "Alsea River, River Edge boat landing to the forks",
+     "zone": "Northwest",
+     "note": "No fishing from a boat or any floating device above Mill Creek, near the town of Alsea. Tributaries are closed unless the book lists them. Drift Creek, Five Rivers and Fall Creek have their own rules.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "04-30"
+        ],
+        [
+         "11-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead only. Release wild steelhead. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. Artificial flies and lures only from May 22 to August 31 above tidewater."
+      },
+      "salmon": {
+       "seasons": [],
+       "text": "Closed all year for salmon."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "2 trout a day, 8 inch minimum, only 1 of them over 20 inches. A rainbow over 16 inches counts as a steelhead, so release it unless it is a hatchery fish and steelhead are open. Artificial flies and lures only from May 22 to August 31 above tidewater."
+      }
+     }
+    },
+    "an1": {
+     "name": "North Fork Alsea River, mouth to Alsea Hatchery",
+     "zone": "Northwest",
+     "note": "No fishing from a boat or any floating device. No fishing within 100 ft of the Alsea Hatchery fishway, by the book's entry for this river, and the statewide rule says 200 ft. The river is closed above the deadline marker just above the fishway, where this map stops.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "04-30"
+        ],
+        [
+         "12-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead only. Release wild steelhead. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. Artificial flies and lures only from May 22 to August 31 above tidewater."
+      },
+      "salmon": {
+       "seasons": [],
+       "text": "Closed all year for salmon."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "2 trout a day, 8 inch minimum, only 1 of them over 20 inches. A rainbow over 16 inches counts as a steelhead, so release it unless it is a hatchery fish and steelhead are open. Artificial flies and lures only from May 22 to August 31 above tidewater."
       }
      }
     },
@@ -4484,6 +5169,26 @@
      ]
     },
     {
+     "section": "an1",
+     "name": "Alsea Hatchery deadline",
+     "closed": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "species": [
+      "steelhead",
+      "chinook",
+      "coho",
+      "trout"
+     ],
+     "approxRiverMiles": [
+      5.1,
+      5.4
+     ]
+    },
+    {
      "section": "c2",
      "name": "Faraday Powerhouse",
      "closed": [
@@ -4702,6 +5407,51 @@
      ]
     },
     {
+     "section": "al2",
+     "short": "No fishing from a boat near here",
+     "text": "Fishing from a boat or any floating device is not allowed above Mill Creek, near the town of Alsea. The county boat landing is at the creek.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      46.4,
+      47.84
+     ]
+    },
+    {
+     "section": "si4",
+     "short": "Closed just above here",
+     "text": "All fishing is closed from a painted boulder 900 ft below Siletz Falls upward. The app's mile for it is an estimate, so look for the boulder.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      65.8,
+      66.1
+     ]
+    },
+    {
+     "section": "an1",
+     "short": "Hatchery deadline near here",
+     "text": "No fishing near the Alsea Hatchery fishway, and the river is closed above the deadline marker just above it. The app's mile for the marker is an estimate, so look for it.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      5,
+      5.4
+     ]
+    },
+    {
      "section": "s1",
      "short": "Posted spawning closures near here",
      "text": "In Oxbow Park, water within 200 ft of posted Chinook spawning areas is closed September 16 to November 15. Look for ODFW's markers.",
@@ -4908,6 +5658,12 @@
    "lo": 0,
    "hi": 38,
    "text": "From 10 p.m. to 5 a.m. the state closes its banks on the Sandy to everyone, fishing included. That is the strip below the ordinary high water line on both sides, whoever owns the land above, and its islands."
+  },
+  {
+   "river": "siletz",
+   "lo": 55.8,
+   "hi": 66.1,
+   "text": "People get in here by Siletz Gorge Road, which our maps do not count as a public way in. By the state's 2026 access map it is open to cars on weekends only, from Wildcat Bridge, about a mile above Moonshine Park. On other days people go in on foot. The land is private timberland that the owner opens, but not from an hour after sunset to an hour before sunrise. Camping, motorcycles and electric bikes are not allowed. Weyerhaeuser's recreation line, 888-741-5403, has the latest."
   }
  ],
  "spans": {
@@ -5130,6 +5886,41 @@
    "mfwillamette",
    0,
    16.92
+  ],
+  "si1": [
+   "siletz",
+   0,
+   33.1
+  ],
+  "si2": [
+   "siletz",
+   33.1,
+   42.7
+  ],
+  "si3": [
+   "siletz",
+   42.7,
+   54.5
+  ],
+  "si4": [
+   "siletz",
+   54.5,
+   66.1
+  ],
+  "al1": [
+   "alsea",
+   0,
+   27.4
+  ],
+  "al2": [
+   "alsea",
+   27.4,
+   47.84
+  ],
+  "an1": [
+   "nfalsea",
+   0,
+   5.4
   ]
  }
 }
