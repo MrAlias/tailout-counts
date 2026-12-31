@@ -1,6 +1,6 @@
 {
  "format": 1,
- "revision": 15,
+ "revision": 16,
  "checked": "2026-12-31",
  "books": [
   {
@@ -956,8 +956,7 @@
          "08-31"
         ]
        ],
-       "text": "2 trout a day, 8 inch minimum, only 1 of them over 20 inches. A rainbow over 16 inches counts as a steelhead, so release it unless it is a hatchery fish and steelhead are open. Artificial flies and lures only.",
-       "uncertain": "The entry gives no trout dates. The zone's trout season is May 22 to Oct 31, and the entry closes this stretch from Sep 1, so May 22 to Aug 31 is used here. Confirm with ODFW Tillamook, 503-842-2741."
+       "text": "2 trout a day, 8 inch minimum, only 1 of them over 20 inches. A rainbow over 16 inches counts as a steelhead, so release it unless it is a hatchery fish and steelhead are open. Artificial flies and lures only."
       }
      }
     },
@@ -1243,8 +1242,7 @@
          "10-31"
         ]
        ],
-       "text": "2 trout a day, 8 inch minimum, only 1 of them over 20 inches. A rainbow over 16 inches counts as a steelhead, so release it unless it is a hatchery fish and steelhead are open. Bait allowed.",
-       "uncertain": "The entry gives no trout dates. The zone's trout season is May 22 to Oct 31, and the entry closes this stretch from Jul 16 to Sep 30, so the days outside that are used here. Confirm with ODFW Tillamook, 503-842-2741."
+       "text": "2 trout a day, 8 inch minimum, only 1 of them over 20 inches. A rainbow over 16 inches counts as a steelhead, so release it unless it is a hatchery fish and steelhead are open. Bait allowed."
       }
      }
     },
@@ -1847,7 +1845,7 @@
     "ns1": {
      "name": "North Fork Siuslaw River, mouth to Meadows Bridge",
      "zone": "Northwest",
-     "note": "The boundary is Meadows Bridge, which the book puts at milepost 11 on North Fork Siuslaw Road. The 2027 book's map shows it about where the county bridge at milepost 11.5 stands, so the app uses that bridge. Just below that bridge, check with ODFW before fishing for Chinook, or for steelhead from August 1 to November 30. Every tributary is closed.",
+     "note": "The boundary is Meadows Bridge, which the book puts at milepost 11 on North Fork Siuslaw Road. The 2027 book's map shows it about where the county bridge at milepost 11.5 stands. The two do not agree, so the app takes the stricter reading. It uses that bridge, and closes the water between the two for salmon, and for steelhead from August 1 to November 30. Every tributary is closed.",
      "species": {
       "steelhead": {
        "seasons": [
@@ -1898,7 +1896,7 @@
     "ns2": {
      "name": "North Fork Siuslaw River, above Meadows Bridge",
      "zone": "Northwest",
-     "note": "The boundary is Meadows Bridge, which the book puts at milepost 11 on North Fork Siuslaw Road. The 2027 book's map shows it about where the county bridge at milepost 11.5 stands, so the app uses that bridge. Just below that bridge, check with ODFW before fishing for Chinook, or for steelhead from August 1 to November 30. Every tributary is closed.",
+     "note": "The boundary is Meadows Bridge, which the book puts at milepost 11 on North Fork Siuslaw Road. The 2027 book's map shows it about where the county bridge at milepost 11.5 stands. The two do not agree, so the app takes the stricter reading. It uses that bridge, and closes the water between the two for salmon, and for steelhead from August 1 to November 30. Every tributary is closed.",
      "species": {
       "steelhead": {
        "seasons": [
@@ -2137,13 +2135,8 @@
        "text": "Hatchery coho only, and only while Chinook or steelhead are open here. Release wild coho. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag and a Columbia River Basin Endorsement. Bait allowed in tidewater. Barbed hooks are allowed here."
       },
       "trout": {
-       "seasons": [
-        [
-         "05-22",
-         "10-31"
-        ]
-       ],
-       "text": "2 trout a day, 8 inch minimum, only 1 of them over 20 inches. A rainbow over 16 inches counts as a steelhead, so release it unless it is a hatchery fish and steelhead are open. Bait allowed in tidewater."
+       "seasons": [],
+       "text": "Closed all year for trout. The Columbia River's rules for the Select Area name this creek and open it only for hatchery salmon and steelhead. The Northwest Zone's trout season may hold as well. The book is unclear, so this is the stricter reading."
       }
      }
     },
@@ -3250,8 +3243,7 @@
          "10-31"
         ]
        ],
-       "text": "5 hatchery trout a day, no minimum length. Release wild trout. Bait allowed. A rainbow over 20 inches counts as a steelhead.",
-       "uncertain": "The entry for this stretch gives a trout limit but no trout dates. The zone rule is May 22 to Oct 31 unless an entry says otherwise, so those dates are used here. Confirm with ODFW Clackamas, 971-673-6000, before keeping trout outside them."
+       "text": "5 hatchery trout a day, no minimum length. Release wild trout. Bait allowed. A rainbow over 20 inches counts as a steelhead."
       }
      }
     },
@@ -3356,8 +3348,7 @@
          "10-31"
         ]
        ],
-       "text": "Catch and release. Bait allowed. The book sets no limit on brook or brown trout in streams.",
-       "uncertain": "The entry for this stretch does not mention trout. These dates and the release rule come from the zone rule, and the bait allowance from this stretch's entry."
+       "text": "Catch and release. Bait allowed. The book sets no limit on brook or brown trout in streams."
       }
      }
     },
@@ -3403,8 +3394,7 @@
      "species": {
       "steelhead": {
        "seasons": [],
-       "text": "Closed all year for salmon and steelhead.",
-       "uncertain": "The Breitenbush entry says only \"Open all year\" and names no fish except trout. The zone rule closes salmon and steelhead unless an entry opens them, so they are shown as closed."
+       "text": "Closed all year for salmon and steelhead. The book says \"Open all year\" here without saying for which fish, and the zone closes salmon and steelhead unless an entry opens them, so this is the stricter reading."
       },
       "trout": {
        "seasons": [
@@ -3438,8 +3428,7 @@
          "10-31"
         ]
        ],
-       "text": "5 hatchery trout a day, no minimum length. Release wild trout. Bait allowed. A rainbow over 20 inches counts as a steelhead.",
-       "uncertain": "The entry for this stretch gives a trout limit but no trout dates. The zone rule is May 22 to Oct 31 unless an entry says otherwise, so those dates are used here. Confirm with ODFW Clackamas, 971-673-6000, before keeping trout outside them."
+       "text": "5 hatchery trout a day, no minimum length. Release wild trout. Bait allowed. A rainbow over 20 inches counts as a steelhead."
       }
      }
     },
@@ -3514,8 +3503,7 @@
          "12-31"
         ]
        ],
-       "text": "Hatchery coho only, 2 adult salmon a day. Release unclipped coho, because the zone's rules do not let you keep wild salmon. Bait allowed April 22 to October 31. Artificial flies and lures only the rest of the year. You need a Combined Angling Tag and a Columbia River Basin Endorsement.",
-       "uncertain": "The book opens this water for coho without saying hatchery or wild, but the zone's own rule bars keeping wild salmon unless an entry allows it. This app reads that as hatchery coho only. Confirm with ODFW Corvallis, 541-757-4186, before keeping an unclipped coho."
+       "text": "Hatchery coho only, 2 adult salmon a day. Release unclipped coho. The book does not say clearly whether you may keep them here, so this is the stricter reading. Bait allowed April 22 to October 31. Artificial flies and lures only the rest of the year. You need a Combined Angling Tag and a Columbia River Basin Endorsement."
       },
       "trout": {
        "seasons": [
@@ -3579,8 +3567,7 @@
          "12-31"
         ]
        ],
-       "text": "Hatchery coho only, 2 adult salmon a day. Release unclipped coho, because the zone's rules do not let you keep wild salmon. Bait allowed April 22 to October 31. Artificial flies and lures only the rest of the year. You need a Combined Angling Tag and a Columbia River Basin Endorsement.",
-       "uncertain": "The book opens this water for coho without saying hatchery or wild, but the zone's own rule bars keeping wild salmon unless an entry allows it. This app reads that as hatchery coho only. Confirm with ODFW Corvallis, 541-757-4186, before keeping an unclipped coho."
+       "text": "Hatchery coho only, 2 adult salmon a day. Release unclipped coho. The book does not say clearly whether you may keep them here, so this is the stricter reading. Bait allowed April 22 to October 31. Artificial flies and lures only the rest of the year. You need a Combined Angling Tag and a Columbia River Basin Endorsement."
       },
       "trout": {
        "seasons": [
@@ -3596,7 +3583,7 @@
     "sn2": {
      "name": "North Santiam River, Stayton-Scio Bridge to Packsaddle Park",
      "zone": "Willamette",
-     "note": "Closed at Mill City from the ODFW markers, between the foot bridge and the 1st Avenue bridge, up to the falls. Closed in the Stayton power canal. Most steelhead here from January to April are wild winter fish, which are listed as threatened.",
+     "note": "Closed at Mill City from the ODFW markers, between the foot bridge and the 1st Avenue bridge, up to the falls. Closed in the Stayton power canal. The app also closes the last 0.4 miles below the ODFW markers at Packsaddle Park, because it could not place them. Most steelhead here from January to April are wild winter fish, which are listed as threatened.",
      "species": {
       "steelhead": {
        "seasons": [
@@ -3648,8 +3635,7 @@
          "12-31"
         ]
        ],
-       "text": "Hatchery coho only, 2 adult salmon a day. Release unclipped coho, because the zone's rules do not let you keep wild salmon. Closed September 1 to October 14. Bait allowed April 22 to October 31. Artificial flies and lures only the rest of the year. You need a Combined Angling Tag and a Columbia River Basin Endorsement.",
-       "uncertain": "The book opens this water for coho without saying hatchery or wild, but the zone's own rule bars keeping wild salmon unless an entry allows it. This app reads that as hatchery coho only. Confirm with ODFW Corvallis, 541-757-4186, before keeping an unclipped coho."
+       "text": "Hatchery coho only, 2 adult salmon a day. Release unclipped coho. The book does not say clearly whether you may keep them here, so this is the stricter reading. Closed September 1 to October 14. Bait allowed April 22 to October 31. Artificial flies and lures only the rest of the year. You need a Combined Angling Tag and a Columbia River Basin Endorsement."
       },
       "trout": {
        "seasons": [
@@ -3787,8 +3773,7 @@
          "12-31"
         ]
        ],
-       "text": "Hatchery coho only, 2 adult salmon a day. Release unclipped coho, because the zone's rules do not let you keep wild salmon. Bait allowed April 22 to October 31. Artificial flies and lures only the rest of the year. You need a Combined Angling Tag and a Columbia River Basin Endorsement.",
-       "uncertain": "The book opens this water for coho without saying hatchery or wild, but the zone's own rule bars keeping wild salmon unless an entry allows it. This app reads that as hatchery coho only. Confirm with ODFW Corvallis, 541-757-4186, before keeping an unclipped coho."
+       "text": "Hatchery coho only, 2 adult salmon a day. Release unclipped coho. The book does not say clearly whether you may keep them here, so this is the stricter reading. Bait allowed April 22 to October 31. Artificial flies and lures only the rest of the year. You need a Combined Angling Tag and a Columbia River Basin Endorsement."
       },
       "trout": {
        "seasons": [
@@ -3856,8 +3841,7 @@
          "12-31"
         ]
        ],
-       "text": "Hatchery coho only, 2 adult salmon a day. Release unclipped coho, because the zone's rules do not let you keep wild salmon. Closed September 1 to October 14. Bait allowed April 22 to October 31. Artificial flies and lures only the rest of the year. You need a Combined Angling Tag and a Columbia River Basin Endorsement.",
-       "uncertain": "The book opens this water for coho without saying hatchery or wild, but the zone's own rule bars keeping wild salmon unless an entry allows it. This app reads that as hatchery coho only. Confirm with ODFW Corvallis, 541-757-4186, before keeping an unclipped coho."
+       "text": "Hatchery coho only, 2 adult salmon a day. Release unclipped coho. The book does not say clearly whether you may keep them here, so this is the stricter reading. Closed September 1 to October 14. Bait allowed April 22 to October 31. Artificial flies and lures only the rest of the year. You need a Combined Angling Tag and a Columbia River Basin Endorsement."
       },
       "trout": {
        "seasons": [
@@ -3925,8 +3909,7 @@
          "12-31"
         ]
        ],
-       "text": "Hatchery coho only, 2 adult salmon a day. Release unclipped coho, because the zone's rules do not let you keep wild salmon. Closed September 1 to October 14. Fly fishing or bobber fishing only. Bait allowed April 22 to October 31. Artificial flies and lures only the rest of the year. You need a Combined Angling Tag and a Columbia River Basin Endorsement.",
-       "uncertain": "The book opens this water for coho without saying hatchery or wild, but the zone's own rule bars keeping wild salmon unless an entry allows it. This app reads that as hatchery coho only. Confirm with ODFW Corvallis, 541-757-4186, before keeping an unclipped coho."
+       "text": "Hatchery coho only, 2 adult salmon a day. Release unclipped coho. The book does not say clearly whether you may keep them here, so this is the stricter reading. Closed September 1 to October 14. Fly fishing or bobber fishing only. Bait allowed April 22 to October 31. Artificial flies and lures only the rest of the year. You need a Combined Angling Tag and a Columbia River Basin Endorsement."
       },
       "trout": {
        "seasons": [
@@ -3994,8 +3977,7 @@
          "12-31"
         ]
        ],
-       "text": "Hatchery coho only, 2 adult salmon a day. Release unclipped coho, because the zone's rules do not let you keep wild salmon. Closed September 1 to October 14. Bait allowed April 22 to October 31. Artificial flies and lures only the rest of the year. You need a Combined Angling Tag and a Columbia River Basin Endorsement.",
-       "uncertain": "The book opens this water for coho without saying hatchery or wild, but the zone's own rule bars keeping wild salmon unless an entry allows it. This app reads that as hatchery coho only. Confirm with ODFW Corvallis, 541-757-4186, before keeping an unclipped coho."
+       "text": "Hatchery coho only, 2 adult salmon a day. Release unclipped coho. The book does not say clearly whether you may keep them here, so this is the stricter reading. Closed September 1 to October 14. Bait allowed April 22 to October 31. Artificial flies and lures only the rest of the year. You need a Combined Angling Tag and a Columbia River Basin Endorsement."
       },
       "trout": {
        "seasons": [
@@ -4055,8 +4037,7 @@
          "12-31"
         ]
        ],
-       "text": "Hatchery coho only, 2 adult salmon a day. Release unclipped coho, because the zone's rules do not let you keep wild salmon. Bait allowed May 15 to July 15. Artificial flies and lures only the rest of the year. You need a Combined Angling Tag and a Columbia River Basin Endorsement.",
-       "uncertain": "The book opens this water for coho without saying hatchery or wild, but the zone's own rule bars keeping wild salmon unless an entry allows it. This app reads that as hatchery coho only. Confirm with ODFW Clackamas, 971-673-6000, before keeping an unclipped coho."
+       "text": "Hatchery coho only, 2 adult salmon a day. Release unclipped coho. The book does not say clearly whether you may keep them here, so this is the stricter reading. Bait allowed May 15 to July 15. Artificial flies and lures only the rest of the year. You need a Combined Angling Tag and a Columbia River Basin Endorsement."
       },
       "trout": {
        "seasons": [
@@ -4119,8 +4100,7 @@
          "12-31"
         ]
        ],
-       "text": "Hatchery coho only, 2 adult salmon a day. Release unclipped coho, because the zone's rules do not let you keep wild salmon. Artificial flies and lures only. You need a Combined Angling Tag and a Columbia River Basin Endorsement.",
-       "uncertain": "The book opens this water for coho without saying hatchery or wild, but the zone's own rule bars keeping wild salmon unless an entry allows it. This app reads that as hatchery coho only. Confirm with ODFW Springfield, 541-726-3515, before keeping an unclipped coho."
+       "text": "Hatchery coho only, 2 adult salmon a day. Release unclipped coho. The book does not say clearly whether you may keep them here, so this is the stricter reading. Artificial flies and lures only. You need a Combined Angling Tag and a Columbia River Basin Endorsement."
       },
       "trout": {
        "seasons": [
@@ -4163,8 +4143,7 @@
          "12-31"
         ]
        ],
-       "text": "Hatchery coho only, 2 adult salmon a day. Release unclipped coho, because the zone's rules do not let you keep wild salmon. Artificial flies and lures only. You need a Combined Angling Tag and a Columbia River Basin Endorsement.",
-       "uncertain": "The book opens this water for coho without saying hatchery or wild, but the zone's own rule bars keeping wild salmon unless an entry allows it. This app reads that as hatchery coho only. Confirm with ODFW Springfield, 541-726-3515, before keeping an unclipped coho."
+       "text": "Hatchery coho only, 2 adult salmon a day. Release unclipped coho. The book does not say clearly whether you may keep them here, so this is the stricter reading. Artificial flies and lures only. You need a Combined Angling Tag and a Columbia River Basin Endorsement."
       },
       "trout": {
        "seasons": [
@@ -4332,8 +4311,7 @@
          "12-31"
         ]
        ],
-       "text": "Hatchery coho only, 2 adult salmon a day. Release unclipped coho, because the zone's rules do not let you keep wild salmon. Bait allowed. You need a Combined Angling Tag and a Columbia River Basin Endorsement.",
-       "uncertain": "The book opens this water for coho without saying hatchery or wild, but the zone's own rule bars keeping wild salmon unless an entry allows it. This app reads that as hatchery coho only. Confirm with ODFW Springfield, 541-726-3515, before keeping an unclipped coho."
+       "text": "Hatchery coho only, 2 adult salmon a day. Release unclipped coho. The book does not say clearly whether you may keep them here, so this is the stricter reading. Bait allowed. You need a Combined Angling Tag and a Columbia River Basin Endorsement."
       },
       "trout": {
        "seasons": [
@@ -4822,7 +4800,7 @@
       "trout"
      ],
      "approxRiverMiles": [
-      13.5,
+      13.1,
       13.9
      ]
     },
@@ -4862,7 +4840,7 @@
       "trout"
      ],
      "approxRiverMiles": [
-      2.3,
+      2.1,
       2.4
      ]
     },
@@ -4882,7 +4860,7 @@
       "trout"
      ],
      "approxRiverMiles": [
-      2.1,
+      1.7,
       2.2
      ]
     },
@@ -4922,7 +4900,7 @@
       "trout"
      ],
      "approxRiverMiles": [
-      1.8,
+      1.5,
       1.9
      ]
     },
@@ -4942,6 +4920,97 @@
      "approxRiverMiles": [
       0,
       18.6
+     ]
+    },
+    {
+     "section": "ns1",
+     "name": "Meadows Bridge",
+     "closed": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "species": [
+      "chinook",
+      "coho"
+     ],
+     "approxRiverMiles": [
+      17,
+      17.6
+     ]
+    },
+    {
+     "section": "ns1",
+     "name": "Meadows Bridge",
+     "closed": [
+      [
+       "04-01",
+       "11-30"
+      ]
+     ],
+     "species": [
+      "steelhead"
+     ],
+     "approxRiverMiles": [
+      17,
+      17.6
+     ]
+    },
+    {
+     "section": "si4",
+     "name": "Siletz Falls",
+     "closed": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "species": [
+      "steelhead",
+      "chinook",
+      "coho",
+      "trout"
+     ],
+     "approxRiverMiles": [
+      65.8,
+      66.1
+     ]
+    },
+    {
+     "section": "bi1",
+     "name": "Big Creek Hatchery deadline",
+     "closed": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "species": [
+      "steelhead",
+      "chinook",
+      "coho"
+     ],
+     "approxRiverMiles": [
+      3,
+      3.3
+     ]
+    },
+    {
+     "section": "si1",
+     "name": "Ojalla Bridge marker",
+     "closed": [
+      [
+       "08-01",
+       "10-06"
+      ]
+     ],
+     "species": [
+      "chinook"
+     ],
+     "approxRiverMiles": [
+      32.8,
+      33
      ]
     },
     {
@@ -5160,6 +5229,26 @@
      "approxRiverMiles": [
       77.8,
       78.35
+     ]
+    },
+    {
+     "section": "sn2",
+     "name": "Packsaddle Park to Minto Dam",
+     "closed": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "species": [
+      "steelhead",
+      "chinook",
+      "coho",
+      "trout"
+     ],
+     "approxRiverMiles": [
+      41.2,
+      41.5
      ]
     }
    ],
@@ -5590,8 +5679,8 @@
     },
     {
      "section": "si4",
-     "short": "Closed just above here",
-     "text": "All fishing is closed from a painted boulder 900 ft below Siletz Falls upward. The app's mile for it is an estimate, so look for the boulder.",
+     "short": "Closed water starts near here",
+     "text": "All fishing is closed from a painted boulder 900 ft below Siletz Falls upward. The app's mile for it is an estimate, so look for the boulder. The app closes this water to be safe.",
      "dates": [
       [
        "01-01",
@@ -5636,7 +5725,7 @@
     {
      "section": "bi1",
      "short": "Hatchery deadline near here",
-     "text": "Fishing for salmon and steelhead ends at the posted Big Creek Hatchery deadline. The app's mile for it is an estimate, so look for the marker.",
+     "text": "Fishing for salmon and steelhead ends at the posted Big Creek Hatchery deadline. The app's mile for it is an estimate, so look for the marker. The app closes this water for them to be safe. Above the hatchery all trout must be released and bait is not allowed, so do that from here up.",
      "dates": [
       [
        "01-01",
@@ -5646,6 +5735,21 @@
      "approxRiverMiles": [
       3,
       3.3
+     ]
+    },
+    {
+     "section": "si1",
+     "short": "Closed to Chinook near here",
+     "text": "Above the marker sign about 1,200 ft above Ojalla Bridge, Chinook is closed from August 1 to October 6. The app's mile for the sign is an estimate, so look for it. The app closes this water to Chinook to be safe.",
+     "dates": [
+      [
+       "08-01",
+       "10-06"
+      ]
+     ],
+     "approxRiverMiles": [
+      32.6,
+      33.1
      ]
     },
     {
@@ -6176,7 +6280,7 @@
     {
      "section": "sn2",
      "short": "Closed water starts near here",
-     "text": "The river is closed all year from the ODFW markers at Packsaddle Park up to Minto Dam. The app's mile for the markers is an estimate, so look for them.",
+     "text": "The river is closed all year from the ODFW markers at Packsaddle Park up to Minto Dam. The app's mile for the markers is an estimate, so look for them. The app closes this water to be safe.",
      "dates": [
       [
        "01-01",
@@ -6321,6 +6425,21 @@
      "approxRiverMiles": [
       16.3,
       16.9
+     ]
+    },
+    {
+     "section": "c4",
+     "short": "The lake's rules end near here",
+     "text": "The lake's rules end at milepost 32 on Highway 224, and the app's place for it, mile 33.8, is an estimate. To be safe, release all trout from here up. Artificial flies and lures only, as on the river above.",
+     "dates": [
+      [
+       "05-22",
+       "10-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      31.5,
+      33.8
      ]
     }
    ]
@@ -7237,8 +7356,7 @@
          "08-31"
         ]
        ],
-       "text": "2 trout a day, 8 inch minimum, only 1 of them over 20 inches. A rainbow over 16 inches counts as a steelhead, so release it unless it is a hatchery fish and steelhead are open. Artificial flies and lures only.",
-       "uncertain": "The entry gives no trout dates. The zone's trout season is May 22 to Oct 31, and the entry closes this stretch from Sep 1, so May 22 to Aug 31 is used here. Confirm with ODFW Tillamook, 503-842-2741."
+       "text": "2 trout a day, 8 inch minimum, only 1 of them over 20 inches. A rainbow over 16 inches counts as a steelhead, so release it unless it is a hatchery fish and steelhead are open. Artificial flies and lures only."
       }
      }
     },
@@ -7524,8 +7642,7 @@
          "10-31"
         ]
        ],
-       "text": "2 trout a day, 8 inch minimum, only 1 of them over 20 inches. A rainbow over 16 inches counts as a steelhead, so release it unless it is a hatchery fish and steelhead are open. Bait allowed.",
-       "uncertain": "The entry gives no trout dates. The zone's trout season is May 22 to Oct 31, and the entry closes this stretch from Jul 16 to Sep 30, so the days outside that are used here. Confirm with ODFW Tillamook, 503-842-2741."
+       "text": "2 trout a day, 8 inch minimum, only 1 of them over 20 inches. A rainbow over 16 inches counts as a steelhead, so release it unless it is a hatchery fish and steelhead are open. Bait allowed."
       }
      }
     },
@@ -8128,7 +8245,7 @@
     "ns1": {
      "name": "North Fork Siuslaw River, mouth to Meadows Bridge",
      "zone": "Northwest",
-     "note": "The boundary is Meadows Bridge, which the book puts at milepost 11 on North Fork Siuslaw Road. The book's map shows it about where the county bridge at milepost 11.5 stands, so the app uses that bridge. Just below that bridge, check with ODFW before fishing for Chinook, or for steelhead from August 1 to November 30. Every tributary is closed.",
+     "note": "The boundary is Meadows Bridge, which the book puts at milepost 11 on North Fork Siuslaw Road. The book's map shows it about where the county bridge at milepost 11.5 stands. The two do not agree, so the app takes the stricter reading. It uses that bridge, and closes the water between the two for salmon, and for steelhead from August 1 to November 30. Every tributary is closed.",
      "species": {
       "steelhead": {
        "seasons": [
@@ -8179,7 +8296,7 @@
     "ns2": {
      "name": "North Fork Siuslaw River, above Meadows Bridge",
      "zone": "Northwest",
-     "note": "The boundary is Meadows Bridge, which the book puts at milepost 11 on North Fork Siuslaw Road. The book's map shows it about where the county bridge at milepost 11.5 stands, so the app uses that bridge. Just below that bridge, check with ODFW before fishing for Chinook, or for steelhead from August 1 to November 30. Every tributary is closed.",
+     "note": "The boundary is Meadows Bridge, which the book puts at milepost 11 on North Fork Siuslaw Road. The book's map shows it about where the county bridge at milepost 11.5 stands. The two do not agree, so the app takes the stricter reading. It uses that bridge, and closes the water between the two for salmon, and for steelhead from August 1 to November 30. Every tributary is closed.",
      "species": {
       "steelhead": {
        "seasons": [
@@ -8418,13 +8535,8 @@
        "text": "Hatchery coho only, and only while Chinook or steelhead are open here. Release wild coho. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag and a Columbia River Basin Endorsement. Bait allowed in tidewater. Barbed hooks are allowed here."
       },
       "trout": {
-       "seasons": [
-        [
-         "05-22",
-         "10-31"
-        ]
-       ],
-       "text": "2 trout a day, 8 inch minimum, only 1 of them over 20 inches. A rainbow over 16 inches counts as a steelhead, so release it unless it is a hatchery fish and steelhead are open. Bait allowed in tidewater."
+       "seasons": [],
+       "text": "Closed all year for trout. The Columbia River's rules for the Select Area name this creek and open it only for hatchery salmon and steelhead. The Northwest Zone's trout season may hold as well. The book is unclear, so this is the stricter reading."
       }
      }
     },
@@ -9531,8 +9643,7 @@
          "10-31"
         ]
        ],
-       "text": "5 hatchery trout a day, no minimum length. Release wild trout. Bait allowed. A rainbow over 20 inches counts as a steelhead.",
-       "uncertain": "The entry for this stretch gives a trout limit but no trout dates. The zone rule is May 22 to Oct 31 unless an entry says otherwise, so those dates are used here. Confirm with ODFW Clackamas, 971-673-6000, before keeping trout outside them."
+       "text": "5 hatchery trout a day, no minimum length. Release wild trout. Bait allowed. A rainbow over 20 inches counts as a steelhead."
       }
      }
     },
@@ -9637,8 +9748,7 @@
          "10-31"
         ]
        ],
-       "text": "Catch and release. Bait allowed. The book sets no limit on brook or brown trout in streams.",
-       "uncertain": "The entry for this stretch does not mention trout. These dates and the release rule come from the zone rule, and the bait allowance from this stretch's entry."
+       "text": "Catch and release. Bait allowed. The book sets no limit on brook or brown trout in streams."
       }
      }
     },
@@ -9684,8 +9794,7 @@
      "species": {
       "steelhead": {
        "seasons": [],
-       "text": "Closed all year for salmon and steelhead.",
-       "uncertain": "The Breitenbush entry says only \"Open all year\" and names no fish except trout. The zone rule closes salmon and steelhead unless an entry opens them, so they are shown as closed."
+       "text": "Closed all year for salmon and steelhead. The book says \"Open all year\" here without saying for which fish, and the zone closes salmon and steelhead unless an entry opens them, so this is the stricter reading."
       },
       "trout": {
        "seasons": [
@@ -9719,8 +9828,7 @@
          "10-31"
         ]
        ],
-       "text": "5 hatchery trout a day, no minimum length. Release wild trout. Bait allowed. A rainbow over 20 inches counts as a steelhead.",
-       "uncertain": "The entry for this stretch gives a trout limit but no trout dates. The zone rule is May 22 to Oct 31 unless an entry says otherwise, so those dates are used here. Confirm with ODFW Clackamas, 971-673-6000, before keeping trout outside them."
+       "text": "5 hatchery trout a day, no minimum length. Release wild trout. Bait allowed. A rainbow over 20 inches counts as a steelhead."
       }
      }
     },
@@ -9795,8 +9903,7 @@
          "12-31"
         ]
        ],
-       "text": "Hatchery coho only, 2 adult salmon a day. Release unclipped coho, because the zone's rules do not let you keep wild salmon. Bait allowed April 22 to October 31. Artificial flies and lures only the rest of the year. You need a Combined Angling Tag and a Columbia River Basin Endorsement.",
-       "uncertain": "The book opens this water for coho without saying hatchery or wild, but the zone's own rule bars keeping wild salmon unless an entry allows it. This app reads that as hatchery coho only. Confirm with ODFW Corvallis, 541-757-4186, before keeping an unclipped coho."
+       "text": "Hatchery coho only, 2 adult salmon a day. Release unclipped coho. The book does not say clearly whether you may keep them here, so this is the stricter reading. Bait allowed April 22 to October 31. Artificial flies and lures only the rest of the year. You need a Combined Angling Tag and a Columbia River Basin Endorsement."
       },
       "trout": {
        "seasons": [
@@ -9860,8 +9967,7 @@
          "12-31"
         ]
        ],
-       "text": "Hatchery coho only, 2 adult salmon a day. Release unclipped coho, because the zone's rules do not let you keep wild salmon. Bait allowed April 22 to October 31. Artificial flies and lures only the rest of the year. You need a Combined Angling Tag and a Columbia River Basin Endorsement.",
-       "uncertain": "The book opens this water for coho without saying hatchery or wild, but the zone's own rule bars keeping wild salmon unless an entry allows it. This app reads that as hatchery coho only. Confirm with ODFW Corvallis, 541-757-4186, before keeping an unclipped coho."
+       "text": "Hatchery coho only, 2 adult salmon a day. Release unclipped coho. The book does not say clearly whether you may keep them here, so this is the stricter reading. Bait allowed April 22 to October 31. Artificial flies and lures only the rest of the year. You need a Combined Angling Tag and a Columbia River Basin Endorsement."
       },
       "trout": {
        "seasons": [
@@ -9877,7 +9983,7 @@
     "sn2": {
      "name": "North Santiam River, Stayton-Scio Bridge to Packsaddle Park",
      "zone": "Willamette",
-     "note": "Closed at Mill City from the ODFW markers, between the foot bridge and the 1st Avenue bridge, up to the falls. Closed in the Stayton power canal. Most steelhead here from January to April are wild winter fish, which are listed as threatened.",
+     "note": "Closed at Mill City from the ODFW markers, between the foot bridge and the 1st Avenue bridge, up to the falls. Closed in the Stayton power canal. The app also closes the last 0.4 miles below the ODFW markers at Packsaddle Park, because it could not place them. Most steelhead here from January to April are wild winter fish, which are listed as threatened.",
      "species": {
       "steelhead": {
        "seasons": [
@@ -9929,8 +10035,7 @@
          "12-31"
         ]
        ],
-       "text": "Hatchery coho only, 2 adult salmon a day. Release unclipped coho, because the zone's rules do not let you keep wild salmon. Closed September 1 to October 14. Bait allowed April 22 to October 31. Artificial flies and lures only the rest of the year. You need a Combined Angling Tag and a Columbia River Basin Endorsement.",
-       "uncertain": "The book opens this water for coho without saying hatchery or wild, but the zone's own rule bars keeping wild salmon unless an entry allows it. This app reads that as hatchery coho only. Confirm with ODFW Corvallis, 541-757-4186, before keeping an unclipped coho."
+       "text": "Hatchery coho only, 2 adult salmon a day. Release unclipped coho. The book does not say clearly whether you may keep them here, so this is the stricter reading. Closed September 1 to October 14. Bait allowed April 22 to October 31. Artificial flies and lures only the rest of the year. You need a Combined Angling Tag and a Columbia River Basin Endorsement."
       },
       "trout": {
        "seasons": [
@@ -10068,8 +10173,7 @@
          "12-31"
         ]
        ],
-       "text": "Hatchery coho only, 2 adult salmon a day. Release unclipped coho, because the zone's rules do not let you keep wild salmon. Bait allowed April 22 to October 31. Artificial flies and lures only the rest of the year. You need a Combined Angling Tag and a Columbia River Basin Endorsement.",
-       "uncertain": "The book opens this water for coho without saying hatchery or wild, but the zone's own rule bars keeping wild salmon unless an entry allows it. This app reads that as hatchery coho only. Confirm with ODFW Corvallis, 541-757-4186, before keeping an unclipped coho."
+       "text": "Hatchery coho only, 2 adult salmon a day. Release unclipped coho. The book does not say clearly whether you may keep them here, so this is the stricter reading. Bait allowed April 22 to October 31. Artificial flies and lures only the rest of the year. You need a Combined Angling Tag and a Columbia River Basin Endorsement."
       },
       "trout": {
        "seasons": [
@@ -10137,8 +10241,7 @@
          "12-31"
         ]
        ],
-       "text": "Hatchery coho only, 2 adult salmon a day. Release unclipped coho, because the zone's rules do not let you keep wild salmon. Closed September 1 to October 14. Bait allowed April 22 to October 31. Artificial flies and lures only the rest of the year. You need a Combined Angling Tag and a Columbia River Basin Endorsement.",
-       "uncertain": "The book opens this water for coho without saying hatchery or wild, but the zone's own rule bars keeping wild salmon unless an entry allows it. This app reads that as hatchery coho only. Confirm with ODFW Corvallis, 541-757-4186, before keeping an unclipped coho."
+       "text": "Hatchery coho only, 2 adult salmon a day. Release unclipped coho. The book does not say clearly whether you may keep them here, so this is the stricter reading. Closed September 1 to October 14. Bait allowed April 22 to October 31. Artificial flies and lures only the rest of the year. You need a Combined Angling Tag and a Columbia River Basin Endorsement."
       },
       "trout": {
        "seasons": [
@@ -10206,8 +10309,7 @@
          "12-31"
         ]
        ],
-       "text": "Hatchery coho only, 2 adult salmon a day. Release unclipped coho, because the zone's rules do not let you keep wild salmon. Closed September 1 to October 14. Fly fishing or bobber fishing only. Bait allowed April 22 to October 31. Artificial flies and lures only the rest of the year. You need a Combined Angling Tag and a Columbia River Basin Endorsement.",
-       "uncertain": "The book opens this water for coho without saying hatchery or wild, but the zone's own rule bars keeping wild salmon unless an entry allows it. This app reads that as hatchery coho only. Confirm with ODFW Corvallis, 541-757-4186, before keeping an unclipped coho."
+       "text": "Hatchery coho only, 2 adult salmon a day. Release unclipped coho. The book does not say clearly whether you may keep them here, so this is the stricter reading. Closed September 1 to October 14. Fly fishing or bobber fishing only. Bait allowed April 22 to October 31. Artificial flies and lures only the rest of the year. You need a Combined Angling Tag and a Columbia River Basin Endorsement."
       },
       "trout": {
        "seasons": [
@@ -10275,8 +10377,7 @@
          "12-31"
         ]
        ],
-       "text": "Hatchery coho only, 2 adult salmon a day. Release unclipped coho, because the zone's rules do not let you keep wild salmon. Closed September 1 to October 14. Bait allowed April 22 to October 31. Artificial flies and lures only the rest of the year. You need a Combined Angling Tag and a Columbia River Basin Endorsement.",
-       "uncertain": "The book opens this water for coho without saying hatchery or wild, but the zone's own rule bars keeping wild salmon unless an entry allows it. This app reads that as hatchery coho only. Confirm with ODFW Corvallis, 541-757-4186, before keeping an unclipped coho."
+       "text": "Hatchery coho only, 2 adult salmon a day. Release unclipped coho. The book does not say clearly whether you may keep them here, so this is the stricter reading. Closed September 1 to October 14. Bait allowed April 22 to October 31. Artificial flies and lures only the rest of the year. You need a Combined Angling Tag and a Columbia River Basin Endorsement."
       },
       "trout": {
        "seasons": [
@@ -10336,8 +10437,7 @@
          "12-31"
         ]
        ],
-       "text": "Hatchery coho only, 2 adult salmon a day. Release unclipped coho, because the zone's rules do not let you keep wild salmon. Bait allowed May 15 to July 15. Artificial flies and lures only the rest of the year. You need a Combined Angling Tag and a Columbia River Basin Endorsement.",
-       "uncertain": "The book opens this water for coho without saying hatchery or wild, but the zone's own rule bars keeping wild salmon unless an entry allows it. This app reads that as hatchery coho only. Confirm with ODFW Clackamas, 971-673-6000, before keeping an unclipped coho."
+       "text": "Hatchery coho only, 2 adult salmon a day. Release unclipped coho. The book does not say clearly whether you may keep them here, so this is the stricter reading. Bait allowed May 15 to July 15. Artificial flies and lures only the rest of the year. You need a Combined Angling Tag and a Columbia River Basin Endorsement."
       },
       "trout": {
        "seasons": [
@@ -10400,8 +10500,7 @@
          "12-31"
         ]
        ],
-       "text": "Hatchery coho only, 2 adult salmon a day. Release unclipped coho, because the zone's rules do not let you keep wild salmon. Artificial flies and lures only. You need a Combined Angling Tag and a Columbia River Basin Endorsement.",
-       "uncertain": "The book opens this water for coho without saying hatchery or wild, but the zone's own rule bars keeping wild salmon unless an entry allows it. This app reads that as hatchery coho only. Confirm with ODFW Springfield, 541-726-3515, before keeping an unclipped coho."
+       "text": "Hatchery coho only, 2 adult salmon a day. Release unclipped coho. The book does not say clearly whether you may keep them here, so this is the stricter reading. Artificial flies and lures only. You need a Combined Angling Tag and a Columbia River Basin Endorsement."
       },
       "trout": {
        "seasons": [
@@ -10444,8 +10543,7 @@
          "12-31"
         ]
        ],
-       "text": "Hatchery coho only, 2 adult salmon a day. Release unclipped coho, because the zone's rules do not let you keep wild salmon. Artificial flies and lures only. You need a Combined Angling Tag and a Columbia River Basin Endorsement.",
-       "uncertain": "The book opens this water for coho without saying hatchery or wild, but the zone's own rule bars keeping wild salmon unless an entry allows it. This app reads that as hatchery coho only. Confirm with ODFW Springfield, 541-726-3515, before keeping an unclipped coho."
+       "text": "Hatchery coho only, 2 adult salmon a day. Release unclipped coho. The book does not say clearly whether you may keep them here, so this is the stricter reading. Artificial flies and lures only. You need a Combined Angling Tag and a Columbia River Basin Endorsement."
       },
       "trout": {
        "seasons": [
@@ -10613,8 +10711,7 @@
          "12-31"
         ]
        ],
-       "text": "Hatchery coho only, 2 adult salmon a day. Release unclipped coho, because the zone's rules do not let you keep wild salmon. Bait allowed. You need a Combined Angling Tag and a Columbia River Basin Endorsement.",
-       "uncertain": "The book opens this water for coho without saying hatchery or wild, but the zone's own rule bars keeping wild salmon unless an entry allows it. This app reads that as hatchery coho only. Confirm with ODFW Springfield, 541-726-3515, before keeping an unclipped coho."
+       "text": "Hatchery coho only, 2 adult salmon a day. Release unclipped coho. The book does not say clearly whether you may keep them here, so this is the stricter reading. Bait allowed. You need a Combined Angling Tag and a Columbia River Basin Endorsement."
       },
       "trout": {
        "seasons": [
@@ -10834,7 +10931,7 @@
       "trout"
      ],
      "approxRiverMiles": [
-      13.5,
+      13.1,
       13.9
      ]
     },
@@ -10874,7 +10971,7 @@
       "trout"
      ],
      "approxRiverMiles": [
-      2.3,
+      2.1,
       2.4
      ]
     },
@@ -10894,7 +10991,7 @@
       "trout"
      ],
      "approxRiverMiles": [
-      2.1,
+      1.7,
       2.2
      ]
     },
@@ -10934,8 +11031,99 @@
       "trout"
      ],
      "approxRiverMiles": [
-      1.8,
+      1.5,
       1.9
+     ]
+    },
+    {
+     "section": "ns1",
+     "name": "Meadows Bridge",
+     "closed": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "species": [
+      "chinook",
+      "coho"
+     ],
+     "approxRiverMiles": [
+      17,
+      17.6
+     ]
+    },
+    {
+     "section": "ns1",
+     "name": "Meadows Bridge",
+     "closed": [
+      [
+       "04-01",
+       "11-30"
+      ]
+     ],
+     "species": [
+      "steelhead"
+     ],
+     "approxRiverMiles": [
+      17,
+      17.6
+     ]
+    },
+    {
+     "section": "si4",
+     "name": "Siletz Falls",
+     "closed": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "species": [
+      "steelhead",
+      "chinook",
+      "coho",
+      "trout"
+     ],
+     "approxRiverMiles": [
+      65.8,
+      66.1
+     ]
+    },
+    {
+     "section": "bi1",
+     "name": "Big Creek Hatchery deadline",
+     "closed": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "species": [
+      "steelhead",
+      "chinook",
+      "coho"
+     ],
+     "approxRiverMiles": [
+      3,
+      3.3
+     ]
+    },
+    {
+     "section": "si1",
+     "name": "Ojalla Bridge marker",
+     "closed": [
+      [
+       "08-01",
+       "10-06"
+      ]
+     ],
+     "species": [
+      "chinook"
+     ],
+     "approxRiverMiles": [
+      32.8,
+      33
      ]
     },
     {
@@ -11154,6 +11342,26 @@
      "approxRiverMiles": [
       77.8,
       78.35
+     ]
+    },
+    {
+     "section": "sn2",
+     "name": "Packsaddle Park to Minto Dam",
+     "closed": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "species": [
+      "steelhead",
+      "chinook",
+      "coho",
+      "trout"
+     ],
+     "approxRiverMiles": [
+      41.2,
+      41.5
      ]
     }
    ],
@@ -11584,8 +11792,8 @@
     },
     {
      "section": "si4",
-     "short": "Closed just above here",
-     "text": "All fishing is closed from a painted boulder 900 ft below Siletz Falls upward. The app's mile for it is an estimate, so look for the boulder.",
+     "short": "Closed water starts near here",
+     "text": "All fishing is closed from a painted boulder 900 ft below Siletz Falls upward. The app's mile for it is an estimate, so look for the boulder. The app closes this water to be safe.",
      "dates": [
       [
        "01-01",
@@ -11630,7 +11838,7 @@
     {
      "section": "bi1",
      "short": "Hatchery deadline near here",
-     "text": "Fishing for salmon and steelhead ends at the posted Big Creek Hatchery deadline. The app's mile for it is an estimate, so look for the marker.",
+     "text": "Fishing for salmon and steelhead ends at the posted Big Creek Hatchery deadline. The app's mile for it is an estimate, so look for the marker. The app closes this water for them to be safe. Above the hatchery all trout must be released and bait is not allowed, so do that from here up.",
      "dates": [
       [
        "01-01",
@@ -11640,6 +11848,21 @@
      "approxRiverMiles": [
       3,
       3.3
+     ]
+    },
+    {
+     "section": "si1",
+     "short": "Closed to Chinook near here",
+     "text": "Above the marker sign about 1,200 ft above Ojalla Bridge, Chinook is closed from August 1 to October 6. The app's mile for the sign is an estimate, so look for it. The app closes this water to Chinook to be safe.",
+     "dates": [
+      [
+       "08-01",
+       "10-06"
+      ]
+     ],
+     "approxRiverMiles": [
+      32.6,
+      33.1
      ]
     },
     {
@@ -12170,7 +12393,7 @@
     {
      "section": "sn2",
      "short": "Closed water starts near here",
-     "text": "The river is closed all year from the ODFW markers at Packsaddle Park up to Minto Dam. The app's mile for the markers is an estimate, so look for them.",
+     "text": "The river is closed all year from the ODFW markers at Packsaddle Park up to Minto Dam. The app's mile for the markers is an estimate, so look for them. The app closes this water to be safe.",
      "dates": [
       [
        "01-01",
@@ -12315,6 +12538,21 @@
      "approxRiverMiles": [
       16.3,
       16.9
+     ]
+    },
+    {
+     "section": "c4",
+     "short": "The lake's rules end near here",
+     "text": "The lake's rules end at milepost 32 on Highway 224, and the app's place for it, mile 33.8, is an estimate. To be safe, release all trout from here up. Artificial flies and lures only, as on the river above.",
+     "dates": [
+      [
+       "05-22",
+       "10-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      31.5,
+      33.8
      ]
     }
    ]

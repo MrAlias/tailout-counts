@@ -1,7 +1,7 @@
 {
  "format": 1,
- "revision": 19,
- "rules": 15,
+ "revision": 20,
+ "rules": 16,
  "needs": 1,
  "shared": {
   "path": "rivers/shared-a348e9a0c94e.json",
@@ -89,8 +89,8 @@
    },
    "needs": 1,
    "data": {
-    "path": "rivers/nestucca-019341c4028e.json",
-    "sha256": "019341c4028e4aef4a3fcad7ed145d9c9efcfe68509b50b61330beaa309251ed"
+    "path": "rivers/nestucca-77b0bce6a47d.json",
+    "sha256": "77b0bce6a47d93064793d22d480518eb880dce1340f1987f53a1fe763ac76fcc"
    },
    "land": {
     "path": "rivers/nestucca-land-82b6bee9c202.json",
@@ -130,8 +130,8 @@
    },
    "needs": 1,
    "data": {
-    "path": "rivers/nsantiam-96907928f762.json",
-    "sha256": "96907928f76216f5aa60dc14f04f252c9166529b96af739ec8b85f95b51e2dad"
+    "path": "rivers/nsantiam-a24784fc7e9e.json",
+    "sha256": "a24784fc7e9ecdb805d6e37cc33164536b16d807bc12687f40bdcf8870e655d3"
    },
    "land": {
     "path": "rivers/nsantiam-land-33127543c4f4.json",
@@ -201,8 +201,8 @@
    },
    "needs": 1,
    "data": {
-    "path": "rivers/siletz-3bded9a9d08a.json",
-    "sha256": "3bded9a9d08a2d4779c8cfbd1be1f155d767a9149dfcf0943d1be29358df98d8"
+    "path": "rivers/siletz-ed7cee4a9d42.json",
+    "sha256": "ed7cee4a9d4255c86178cbf4d97aa2c64a0dcb301c5a1beb442a0738eefc97af"
    },
    "land": {
     "path": "rivers/siletz-land-32ffd61eddb0.json",
