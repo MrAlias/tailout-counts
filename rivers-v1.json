@@ -1,11 +1,11 @@
 {
  "format": 1,
- "revision": 12,
- "rules": 11,
+ "revision": 13,
+ "rules": 12,
  "needs": 1,
  "shared": {
-  "path": "rivers/shared-836785bae39f.json",
-  "sha256": "836785bae39f68b92d6a08dad4cfbb83df6f4f3592a707e912a7fa9df69bd995"
+  "path": "rivers/shared-84a6baebef7d.json",
+  "sha256": "84a6baebef7d7c4d992594d78970b27e79afd3061fd3b70a5429aa842d3eed82"
  },
  "systems": [
   {
@@ -374,6 +374,21 @@
    "land": {
     "path": "rivers/imnaha-land-5d1acec4842a.json",
     "sha256": "5d1acec4842a80de0dfc38731ed820a87132705a0ad92b8bbf00c31ccb1abc06"
+   }
+  },
+  {
+   "id": "upperrogue",
+   "rivers": {
+    "upperrogue": "Upper Rogue River"
+   },
+   "needs": 4,
+   "data": {
+    "path": "rivers/upperrogue-fe32c386cdb7.json",
+    "sha256": "fe32c386cdb73d0903d498d9619fa2e3116397b033971577120b57d3063b6bbb"
+   },
+   "land": {
+    "path": "rivers/upperrogue-land-8b02c3e1f987.json",
+    "sha256": "8b02c3e1f987c770649eea0252eb702089df3b350f5a0ffdda385e1868ccada5"
    }
   }
  ]

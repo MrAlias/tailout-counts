@@ -1,11 +1,11 @@
 {
  "format": 1,
- "revision": 11,
+ "revision": 12,
  "checked": "2026-12-30",
  "books": [
   {
    "year": 2026,
-   "zone": "Central, Northeast, Northwest and Willamette",
+   "zone": "Central, Northeast, Northwest, Southwest and Willamette",
    "checked": "2026-12-29",
    "sources": [
     {
@@ -27,6 +27,14 @@
     {
      "title": "ODFW Northwest Zone fishing report",
      "url": "https://myodfw.com/recreation-report/fishing-report/northwest-zone"
+    },
+    {
+     "title": "Oregon Sport Fishing Regulations, Southwest Zone",
+     "url": "https://www.eregulations.com/oregon/fishing/southwest-zone"
+    },
+    {
+     "title": "ODFW Southwest Zone fishing report",
+     "url": "https://myodfw.com/recreation-report/fishing-report/southwest-zone"
     },
     {
      "title": "Oregon Sport Fishing Regulations, Willamette Zone",
@@ -2379,6 +2387,367 @@
       }
      }
     },
+    "ru1": {
+     "name": "Rogue River, Fishers Ferry boat ramp to Dodge Bridge",
+     "zone": "Southwest",
+     "note": "Any weight you attach may be no more than 6 ft above the lowest hook. Side streams are closed unless the book lists them. Boat motors over 15 horsepower are not allowed when the river averages under 1,350 cfs at Dodge Bridge over three days.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead. From February 1 to April 30 you may also keep 1 wild steelhead over 24 inches a day, 3 from December 1 to April 30, with a Rogue-South Coast Wild Steelhead Harvest Tag. Release all other wild steelhead. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag, and from December 1 to April 30 also a Rogue-South Coast Steelhead Validation. Bait allowed to August 31. A stricter gear limit holds from September 1 to October 31, shown as a warning on those dates. Artificial flies and lures only from November 1 to December 31.",
+       "periods": [
+        [
+         "01-01",
+         "01-31",
+         "Hatchery steelhead only. You need a Rogue-South Coast Steelhead Validation."
+        ],
+        [
+         "02-01",
+         "04-30",
+         "Hatchery steelhead, and 1 wild steelhead over 24 inches a day, 3 a season. You need a Rogue-South Coast Steelhead Validation, and a wild steelhead harvest tag to keep a wild one."
+        ],
+        [
+         "05-01",
+         "11-30",
+         "Hatchery steelhead only. Release wild steelhead."
+        ],
+        [
+         "12-01",
+         "12-31",
+         "Hatchery steelhead only. You need a Rogue-South Coast Steelhead Validation."
+        ]
+       ]
+      },
+      "chinook": {
+       "seasons": [
+        [
+         "01-01",
+         "08-31"
+        ]
+       ],
+       "text": "Hatchery Chinook only until June 30, hatchery or wild from July 1. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. Bait allowed to August 31.",
+       "periods": [
+        [
+         "01-01",
+         "06-30",
+         "Hatchery Chinook only. Release wild Chinook."
+        ],
+        [
+         "07-01",
+         "08-31",
+         "Hatchery and wild Chinook."
+        ]
+       ],
+       "uncertain": "ODFW sets the season and limits for wild Chinook each year, so check its updates before you keep one."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery coho only. Release wild coho. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. Bait allowed to August 31. Artificial flies only, with no added weight, from September 1 to October 31. Artificial flies and lures only from November 1 to December 31."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ],
+        [
+         "05-22",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery rainbow trout only, 5 a day, each at least 8 inches long. Release wild rainbow and cutthroat trout. A rainbow over 16 inches counts as a steelhead. Bait allowed to August 31. Artificial flies only, with no added weight, from September 1 to October 31. Artificial flies and lures only from November 1 to December 31."
+      }
+     }
+    },
+    "ru2": {
+     "name": "Rogue River, Dodge Bridge to Shady Cove Park boat ramp",
+     "zone": "Southwest",
+     "note": "Any weight you attach may be no more than 6 ft above the lowest hook. Side streams are closed unless the book lists them. Boat motors over 15 horsepower are not allowed here.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead. From February 1 to April 30 you may also keep 1 wild steelhead over 24 inches a day, 3 from December 1 to April 30, with a Rogue-South Coast Wild Steelhead Harvest Tag. Release all other wild steelhead. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag, and from December 1 to April 30 also a Rogue-South Coast Steelhead Validation. Bait allowed to August 31. A stricter gear limit holds from September 1 to October 31, shown as a warning on those dates. Artificial flies and lures only from November 1 to December 31.",
+       "periods": [
+        [
+         "01-01",
+         "01-31",
+         "Hatchery steelhead only. You need a Rogue-South Coast Steelhead Validation."
+        ],
+        [
+         "02-01",
+         "04-30",
+         "Hatchery steelhead, and 1 wild steelhead over 24 inches a day, 3 a season. You need a Rogue-South Coast Steelhead Validation, and a wild steelhead harvest tag to keep a wild one."
+        ],
+        [
+         "05-01",
+         "11-30",
+         "Hatchery steelhead only. Release wild steelhead."
+        ],
+        [
+         "12-01",
+         "12-31",
+         "Hatchery steelhead only. You need a Rogue-South Coast Steelhead Validation."
+        ]
+       ]
+      },
+      "chinook": {
+       "seasons": [
+        [
+         "01-01",
+         "07-31"
+        ]
+       ],
+       "text": "Hatchery Chinook only. Release wild Chinook. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. Bait allowed."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery coho only. Release wild coho. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. Bait allowed to August 31. Artificial flies only, with no added weight, from September 1 to October 31. Artificial flies and lures only from November 1 to December 31."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ],
+        [
+         "05-22",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery rainbow trout only, 5 a day, each at least 8 inches long. Release wild rainbow and cutthroat trout. A rainbow over 16 inches counts as a steelhead. Bait allowed to August 31. Artificial flies only, with no added weight, from September 1 to October 31. Artificial flies and lures only from November 1 to December 31."
+      }
+     }
+    },
+    "ru3": {
+     "name": "Rogue River, Shady Cove Park boat ramp to the Highway 62 bridge at McGregor Park",
+     "zone": "Southwest",
+     "note": "Any weight you attach may be no more than 6 ft above the lowest hook. Side streams are closed unless the book lists them. Boat motors over 15 horsepower are not allowed here.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead. From February 1 to April 30 you may also keep 1 wild steelhead over 24 inches a day, 3 from December 1 to April 30, with a Rogue-South Coast Wild Steelhead Harvest Tag. Release all other wild steelhead. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag, and from December 1 to April 30 also a Rogue-South Coast Steelhead Validation. Bait allowed to August 31. A stricter gear limit holds from September 1 to October 31, shown as a warning on those dates. Bait allowed again from November 1.",
+       "periods": [
+        [
+         "01-01",
+         "01-31",
+         "Hatchery steelhead only. You need a Rogue-South Coast Steelhead Validation."
+        ],
+        [
+         "02-01",
+         "04-30",
+         "Hatchery steelhead, and 1 wild steelhead over 24 inches a day, 3 a season. You need a Rogue-South Coast Steelhead Validation, and a wild steelhead harvest tag to keep a wild one."
+        ],
+        [
+         "05-01",
+         "11-30",
+         "Hatchery steelhead only. Release wild steelhead."
+        ],
+        [
+         "12-01",
+         "12-31",
+         "Hatchery steelhead only. You need a Rogue-South Coast Steelhead Validation."
+        ]
+       ]
+      },
+      "chinook": {
+       "seasons": [
+        [
+         "01-01",
+         "07-31"
+        ]
+       ],
+       "text": "Hatchery Chinook only. Release wild Chinook. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. Bait allowed."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery coho only. Release wild coho. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. Bait allowed to August 31. Artificial flies only, with no added weight, from September 1 to October 31. Bait allowed again from November 1."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ],
+        [
+         "05-22",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery rainbow trout only, 5 a day, each at least 8 inches long. Release wild rainbow and cutthroat trout. A rainbow over 16 inches counts as a steelhead. Bait allowed to August 31. Artificial flies only, with no added weight, from September 1 to October 31. Bait allowed again from November 1."
+      }
+     }
+    },
+    "ru4": {
+     "name": "Rogue River, Highway 62 bridge at McGregor Park to the markers below Cole Rivers Hatchery",
+     "zone": "Southwest",
+     "note": "Any weight you attach may be no more than 6 ft above the lowest hook. From April 1 to July 31 it is closed each day from 8 p.m. to half an hour before sunrise. The channel that carries water out of the hatchery is closed to all fishing all year. Side streams are closed unless the book lists them. Boat motors over 15 horsepower are not allowed here.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead. From February 1 to April 30 you may also keep 1 wild steelhead over 24 inches a day, 3 from December 1 to April 30, with a Rogue-South Coast Wild Steelhead Harvest Tag. Release all other wild steelhead. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag, and from December 1 to April 30 also a Rogue-South Coast Steelhead Validation. Bait allowed to August 31. A stricter gear limit holds from September 1 to October 31, shown as a warning on those dates. Bait allowed again from November 1.",
+       "periods": [
+        [
+         "01-01",
+         "01-31",
+         "Hatchery steelhead only. You need a Rogue-South Coast Steelhead Validation."
+        ],
+        [
+         "02-01",
+         "04-30",
+         "Hatchery steelhead, and 1 wild steelhead over 24 inches a day, 3 a season. You need a Rogue-South Coast Steelhead Validation, and a wild steelhead harvest tag to keep a wild one."
+        ],
+        [
+         "05-01",
+         "11-30",
+         "Hatchery steelhead only. Release wild steelhead."
+        ],
+        [
+         "12-01",
+         "12-31",
+         "Hatchery steelhead only. You need a Rogue-South Coast Steelhead Validation."
+        ]
+       ]
+      },
+      "chinook": {
+       "seasons": [
+        [
+         "01-01",
+         "07-31"
+        ]
+       ],
+       "text": "Hatchery Chinook only. Release wild Chinook. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. Bait allowed."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery coho only. Release wild coho. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. Bait allowed to August 31. Artificial flies only, with no added weight, from September 1 to October 31. Bait allowed again from November 1."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ],
+        [
+         "05-22",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery rainbow trout only, 5 a day, each at least 8 inches long. Release wild rainbow and cutthroat trout. A rainbow over 16 inches counts as a steelhead. Bait allowed to August 31. Artificial flies only, with no added weight, from September 1 to October 31. Bait allowed again from November 1."
+      }
+     }
+    },
+    "ru5": {
+     "name": "Rogue River, markers below Cole Rivers Hatchery to the hatchery dam",
+     "zone": "Southwest",
+     "note": "Any weight you attach may be no more than 6 ft above the lowest hook. Closed to all fishing from April 1 to July 31. No fishing from a boat or any floating device. Boat motors over 15 horsepower are not allowed here. Above the dam is the Holy Water, which has its own rules and is not in the app.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ],
+        [
+         "08-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead. From February 1 to March 31 you may also keep 1 wild steelhead over 24 inches a day, 3 from December 1 to April 30, with a Rogue-South Coast Wild Steelhead Harvest Tag. Release all other wild steelhead. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag, and from December 1 to April 30 also a Rogue-South Coast Steelhead Validation. Bait allowed to March 31 and in August. A stricter gear limit holds from September 1 to October 31, shown as a warning on those dates. Bait allowed again from November 1.",
+       "periods": [
+        [
+         "01-01",
+         "01-31",
+         "Hatchery steelhead only. You need a Rogue-South Coast Steelhead Validation."
+        ],
+        [
+         "02-01",
+         "03-31",
+         "Hatchery steelhead, and 1 wild steelhead over 24 inches a day, 3 a season. You need a Rogue-South Coast Steelhead Validation, and a wild steelhead harvest tag to keep a wild one."
+        ],
+        [
+         "08-01",
+         "11-30",
+         "Hatchery steelhead only. Release wild steelhead."
+        ],
+        [
+         "12-01",
+         "12-31",
+         "Hatchery steelhead only. You need a Rogue-South Coast Steelhead Validation."
+        ]
+       ]
+      },
+      "chinook": {
+       "seasons": [],
+       "text": "Closed all year for Chinook."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ],
+        [
+         "08-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery coho only. Release wild coho. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. Bait allowed to March 31 and in August. Artificial flies only, with no added weight, from September 1 to October 31. Bait allowed again from November 1."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ],
+        [
+         "08-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery rainbow trout only, 5 a day, each at least 8 inches long. Release wild rainbow and cutthroat trout. A rainbow over 16 inches counts as a steelhead. Bait allowed to March 31 and in August. Artificial flies only, with no added weight, from September 1 to October 31. Bait allowed again from November 1."
+      }
+     }
+    },
     "c1": {
      "name": "Clackamas River, mouth to River Mill Dam",
      "zone": "Willamette",
@@ -4039,6 +4408,26 @@
      ]
     },
     {
+     "section": "ru5",
+     "name": "Cole Rivers Hatchery fish ladder",
+     "closed": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "species": [
+      "steelhead",
+      "chinook",
+      "coho",
+      "trout"
+     ],
+     "approxRiverMiles": [
+      31.6,
+      31.75
+     ]
+    },
+    {
      "section": "c2",
      "name": "Faraday Powerhouse",
      "closed": [
@@ -4469,6 +4858,156 @@
      ]
     },
     {
+     "section": "ru1",
+     "short": "Artificial flies only, with no added weight",
+     "text": "From September 1 to October 31 you may fish only with artificial flies, on any rod. Nothing may be added to the line except a bubble or a similar float, so no split shot and no sinking weight.",
+     "dates": [
+      [
+       "09-01",
+       "10-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      0,
+      13.8
+     ]
+    },
+    {
+     "section": "ru2",
+     "short": "Artificial flies only, with no added weight",
+     "text": "From September 1 to October 31 you may fish only with artificial flies, on any rod. Nothing may be added to the line except a bubble or a similar float, so no split shot and no sinking weight.",
+     "dates": [
+      [
+       "09-01",
+       "10-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      13.8,
+      21.2
+     ]
+    },
+    {
+     "section": "ru3",
+     "short": "Artificial flies only, with no added weight",
+     "text": "From September 1 to October 31 you may fish only with artificial flies, on any rod. Nothing may be added to the line except a bubble or a similar float, so no split shot and no sinking weight.",
+     "dates": [
+      [
+       "09-01",
+       "10-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      21.2,
+      30.8
+     ]
+    },
+    {
+     "section": "ru4",
+     "short": "Artificial flies only, with no added weight",
+     "text": "From September 1 to October 31 you may fish only with artificial flies, on any rod. Nothing may be added to the line except a bubble or a similar float, so no split shot and no sinking weight.",
+     "dates": [
+      [
+       "09-01",
+       "10-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      30.8,
+      31.4
+     ]
+    },
+    {
+     "section": "ru5",
+     "short": "Artificial flies only, with no added weight",
+     "text": "From September 1 to October 31 you may fish only with artificial flies, on any rod. Nothing may be added to the line except a bubble or a similar float, so no split shot and no sinking weight.",
+     "dates": [
+      [
+       "09-01",
+       "10-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      31.4,
+      31.75
+     ]
+    },
+    {
+     "section": "ru4",
+     "short": "Closed at night from April to July",
+     "text": "From April 1 to July 31 no fishing is allowed here from 8 p.m. until half an hour before sunrise.",
+     "dates": [
+      [
+       "04-01",
+       "07-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      30.8,
+      31.4
+     ]
+    },
+    {
+     "section": "ru4",
+     "short": "Hatchery channel is closed",
+     "text": "The channel that carries water out of Cole Rivers Hatchery is closed to all fishing until it meets the main river. Look for the signs.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      31,
+      31.4
+     ]
+    },
+    {
+     "section": "ru4",
+     "short": "Posted hatchery closure just above here",
+     "text": "All fishing is closed from April 1 to July 31 above markers 1,200 ft below the hatchery's fish ladder. The app's mile for the markers is an estimate, so look for them.",
+     "dates": [
+      [
+       "04-01",
+       "07-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      31.1,
+      31.4
+     ]
+    },
+    {
+     "section": "ru5",
+     "short": "Hatchery deadline near here",
+     "text": "All fishing is closed from the markers below the hatchery's fish ladder up to the dam. The app's mile for the markers is an estimate, so look for them.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      31.4,
+      31.75
+     ]
+    },
+    {
+     "section": "ru1",
+     "short": "Rattlesnake Rapids and Jackson Falls",
+     "text": "About 1 to 3 miles below Dodge Bridge the river drops over rock ledges, rated class II. Look before you run them, and keep clear of the ledges when you wade.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      10.6,
+      12.9
+     ]
+    },
+    {
      "section": "s1",
      "short": "Posted spawning closures near here",
      "text": "In Oxbow Park, water within 200 ft of posted Chinook spawning areas is closed September 16 to November 15. Look for ODFW's markers.",
@@ -4652,7 +5191,7 @@
   },
   {
    "year": 2027,
-   "zone": "Central, Northeast, Northwest and Willamette",
+   "zone": "Central, Northeast, Northwest, Southwest and Willamette",
    "checked": "2026-12-29",
    "sources": [
     {
@@ -7005,6 +7544,367 @@
       }
      }
     },
+    "ru1": {
+     "name": "Rogue River, Fishers Ferry boat ramp to Dodge Bridge",
+     "zone": "Southwest",
+     "note": "Any weight you attach may be no more than 6 ft above the lowest hook. Side streams are closed unless the book lists them. Boat motors over 15 horsepower are not allowed when the river averages under 1,350 cfs at Dodge Bridge over three days.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead. From February 1 to April 30 you may also keep 1 wild steelhead over 24 inches a day, 3 from December 1 to April 30, with a Rogue-South Coast Wild Steelhead Harvest Tag. Release all other wild steelhead. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag, and from December 1 to April 30 also a Rogue-South Coast Steelhead Validation. Bait allowed to August 31. A stricter gear limit holds from September 1 to October 31, shown as a warning on those dates. Artificial flies and lures only from November 1 to December 31.",
+       "periods": [
+        [
+         "01-01",
+         "01-31",
+         "Hatchery steelhead only. You need a Rogue-South Coast Steelhead Validation."
+        ],
+        [
+         "02-01",
+         "04-30",
+         "Hatchery steelhead, and 1 wild steelhead over 24 inches a day, 3 a season. You need a Rogue-South Coast Steelhead Validation, and a wild steelhead harvest tag to keep a wild one."
+        ],
+        [
+         "05-01",
+         "11-30",
+         "Hatchery steelhead only. Release wild steelhead."
+        ],
+        [
+         "12-01",
+         "12-31",
+         "Hatchery steelhead only. You need a Rogue-South Coast Steelhead Validation."
+        ]
+       ]
+      },
+      "chinook": {
+       "seasons": [
+        [
+         "01-01",
+         "08-31"
+        ]
+       ],
+       "text": "Hatchery Chinook only until June 30, hatchery or wild from July 1. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. Bait allowed to August 31.",
+       "periods": [
+        [
+         "01-01",
+         "06-30",
+         "Hatchery Chinook only. Release wild Chinook."
+        ],
+        [
+         "07-01",
+         "08-31",
+         "Hatchery and wild Chinook."
+        ]
+       ],
+       "uncertain": "ODFW sets the season and limits for wild Chinook each year, so check its updates before you keep one."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery coho only. Release wild coho. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. Bait allowed to August 31. Artificial flies only, with no added weight, from September 1 to October 31. Artificial flies and lures only from November 1 to December 31."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ],
+        [
+         "05-22",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery rainbow trout only, 5 a day, each at least 8 inches long. Release wild rainbow and cutthroat trout. A rainbow over 16 inches counts as a steelhead. Bait allowed to August 31. Artificial flies only, with no added weight, from September 1 to October 31. Artificial flies and lures only from November 1 to December 31."
+      }
+     }
+    },
+    "ru2": {
+     "name": "Rogue River, Dodge Bridge to Shady Cove Park boat ramp",
+     "zone": "Southwest",
+     "note": "Any weight you attach may be no more than 6 ft above the lowest hook. Side streams are closed unless the book lists them. Boat motors over 15 horsepower are not allowed here.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead. From February 1 to April 30 you may also keep 1 wild steelhead over 24 inches a day, 3 from December 1 to April 30, with a Rogue-South Coast Wild Steelhead Harvest Tag. Release all other wild steelhead. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag, and from December 1 to April 30 also a Rogue-South Coast Steelhead Validation. Bait allowed to August 31. A stricter gear limit holds from September 1 to October 31, shown as a warning on those dates. Artificial flies and lures only from November 1 to December 31.",
+       "periods": [
+        [
+         "01-01",
+         "01-31",
+         "Hatchery steelhead only. You need a Rogue-South Coast Steelhead Validation."
+        ],
+        [
+         "02-01",
+         "04-30",
+         "Hatchery steelhead, and 1 wild steelhead over 24 inches a day, 3 a season. You need a Rogue-South Coast Steelhead Validation, and a wild steelhead harvest tag to keep a wild one."
+        ],
+        [
+         "05-01",
+         "11-30",
+         "Hatchery steelhead only. Release wild steelhead."
+        ],
+        [
+         "12-01",
+         "12-31",
+         "Hatchery steelhead only. You need a Rogue-South Coast Steelhead Validation."
+        ]
+       ]
+      },
+      "chinook": {
+       "seasons": [
+        [
+         "01-01",
+         "07-31"
+        ]
+       ],
+       "text": "Hatchery Chinook only. Release wild Chinook. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. Bait allowed."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery coho only. Release wild coho. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. Bait allowed to August 31. Artificial flies only, with no added weight, from September 1 to October 31. Artificial flies and lures only from November 1 to December 31."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ],
+        [
+         "05-22",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery rainbow trout only, 5 a day, each at least 8 inches long. Release wild rainbow and cutthroat trout. A rainbow over 16 inches counts as a steelhead. Bait allowed to August 31. Artificial flies only, with no added weight, from September 1 to October 31. Artificial flies and lures only from November 1 to December 31."
+      }
+     }
+    },
+    "ru3": {
+     "name": "Rogue River, Shady Cove Park boat ramp to the Highway 62 bridge at McGregor Park",
+     "zone": "Southwest",
+     "note": "Any weight you attach may be no more than 6 ft above the lowest hook. Side streams are closed unless the book lists them. Boat motors over 15 horsepower are not allowed here.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead. From February 1 to April 30 you may also keep 1 wild steelhead over 24 inches a day, 3 from December 1 to April 30, with a Rogue-South Coast Wild Steelhead Harvest Tag. Release all other wild steelhead. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag, and from December 1 to April 30 also a Rogue-South Coast Steelhead Validation. Bait allowed to August 31. A stricter gear limit holds from September 1 to October 31, shown as a warning on those dates. Bait allowed again from November 1.",
+       "periods": [
+        [
+         "01-01",
+         "01-31",
+         "Hatchery steelhead only. You need a Rogue-South Coast Steelhead Validation."
+        ],
+        [
+         "02-01",
+         "04-30",
+         "Hatchery steelhead, and 1 wild steelhead over 24 inches a day, 3 a season. You need a Rogue-South Coast Steelhead Validation, and a wild steelhead harvest tag to keep a wild one."
+        ],
+        [
+         "05-01",
+         "11-30",
+         "Hatchery steelhead only. Release wild steelhead."
+        ],
+        [
+         "12-01",
+         "12-31",
+         "Hatchery steelhead only. You need a Rogue-South Coast Steelhead Validation."
+        ]
+       ]
+      },
+      "chinook": {
+       "seasons": [
+        [
+         "01-01",
+         "07-31"
+        ]
+       ],
+       "text": "Hatchery Chinook only. Release wild Chinook. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. Bait allowed."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery coho only. Release wild coho. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. Bait allowed to August 31. Artificial flies only, with no added weight, from September 1 to October 31. Bait allowed again from November 1."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ],
+        [
+         "05-22",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery rainbow trout only, 5 a day, each at least 8 inches long. Release wild rainbow and cutthroat trout. A rainbow over 16 inches counts as a steelhead. Bait allowed to August 31. Artificial flies only, with no added weight, from September 1 to October 31. Bait allowed again from November 1."
+      }
+     }
+    },
+    "ru4": {
+     "name": "Rogue River, Highway 62 bridge at McGregor Park to the markers below Cole Rivers Hatchery",
+     "zone": "Southwest",
+     "note": "Any weight you attach may be no more than 6 ft above the lowest hook. From April 1 to July 31 it is closed each day from 8 p.m. to half an hour before sunrise. The channel that carries water out of the hatchery is closed to all fishing all year. Side streams are closed unless the book lists them. Boat motors over 15 horsepower are not allowed here.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead. From February 1 to April 30 you may also keep 1 wild steelhead over 24 inches a day, 3 from December 1 to April 30, with a Rogue-South Coast Wild Steelhead Harvest Tag. Release all other wild steelhead. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag, and from December 1 to April 30 also a Rogue-South Coast Steelhead Validation. Bait allowed to August 31. A stricter gear limit holds from September 1 to October 31, shown as a warning on those dates. Bait allowed again from November 1.",
+       "periods": [
+        [
+         "01-01",
+         "01-31",
+         "Hatchery steelhead only. You need a Rogue-South Coast Steelhead Validation."
+        ],
+        [
+         "02-01",
+         "04-30",
+         "Hatchery steelhead, and 1 wild steelhead over 24 inches a day, 3 a season. You need a Rogue-South Coast Steelhead Validation, and a wild steelhead harvest tag to keep a wild one."
+        ],
+        [
+         "05-01",
+         "11-30",
+         "Hatchery steelhead only. Release wild steelhead."
+        ],
+        [
+         "12-01",
+         "12-31",
+         "Hatchery steelhead only. You need a Rogue-South Coast Steelhead Validation."
+        ]
+       ]
+      },
+      "chinook": {
+       "seasons": [
+        [
+         "01-01",
+         "07-31"
+        ]
+       ],
+       "text": "Hatchery Chinook only. Release wild Chinook. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. Bait allowed."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery coho only. Release wild coho. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. Bait allowed to August 31. Artificial flies only, with no added weight, from September 1 to October 31. Bait allowed again from November 1."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ],
+        [
+         "05-22",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery rainbow trout only, 5 a day, each at least 8 inches long. Release wild rainbow and cutthroat trout. A rainbow over 16 inches counts as a steelhead. Bait allowed to August 31. Artificial flies only, with no added weight, from September 1 to October 31. Bait allowed again from November 1."
+      }
+     }
+    },
+    "ru5": {
+     "name": "Rogue River, markers below Cole Rivers Hatchery to the hatchery dam",
+     "zone": "Southwest",
+     "note": "Any weight you attach may be no more than 6 ft above the lowest hook. Closed to all fishing from April 1 to July 31. No fishing from a boat or any floating device. Boat motors over 15 horsepower are not allowed here. Above the dam is the Holy Water, which has its own rules and is not in the app.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ],
+        [
+         "08-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead. From February 1 to March 31 you may also keep 1 wild steelhead over 24 inches a day, 3 from December 1 to April 30, with a Rogue-South Coast Wild Steelhead Harvest Tag. Release all other wild steelhead. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag, and from December 1 to April 30 also a Rogue-South Coast Steelhead Validation. Bait allowed to March 31 and in August. A stricter gear limit holds from September 1 to October 31, shown as a warning on those dates. Bait allowed again from November 1.",
+       "periods": [
+        [
+         "01-01",
+         "01-31",
+         "Hatchery steelhead only. You need a Rogue-South Coast Steelhead Validation."
+        ],
+        [
+         "02-01",
+         "03-31",
+         "Hatchery steelhead, and 1 wild steelhead over 24 inches a day, 3 a season. You need a Rogue-South Coast Steelhead Validation, and a wild steelhead harvest tag to keep a wild one."
+        ],
+        [
+         "08-01",
+         "11-30",
+         "Hatchery steelhead only. Release wild steelhead."
+        ],
+        [
+         "12-01",
+         "12-31",
+         "Hatchery steelhead only. You need a Rogue-South Coast Steelhead Validation."
+        ]
+       ]
+      },
+      "chinook": {
+       "seasons": [],
+       "text": "Closed all year for Chinook."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ],
+        [
+         "08-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery coho only. Release wild coho. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. Bait allowed to March 31 and in August. Artificial flies only, with no added weight, from September 1 to October 31. Bait allowed again from November 1."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ],
+        [
+         "08-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery rainbow trout only, 5 a day, each at least 8 inches long. Release wild rainbow and cutthroat trout. A rainbow over 16 inches counts as a steelhead. Bait allowed to March 31 and in August. Artificial flies only, with no added weight, from September 1 to October 31. Bait allowed again from November 1."
+      }
+     }
+    },
     "c1": {
      "name": "Clackamas River, mouth to River Mill Dam",
      "zone": "Willamette",
@@ -8378,6 +9278,26 @@
      ]
     },
     {
+     "section": "ru5",
+     "name": "Cole Rivers Hatchery fish ladder",
+     "closed": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "species": [
+      "steelhead",
+      "chinook",
+      "coho",
+      "trout"
+     ],
+     "approxRiverMiles": [
+      31.6,
+      31.75
+     ]
+    },
+    {
      "section": "c2",
      "name": "Faraday Powerhouse",
      "closed": [
@@ -8805,6 +9725,156 @@
      "approxRiverMiles": [
       3,
       3.3
+     ]
+    },
+    {
+     "section": "ru1",
+     "short": "Artificial flies only, with no added weight",
+     "text": "From September 1 to October 31 you may fish only with artificial flies, on any rod. Nothing may be added to the line except a bubble or a similar float, so no split shot and no sinking weight.",
+     "dates": [
+      [
+       "09-01",
+       "10-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      0,
+      13.8
+     ]
+    },
+    {
+     "section": "ru2",
+     "short": "Artificial flies only, with no added weight",
+     "text": "From September 1 to October 31 you may fish only with artificial flies, on any rod. Nothing may be added to the line except a bubble or a similar float, so no split shot and no sinking weight.",
+     "dates": [
+      [
+       "09-01",
+       "10-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      13.8,
+      21.2
+     ]
+    },
+    {
+     "section": "ru3",
+     "short": "Artificial flies only, with no added weight",
+     "text": "From September 1 to October 31 you may fish only with artificial flies, on any rod. Nothing may be added to the line except a bubble or a similar float, so no split shot and no sinking weight.",
+     "dates": [
+      [
+       "09-01",
+       "10-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      21.2,
+      30.8
+     ]
+    },
+    {
+     "section": "ru4",
+     "short": "Artificial flies only, with no added weight",
+     "text": "From September 1 to October 31 you may fish only with artificial flies, on any rod. Nothing may be added to the line except a bubble or a similar float, so no split shot and no sinking weight.",
+     "dates": [
+      [
+       "09-01",
+       "10-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      30.8,
+      31.4
+     ]
+    },
+    {
+     "section": "ru5",
+     "short": "Artificial flies only, with no added weight",
+     "text": "From September 1 to October 31 you may fish only with artificial flies, on any rod. Nothing may be added to the line except a bubble or a similar float, so no split shot and no sinking weight.",
+     "dates": [
+      [
+       "09-01",
+       "10-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      31.4,
+      31.75
+     ]
+    },
+    {
+     "section": "ru4",
+     "short": "Closed at night from April to July",
+     "text": "From April 1 to July 31 no fishing is allowed here from 8 p.m. until half an hour before sunrise.",
+     "dates": [
+      [
+       "04-01",
+       "07-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      30.8,
+      31.4
+     ]
+    },
+    {
+     "section": "ru4",
+     "short": "Hatchery channel is closed",
+     "text": "The channel that carries water out of Cole Rivers Hatchery is closed to all fishing until it meets the main river. Look for the signs.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      31,
+      31.4
+     ]
+    },
+    {
+     "section": "ru4",
+     "short": "Posted hatchery closure just above here",
+     "text": "All fishing is closed from April 1 to July 31 above markers 1,200 ft below the hatchery's fish ladder. The app's mile for the markers is an estimate, so look for them.",
+     "dates": [
+      [
+       "04-01",
+       "07-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      31.1,
+      31.4
+     ]
+    },
+    {
+     "section": "ru5",
+     "short": "Hatchery deadline near here",
+     "text": "All fishing is closed from the markers below the hatchery's fish ladder up to the dam. The app's mile for the markers is an estimate, so look for them.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      31.4,
+      31.75
+     ]
+    },
+    {
+     "section": "ru1",
+     "short": "Rattlesnake Rapids and Jackson Falls",
+     "text": "About 1 to 3 miles below Dodge Bridge the river drops over rock ledges, rated class II. Look before you run them, and keep clear of the ledges when you wade.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      10.6,
+      12.9
      ]
     },
     {
@@ -9422,6 +10492,31 @@
    "imnaha",
    0,
    23.5
+  ],
+  "ru1": [
+   "upperrogue",
+   0,
+   13.8
+  ],
+  "ru2": [
+   "upperrogue",
+   13.8,
+   21.2
+  ],
+  "ru3": [
+   "upperrogue",
+   21.2,
+   30.8
+  ],
+  "ru4": [
+   "upperrogue",
+   30.8,
+   31.4
+  ],
+  "ru5": [
+   "upperrogue",
+   31.4,
+   31.75
   ]
  }
 }
