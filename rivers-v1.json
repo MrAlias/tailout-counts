@@ -1,11 +1,11 @@
 {
  "format": 1,
- "revision": 18,
- "rules": 14,
+ "revision": 19,
+ "rules": 15,
  "needs": 1,
  "shared": {
-  "path": "rivers/shared-d2a9d34265a1.json",
-  "sha256": "d2a9d34265a17caf3021422efcb7aeca48d3090ff4f223fd58e04785545a83f7"
+  "path": "rivers/shared-a348e9a0c94e.json",
+  "sha256": "a348e9a0c94e86fdda8d8834102f42aa84ab2df8c22a67604fc8d0fe7d67cbc1"
  },
  "systems": [
   {
@@ -16,8 +16,8 @@
    },
    "needs": 1,
    "data": {
-    "path": "rivers/clackamas-984b5b08dd6c.json",
-    "sha256": "984b5b08dd6cae59fb85cd4012402b9addae5b12c02fa7fbc9994c91eb9910a9"
+    "path": "rivers/clackamas-8316de7464ed.json",
+    "sha256": "8316de7464eddd274580bc89b08bcd998d52e142cbc4575b229c4b152257b5ff"
    },
    "land": {
     "path": "rivers/clackamas-land-15d8d75e90f6.json",
@@ -411,6 +411,21 @@
    "land": {
     "path": "rivers/lowerrogue-land-aca6069697e6.json",
     "sha256": "aca6069697e66b3634830d5dccfdcb1a91ebb2c085bf5042a0bbbb6185405b97"
+   }
+  },
+  {
+   "id": "johnday",
+   "rivers": {
+    "johnday": "John Day River"
+   },
+   "needs": 4,
+   "data": {
+    "path": "rivers/johnday-b5a8405475e5.json",
+    "sha256": "b5a8405475e58cb7adf59bbc45618511d0e4bc6295f887438d8fce3ac510ce26"
+   },
+   "land": {
+    "path": "rivers/johnday-land-b700fd1b7f82.json",
+    "sha256": "b700fd1b7f82485c5b7c88fc05edafdbb69c96f90730c527867965821542a40c"
    }
   }
  ]

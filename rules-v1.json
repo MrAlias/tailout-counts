@@ -1,6 +1,6 @@
 {
  "format": 1,
- "revision": 14,
+ "revision": 15,
  "checked": "2026-12-31",
  "books": [
   {
@@ -599,6 +599,97 @@
         ]
        ],
        "text": "Up to 5 hatchery rainbow trout a day, each at least 8 inches long. Release wild rainbow trout. A rainbow over 20 inches counts as a steelhead. You may fish for bull trout, but release every one. From May 1 to August 31, the hook gap may be no more than 3/8 inch. Bait allowed."
+      }
+     }
+    },
+    "jd1": {
+     "name": "John Day River, railroad bridge at the mouth to Tumwater Falls",
+     "zone": "Northeast",
+     "note": "This river is better known for smallmouth bass, which are open all year. The app does not score bass. Up to about mile 9.5 this is the flat water behind John Day Dam. Below the railroad bridge the Columbia River's rules apply.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "04-30"
+        ]
+       ],
+       "text": "ODFW closed all steelhead fishing in the whole John Day basin from September 1, 2026 to April 30, 2027. In the rule book, January 1 to April 30 is open for hatchery steelhead, 3 a day, and September 1 to December 31 is always closed here. Release wild steelhead. You need a Combined Angling Tag and a Columbia River Basin Endorsement. Bait allowed.",
+       "periods": [
+        [
+         "01-01",
+         "04-30",
+         "Hatchery steelhead only, 3 a day."
+        ]
+       ],
+       "uncertain": "ODFW decides late each summer whether the John Day opens for steelhead. Check its updates before you go."
+      },
+      "chinook": {
+       "seasons": [],
+       "text": "Closed all year for Chinook."
+      },
+      "coho": {
+       "seasons": [],
+       "text": "Closed all year for coho."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "May 22 to October 31. 2 trout a day, each at least 8 inches long. A rainbow over 20 inches counts as a steelhead. Bull trout are closed, so release any you catch. Bait allowed."
+      }
+     }
+    },
+    "jd2": {
+     "name": "John Day River, Tumwater Falls to the North Fork",
+     "zone": "Northeast",
+     "note": "This river is better known for smallmouth bass, which are open all year, except where all fishing is closed: from a quarter mile below Tumwater Falls to 200 ft above it. The app does not score bass.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "04-30"
+        ],
+        [
+         "09-01",
+         "12-31"
+        ]
+       ],
+       "text": "ODFW closed all steelhead fishing in the whole John Day basin from September 1, 2026 to April 30, 2027. In the rule book, September 1 to April 30 is open for hatchery steelhead, 3 a day. Release wild steelhead. You need a Combined Angling Tag and a Columbia River Basin Endorsement. Bait allowed.",
+       "periods": [
+        [
+         "01-01",
+         "04-30",
+         "Hatchery steelhead only, 3 a day."
+        ],
+        [
+         "09-01",
+         "12-31",
+         "Closed by ODFW from September 1, 2026."
+        ]
+       ],
+       "uncertain": "ODFW decides late each summer whether the John Day opens for steelhead. Check its updates before you go."
+      },
+      "chinook": {
+       "seasons": [],
+       "text": "Closed all year for Chinook."
+      },
+      "coho": {
+       "seasons": [],
+       "text": "Closed all year for coho."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "May 22 to October 31. 2 trout a day, each at least 8 inches long. A rainbow over 20 inches counts as a steelhead. Bull trout are closed, so release any you catch. Bait allowed."
       }
      }
     },
@@ -4498,6 +4589,62 @@
      ]
     },
     {
+     "section": "jd2",
+     "name": "Tumwater Falls, from a quarter mile below to 200 ft above",
+     "closed": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "species": [
+      "steelhead",
+      "chinook",
+      "coho",
+      "trout"
+     ],
+     "approxRiverMiles": [
+      9.9,
+      10.6
+     ]
+    },
+    {
+     "section": "jd1",
+     "name": "All steelhead fishing closed from September 1, 2026",
+     "closed": [
+      [
+       "09-01",
+       "12-31"
+      ]
+     ],
+     "species": [
+      "steelhead"
+     ],
+     "whole": true,
+     "approxRiverMiles": [
+      0,
+      9.9
+     ]
+    },
+    {
+     "section": "jd2",
+     "name": "All steelhead fishing closed from September 1, 2026",
+     "closed": [
+      [
+       "09-01",
+       "12-31"
+      ]
+     ],
+     "species": [
+      "steelhead"
+     ],
+     "whole": true,
+     "approxRiverMiles": [
+      9.9,
+      184.32
+     ]
+    },
+    {
      "section": "w2",
      "name": "December 2026 Chinook",
      "closed": [
@@ -5153,6 +5300,220 @@
      ]
     },
     {
+     "section": "jd1",
+     "short": "Deadly falls above the flat water",
+     "text": "Tumwater Falls and the rapids below it start near mile 9.9. No boat can run them. From below, turn back where the current starts.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      8.5,
+      9.9
+     ]
+    },
+    {
+     "section": "jd2",
+     "short": "Deadly falls downstream",
+     "text": "No boat can run Tumwater Falls, at mile 10.3. McDonald Crossing, mile 20.4, is the last place to get out above it. Do not float past it.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      9.9,
+      20.5
+     ]
+    },
+    {
+     "section": "jd2",
+     "short": "Permit needed to boat",
+     "text": "You need a permit from recreation.gov to boat here, all year, for day trips too. It costs $6. From May 1 to July 15 and from September 1 to November 30 permits are limited, so book early. In both periods there is an extra fee for the group: $10 for one day or $20 for an overnight trip. From September 1 to November 30 a group may have no more than 4 people. All year, camping is limited to one night in each of the two parts of this stretch that the permit names.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      9.9,
+      39.6
+     ]
+    },
+    {
+     "section": "jd2",
+     "short": "Permit needed to boat",
+     "text": "You need a permit from recreation.gov to boat from Service Creek down to Tumwater Falls, all year, for day trips too. It costs $6. From May 1 to July 15 permits are limited, and it costs $10 more for one day or $20 more for a longer trip. Below Cottonwood Bridge they are limited from September 1 to November 30 too.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      39.7,
+      156.6
+     ]
+    },
+    {
+     "section": "jd2",
+     "short": "Road to McDonald Crossing",
+     "text": "The last 2 miles of McDonald Ferry Road are not maintained, and cannot be driven when they are wet or flooded. Do not count on a car there after rain. Rock Creek, a mile upstream, is the next place to get out above it.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      15.5,
+      21.4
+     ]
+    },
+    {
+     "section": "jd2",
+     "short": "Motors banned part of the year",
+     "text": "Motorboats are banned here from May 1 to September 30.",
+     "dates": [
+      [
+       "05-01",
+       "09-30"
+      ]
+     ],
+     "approxRiverMiles": [
+      9.9,
+      39.6
+     ]
+    },
+    {
+     "section": "jd2",
+     "short": "Motors banned",
+     "text": "Motors are banned all year from Clarno Bridge down to Cottonwood Bridge, electric ones too.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      39.7,
+      108.6
+     ]
+    },
+    {
+     "section": "jd2",
+     "short": "Gas motors banned part of the year",
+     "text": "Gas motors are banned here from May 1 to September 30. Electric motors of 40 pounds of thrust or less are allowed.",
+     "dates": [
+      [
+       "05-01",
+       "09-30"
+      ]
+     ],
+     "approxRiverMiles": [
+      108.7,
+      156.5
+     ]
+    },
+    {
+     "section": "jd2",
+     "short": "Road to Thirtymile closed in winter",
+     "text": "Armstrong Road, the way in to Thirtymile, is closed to vehicles from December 15 to March 31. At other times it is dirt and rocky, and rain can make it impassable, so take a vehicle with high clearance.",
+     "dates": [
+      [
+       "01-01",
+       "03-31"
+      ],
+      [
+       "12-15",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      81,
+      85
+     ]
+    },
+    {
+     "section": "jd2",
+     "short": "Basalt Rapids",
+     "text": "Basalt Rapids is class II to III.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      91.8,
+      92.6
+     ]
+    },
+    {
+     "section": "jd2",
+     "short": "Clarno Rapids just below",
+     "text": "Clarno Rapids, from mile 104.1 down to 103.6, is class III to IV, the hardest on the lower river. Scout it from the left bank. From 3,000 cfs up it is big, fast and heavy. Below 500 cfs it is a boulder garden where even a canoe may have to be lined.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      103.5,
+      108.6
+     ]
+    },
+    {
+     "section": "jd2",
+     "short": "Burnt Ranch Rapids",
+     "text": "Burnt Ranch Rapids, at mile 131.9, is class II to III.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      131.7,
+      132.5
+     ]
+    },
+    {
+     "section": "jd2",
+     "short": "Homestead Rapids",
+     "text": "Homestead Rapids is class II.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      138.1,
+      138.9
+     ]
+    },
+    {
+     "section": "jd2",
+     "short": "Russo and Tap Horn rapids",
+     "text": "Russo Rapids, at mile 149.6, is class II with a wall on the left. Tap Horn Rapids, about a mile below it, is class II and can swamp a canoe above 2,500 cfs.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      148.2,
+      150.2
+     ]
+    },
+    {
      "section": "h1",
      "short": "Posted hatchery closure near here",
      "text": "Water from the posted Cedar Creek Hatchery deadline up to the weir is closed. From June 1 to July 15 the water just below it is for anglers 17 and under only. The app's miles for both are estimates, so look for ODFW's markers.",
@@ -5589,8 +5950,8 @@
     },
     {
      "section": "lr1",
-     "short": "Rapid below Foster Bar",
-     "text": "The USGS map puts Illahe Riffle less than half a mile below the Foster Bar ramp. A guide that rates it class II to III puts it just above the ramp, so watch for it on both sides.",
+     "short": "Rapid near Foster Bar",
+     "text": "The USGS map puts Illahe Riffle less than half a mile below the Foster Bar ramp. A guide that rates it class II to III puts it just above the ramp, so watch for it both above and below the ramp.",
      "dates": [
       [
        "01-01",
@@ -6531,6 +6892,85 @@
         ]
        ],
        "text": "Up to 5 hatchery rainbow trout a day, each at least 8 inches long. Release wild rainbow trout. A rainbow over 20 inches counts as a steelhead. You may fish for bull trout, but release every one. From May 1 to August 31, the hook gap may be no more than 3/8 inch. Bait allowed."
+      }
+     }
+    },
+    "jd1": {
+     "name": "John Day River, railroad bridge at the mouth to Tumwater Falls",
+     "zone": "Northeast",
+     "note": "This river is better known for smallmouth bass, which are open all year. The app does not score bass. Up to about mile 9.5 this is the flat water behind John Day Dam. Below the railroad bridge the Columbia River's rules apply.",
+     "species": {
+      "steelhead": {
+       "seasons": [],
+       "text": "ODFW closed all steelhead fishing in the whole John Day basin from September 1, 2026 to April 30, 2027. So it is closed here for all of 2027. In the rule book, January 1 to April 30 is open for hatchery steelhead, 3 a day, and September 1 to December 31 is always closed here. Release wild steelhead. You need a Combined Angling Tag and a Columbia River Basin Endorsement. Bait allowed.",
+       "uncertain": "ODFW decides late each summer whether the John Day opens for steelhead. Check its updates before you go."
+      },
+      "chinook": {
+       "seasons": [],
+       "text": "Closed all year for Chinook."
+      },
+      "coho": {
+       "seasons": [],
+       "text": "Closed all year for coho."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "May 22 to October 31. 2 trout a day, each at least 8 inches long. A rainbow over 20 inches counts as a steelhead. Bull trout are closed, so release any you catch. Bait allowed."
+      }
+     }
+    },
+    "jd2": {
+     "name": "John Day River, Tumwater Falls to the North Fork",
+     "zone": "Northeast",
+     "note": "This river is better known for smallmouth bass, which are open all year, except where all fishing is closed: from a quarter mile below Tumwater Falls to 200 ft above it. The app does not score bass.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "04-30"
+        ],
+        [
+         "09-01",
+         "12-31"
+        ]
+       ],
+       "text": "ODFW closed all steelhead fishing in the whole John Day basin from September 1, 2026 to April 30, 2027. In the rule book, September 1 to April 30 is open for hatchery steelhead, 3 a day. The next season would start on September 1, 2027, unless ODFW closes that too. Release wild steelhead. You need a Combined Angling Tag and a Columbia River Basin Endorsement. Bait allowed.",
+       "periods": [
+        [
+         "01-01",
+         "04-30",
+         "Closed by ODFW until April 30, 2027."
+        ],
+        [
+         "09-01",
+         "12-31",
+         "Hatchery steelhead only, 3 a day, unless ODFW closes the season."
+        ]
+       ],
+       "uncertain": "ODFW decides late each summer whether the John Day opens for steelhead. Check its updates before you go."
+      },
+      "chinook": {
+       "seasons": [],
+       "text": "Closed all year for Chinook."
+      },
+      "coho": {
+       "seasons": [],
+       "text": "Closed all year for coho."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "May 22 to October 31. 2 trout a day, each at least 8 inches long. A rainbow over 20 inches counts as a steelhead. Bull trout are closed, so release any you catch. Bait allowed."
       }
      }
     },
@@ -10323,6 +10763,62 @@
      ]
     },
     {
+     "section": "jd2",
+     "name": "Tumwater Falls, from a quarter mile below to 200 ft above",
+     "closed": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "species": [
+      "steelhead",
+      "chinook",
+      "coho",
+      "trout"
+     ],
+     "approxRiverMiles": [
+      9.9,
+      10.6
+     ]
+    },
+    {
+     "section": "jd1",
+     "name": "All steelhead fishing closed until April 30, 2027",
+     "closed": [
+      [
+       "01-01",
+       "04-30"
+      ]
+     ],
+     "species": [
+      "steelhead"
+     ],
+     "whole": true,
+     "approxRiverMiles": [
+      0,
+      9.9
+     ]
+    },
+    {
+     "section": "jd2",
+     "name": "All steelhead fishing closed until April 30, 2027",
+     "closed": [
+      [
+       "01-01",
+       "04-30"
+      ]
+     ],
+     "species": [
+      "steelhead"
+     ],
+     "whole": true,
+     "approxRiverMiles": [
+      9.9,
+      184.32
+     ]
+    },
+    {
      "section": "t2",
      "name": "Dam Hole to Blue Ridge Creek",
      "closed": [
@@ -10798,6 +11294,220 @@
      ]
     },
     {
+     "section": "jd1",
+     "short": "Deadly falls above the flat water",
+     "text": "Tumwater Falls and the rapids below it start near mile 9.9. No boat can run them. From below, turn back where the current starts.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      8.5,
+      9.9
+     ]
+    },
+    {
+     "section": "jd2",
+     "short": "Deadly falls downstream",
+     "text": "No boat can run Tumwater Falls, at mile 10.3. McDonald Crossing, mile 20.4, is the last place to get out above it. Do not float past it.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      9.9,
+      20.5
+     ]
+    },
+    {
+     "section": "jd2",
+     "short": "Permit needed to boat",
+     "text": "You need a permit from recreation.gov to boat here, all year, for day trips too. It costs $6. From May 1 to July 15 and from September 1 to November 30 permits are limited, so book early. In both periods there is an extra fee for the group: $10 for one day or $20 for an overnight trip. From September 1 to November 30 a group may have no more than 4 people. All year, camping is limited to one night in each of the two parts of this stretch that the permit names.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      9.9,
+      39.6
+     ]
+    },
+    {
+     "section": "jd2",
+     "short": "Permit needed to boat",
+     "text": "You need a permit from recreation.gov to boat from Service Creek down to Tumwater Falls, all year, for day trips too. It costs $6. From May 1 to July 15 permits are limited, and it costs $10 more for one day or $20 more for a longer trip. Below Cottonwood Bridge they are limited from September 1 to November 30 too.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      39.7,
+      156.6
+     ]
+    },
+    {
+     "section": "jd2",
+     "short": "Road to McDonald Crossing",
+     "text": "The last 2 miles of McDonald Ferry Road are not maintained, and cannot be driven when they are wet or flooded. Do not count on a car there after rain. Rock Creek, a mile upstream, is the next place to get out above it.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      15.5,
+      21.4
+     ]
+    },
+    {
+     "section": "jd2",
+     "short": "Motors banned part of the year",
+     "text": "Motorboats are banned here from May 1 to September 30.",
+     "dates": [
+      [
+       "05-01",
+       "09-30"
+      ]
+     ],
+     "approxRiverMiles": [
+      9.9,
+      39.6
+     ]
+    },
+    {
+     "section": "jd2",
+     "short": "Motors banned",
+     "text": "Motors are banned all year from Clarno Bridge down to Cottonwood Bridge, electric ones too.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      39.7,
+      108.6
+     ]
+    },
+    {
+     "section": "jd2",
+     "short": "Gas motors banned part of the year",
+     "text": "Gas motors are banned here from May 1 to September 30. Electric motors of 40 pounds of thrust or less are allowed.",
+     "dates": [
+      [
+       "05-01",
+       "09-30"
+      ]
+     ],
+     "approxRiverMiles": [
+      108.7,
+      156.5
+     ]
+    },
+    {
+     "section": "jd2",
+     "short": "Road to Thirtymile closed in winter",
+     "text": "Armstrong Road, the way in to Thirtymile, is closed to vehicles from December 15 to March 31. At other times it is dirt and rocky, and rain can make it impassable, so take a vehicle with high clearance.",
+     "dates": [
+      [
+       "01-01",
+       "03-31"
+      ],
+      [
+       "12-15",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      81,
+      85
+     ]
+    },
+    {
+     "section": "jd2",
+     "short": "Basalt Rapids",
+     "text": "Basalt Rapids is class II to III.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      91.8,
+      92.6
+     ]
+    },
+    {
+     "section": "jd2",
+     "short": "Clarno Rapids just below",
+     "text": "Clarno Rapids, from mile 104.1 down to 103.6, is class III to IV, the hardest on the lower river. Scout it from the left bank. From 3,000 cfs up it is big, fast and heavy. Below 500 cfs it is a boulder garden where even a canoe may have to be lined.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      103.5,
+      108.6
+     ]
+    },
+    {
+     "section": "jd2",
+     "short": "Burnt Ranch Rapids",
+     "text": "Burnt Ranch Rapids, at mile 131.9, is class II to III.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      131.7,
+      132.5
+     ]
+    },
+    {
+     "section": "jd2",
+     "short": "Homestead Rapids",
+     "text": "Homestead Rapids is class II.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      138.1,
+      138.9
+     ]
+    },
+    {
+     "section": "jd2",
+     "short": "Russo and Tap Horn rapids",
+     "text": "Russo Rapids, at mile 149.6, is class II with a wall on the left. Tap Horn Rapids, about a mile below it, is class II and can swamp a canoe above 2,500 cfs.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      148.2,
+      150.2
+     ]
+    },
+    {
      "section": "h1",
      "short": "Posted hatchery closure near here",
      "text": "Water from the posted Cedar Creek Hatchery deadline up to the weir is closed. From June 1 to July 15 the water just below it is for anglers 17 and under only. The app's miles for both are estimates, so look for ODFW's markers.",
@@ -11234,8 +11944,8 @@
     },
     {
      "section": "lr1",
-     "short": "Rapid below Foster Bar",
-     "text": "The USGS map puts Illahe Riffle less than half a mile below the Foster Bar ramp. A guide that rates it class II to III puts it just above the ramp, so watch for it on both sides.",
+     "short": "Rapid near Foster Bar",
+     "text": "The USGS map puts Illahe Riffle less than half a mile below the Foster Bar ramp. A guide that rates it class II to III puts it just above the ramp, so watch for it both above and below the ramp.",
      "dates": [
       [
        "01-01",
@@ -11250,7 +11960,7 @@
     {
      "section": "lr1",
      "short": "Trail closed above Foster Bar",
-     "text": "The Rogue River Trail is closed by the Forest Service from Foster Bar 3.5 miles east to Flora Dell Creek. The order runs to December 31, 2026, but the Forest Service says the trail stays closed until it is repaired. Stay off it until the Forest Service says it is open.",
+     "text": "The Rogue River Trail is closed by the Forest Service from Foster Bar 3.5 miles east to Flora Dell Creek. The last order we found ran to December 31, 2026, but the Forest Service says the trail stays closed until it is repaired. Stay off it until the Forest Service says it is open.",
      "dates": [
       [
        "01-01",
@@ -11265,7 +11975,7 @@
     {
      "section": "lr2",
      "short": "Trail closed above Foster Bar",
-     "text": "The Rogue River Trail is closed by the Forest Service from Foster Bar 3.5 miles east to Flora Dell Creek. The order runs to December 31, 2026, but the Forest Service says the trail stays closed until it is repaired. Stay off it until the Forest Service says it is open.",
+     "text": "The Rogue River Trail is closed by the Forest Service from Foster Bar 3.5 miles east to Flora Dell Creek. The last order we found ran to December 31, 2026, but the Forest Service says the trail stays closed until it is repaired. Stay off it until the Forest Service says it is open.",
      "dates": [
       [
        "01-01",
@@ -11640,6 +12350,14 @@
    "lo": 55.8,
    "hi": 66.1,
    "text": "People get in here by Siletz Gorge Road, which our maps do not count as a public way in. By the state's 2026 access map it is open to cars on weekends only, from Wildcat Bridge, about a mile above Moonshine Park. On other days people go in on foot. The land is private timberland that the owner opens, but not from an hour after sunset to an hour before sunrise. Camping, motorcycles and electric bikes are not allowed. Weyerhaeuser's recreation line, 888-741-5403, has the latest."
+  },
+  {
+   "river": "johnday",
+   "lo": 19.2,
+   "hi": 20.6,
+   "short": "Part of the land here is closed",
+   "text": "The camping area at John Day Crossing, on McDonald Ferry Road just below McDonald Crossing, is still closed after the 2026 fires. The Bureau of Land Management gives no end date and no map, so stay out of posted areas.",
+   "url": "https://www.blm.gov/sites/default/files/docs/2026-09/orwa-fpo-pri-090426.pdf"
   }
  ],
  "spans": {
@@ -12092,6 +12810,16 @@
    "lowerrogue",
    65.87,
    68.9
+  ],
+  "jd1": [
+   "johnday",
+   0,
+   9.9
+  ],
+  "jd2": [
+   "johnday",
+   9.9,
+   184.32
   ]
  }
 }
