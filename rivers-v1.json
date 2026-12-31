@@ -1,7 +1,7 @@
 {
  "format": 1,
- "revision": 8,
- "rules": 8,
+ "revision": 9,
+ "rules": 9,
  "needs": 1,
  "shared": {
   "path": "rivers/shared-2b0857aa1540.json",
@@ -288,6 +288,36 @@
    "land": {
     "path": "rivers/salmonriver-land-a418dee855db.json",
     "sha256": "a418dee855dbdc87911472a58b450fea59572f1855102cb7194bcd3a24d3bb68"
+   }
+  },
+  {
+   "id": "hood",
+   "rivers": {
+    "hood": "Hood River"
+   },
+   "needs": 4,
+   "data": {
+    "path": "rivers/hood-5d56fedf8df1.json",
+    "sha256": "5d56fedf8df1e0cae86e10789f584aeecdcf88c145884336745bd3aa455b9654"
+   },
+   "land": {
+    "path": "rivers/hood-land-86b64a9de4a1.json",
+    "sha256": "86b64a9de4a170f179e6daba058a98119b7050a8661753b3f0c775c63deb1cf9"
+   }
+  },
+  {
+   "id": "deschutes",
+   "rivers": {
+    "deschutes": "Deschutes River"
+   },
+   "needs": 1,
+   "data": {
+    "path": "rivers/deschutes-66b833d8df5a.json",
+    "sha256": "66b833d8df5ae6fd323b2e2e6ef6f257b29ce658145f1980a4590af7be79ea1e"
+   },
+   "land": {
+    "path": "rivers/deschutes-land-315675f8ad0f.json",
+    "sha256": "315675f8ad0f666ad6a33de84ff3705be41a9c31759a796102ce815cb18c36cc"
    }
   }
  ]

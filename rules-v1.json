@@ -1,20 +1,24 @@
 {
  "format": 1,
- "revision": 8,
+ "revision": 9,
  "checked": "2026-12-30",
  "books": [
   {
    "year": 2026,
-   "zone": "Northwest and Willamette",
+   "zone": "Central, Northwest and Willamette",
    "checked": "2026-12-29",
    "sources": [
     {
-     "title": "Oregon Sport Fishing Regulations, Northwest Zone",
-     "url": "https://www.eregulations.com/oregon/fishing/northwest-zone"
+     "title": "Oregon Sport Fishing Regulations, Central Zone",
+     "url": "https://www.eregulations.com/oregon/fishing/central-zone"
     },
     {
      "title": "ODFW in-season updates",
      "url": "https://myodfw.com/articles/regulation-updates"
+    },
+    {
+     "title": "Oregon Sport Fishing Regulations, Northwest Zone",
+     "url": "https://www.eregulations.com/oregon/fishing/northwest-zone"
     },
     {
      "title": "ODFW Northwest Zone fishing report",
@@ -43,6 +47,211 @@
     }
    ],
    "sections": {
+    "de1": {
+     "name": "Deschutes River, Interstate 84 to Buck Hollow Creek",
+     "zone": "Central",
+     "note": "No fishing from a boat or any floating device. Get out and stand to fish. From July 15 to September 15 the water below Moody Rapids is closed to all fishing.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead only. Release wild steelhead. 2 adult salmon and steelhead a day combined, plus one more hatchery steelhead. You need a Combined Angling Tag and a Columbia River Basin Endorsement. Artificial flies and lures only. Bait is allowed only from the upper railroad trestle, near mile 41.3, up to Sherars Falls. ODFW closed steelhead from August 15, 2026 to May 31, 2027. Check its updates before you go."
+      },
+      "chinook": {
+       "seasons": [
+        [
+         "08-01",
+         "10-31"
+        ]
+       ],
+       "text": "August 1 to October 31. 2 adult salmon and steelhead a day combined, plus one more hatchery steelhead. You need a Combined Angling Tag and a Columbia River Basin Endorsement. Artificial flies and lures only. Bait is allowed only from the upper railroad trestle, near mile 41.3, up to Sherars Falls."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "08-01",
+         "12-31"
+        ]
+       ],
+       "text": "August 1 to December 31. 2 adult salmon and steelhead a day combined, plus one more hatchery steelhead. You need a Combined Angling Tag and a Columbia River Basin Endorsement. Artificial flies and lures only. Bait is allowed only from the upper railroad trestle, near mile 41.3, up to Sherars Falls."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "2 rainbow trout a day, each 10 to 13 inches long. Artificial flies and lures only. Bait is allowed only from the upper railroad trestle, near mile 41.3, up to Sherars Falls. A rainbow over 20 inches counts as a steelhead, so release it. Bull trout are closed, so release any you catch."
+      }
+     }
+    },
+    "de2": {
+     "name": "Deschutes River, Buck Hollow Creek to Sherars Falls",
+     "zone": "Central",
+     "note": "Closed to all fishing from April 1 to July 31. No fishing from a boat or any floating device. Get out and stand to fish.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead only. Release wild steelhead. 2 adult salmon and steelhead a day combined, plus one more hatchery steelhead. You need a Combined Angling Tag and a Columbia River Basin Endorsement. Artificial flies and lures only. Bait is allowed only from the upper railroad trestle, near mile 41.3, up to Sherars Falls. ODFW closed steelhead from August 15, 2026 to May 31, 2027. Check its updates before you go."
+      },
+      "chinook": {
+       "seasons": [
+        [
+         "08-01",
+         "10-31"
+        ]
+       ],
+       "text": "August 1 to October 31. 2 adult salmon and steelhead a day combined, plus one more hatchery steelhead. You need a Combined Angling Tag and a Columbia River Basin Endorsement. Artificial flies and lures only. Bait is allowed only from the upper railroad trestle, near mile 41.3, up to Sherars Falls."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "08-01",
+         "12-31"
+        ]
+       ],
+       "text": "August 1 to December 31. 2 adult salmon and steelhead a day combined, plus one more hatchery steelhead. You need a Combined Angling Tag and a Columbia River Basin Endorsement. Artificial flies and lures only. Bait is allowed only from the upper railroad trestle, near mile 41.3, up to Sherars Falls."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "2 rainbow trout a day, each 10 to 13 inches long. Artificial flies and lures only. Bait is allowed only from the upper railroad trestle, near mile 41.3, up to Sherars Falls. A rainbow over 20 inches counts as a steelhead, so release it. Bull trout are closed, so release any you catch."
+      }
+     }
+    },
+    "de3": {
+     "name": "Deschutes River, Sherars Falls to the Warm Springs Reservation",
+     "zone": "Central",
+     "note": "No fishing from a boat or any floating device. Get out and stand to fish. The White River has the same rules up to its first falls.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead only. Release wild steelhead. 2 adult salmon and steelhead a day combined, plus one more hatchery steelhead. You need a Combined Angling Tag and a Columbia River Basin Endorsement. Artificial flies and lures only. ODFW closed steelhead from August 15, 2026 to May 31, 2027. Check its updates before you go."
+      },
+      "chinook": {
+       "seasons": [],
+       "text": "Closed all year for Chinook."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "08-01",
+         "12-31"
+        ]
+       ],
+       "text": "August 1 to December 31. 2 adult salmon and steelhead a day combined, plus one more hatchery steelhead. You need a Combined Angling Tag and a Columbia River Basin Endorsement. Artificial flies and lures only."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "2 rainbow trout a day, each 10 to 13 inches long. Artificial flies and lures only. A rainbow over 20 inches counts as a steelhead, so release it. Bull trout are closed, so release any you catch."
+      }
+     }
+    },
+    "de4": {
+     "name": "Deschutes River, along the Warm Springs Reservation",
+     "zone": "Central",
+     "note": "Closed to all fishing from January 1 to April 21. No fishing from a boat or any floating device. Get out and stand to fish. Fish only the east half of the river. The west half and the islands on that side belong to the Reservation, where only about 6 miles below Dry Creek Campground are open to visitors, with a tribal permit, from April 22 to October 31.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "04-22",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead only. Release wild steelhead. 2 adult salmon and steelhead a day combined, plus one more hatchery steelhead. You need a Combined Angling Tag and a Columbia River Basin Endorsement. Artificial flies and lures only. ODFW closed steelhead from August 15, 2026 to May 31, 2027. Check its updates before you go."
+      },
+      "chinook": {
+       "seasons": [],
+       "text": "Closed all year for Chinook."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "08-01",
+         "12-31"
+        ]
+       ],
+       "text": "August 1 to December 31. 2 adult salmon and steelhead a day combined, plus one more hatchery steelhead. You need a Combined Angling Tag and a Columbia River Basin Endorsement. Artificial flies and lures only."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "04-22",
+         "12-31"
+        ]
+       ],
+       "text": "2 rainbow trout a day, each 10 to 13 inches long. Artificial flies and lures only. A rainbow over 20 inches counts as a steelhead, so release it. Bull trout are closed, so release any you catch."
+      }
+     }
+    },
+    "ho1": {
+     "name": "Hood River, mouth to the East and West Forks",
+     "zone": "Central",
+     "note": "The West Fork has the same rules up to a marker 200 ft below Punchbowl Falls and is closed above it. The other forks and creeks are open only for trout, which must be released, except Clear Branch and Pinnacle Creek, which are closed.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead only. Release wild steelhead. 2 adult salmon and steelhead a day combined, plus one more hatchery steelhead. You need a Combined Angling Tag and a Columbia River Basin Endorsement. Bait allowed."
+      },
+      "chinook": {
+       "seasons": [
+        [
+         "04-15",
+         "06-30"
+        ]
+       ],
+       "text": "Hatchery Chinook only, 1 adult a day. Release wild Chinook. You need a Combined Angling Tag and a Columbia River Basin Endorsement. Bait allowed."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery coho only. Release wild coho. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag and a Columbia River Basin Endorsement. Bait allowed."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "Catch and release only. Artificial flies and lures only."
+      }
+     }
+    },
     "w1": {
      "name": "Wilson River tidewater, below Highway 101",
      "zone": "Northwest",
@@ -2948,6 +3157,192 @@
    },
    "closures": [
     {
+     "section": "de1",
+     "name": "Steelhead closed from August 15, 2026 to May 31, 2027",
+     "closed": [
+      [
+       "08-15",
+       "12-31"
+      ]
+     ],
+     "species": [
+      "steelhead"
+     ],
+     "whole": true,
+     "approxRiverMiles": [
+      0,
+      43.5
+     ]
+    },
+    {
+     "section": "de2",
+     "name": "Steelhead closed from August 15, 2026 to May 31, 2027",
+     "closed": [
+      [
+       "08-15",
+       "12-31"
+      ]
+     ],
+     "species": [
+      "steelhead"
+     ],
+     "whole": true,
+     "approxRiverMiles": [
+      43.5,
+      44.5
+     ]
+    },
+    {
+     "section": "de3",
+     "name": "Steelhead closed from August 15, 2026 to May 31, 2027",
+     "closed": [
+      [
+       "08-15",
+       "12-31"
+      ]
+     ],
+     "species": [
+      "steelhead"
+     ],
+     "whole": true,
+     "approxRiverMiles": [
+      44.5,
+      69.7
+     ]
+    },
+    {
+     "section": "de4",
+     "name": "Steelhead closed from August 15, 2026 to May 31, 2027",
+     "closed": [
+      [
+       "08-15",
+       "12-31"
+      ]
+     ],
+     "species": [
+      "steelhead"
+     ],
+     "whole": true,
+     "approxRiverMiles": [
+      69.7,
+      101.6
+     ]
+    },
+    {
+     "section": "de1",
+     "name": "Salmon closed below the upper railroad trestle",
+     "closed": [
+      [
+       "08-15",
+       "12-31"
+      ]
+     ],
+     "species": [
+      "salmon"
+     ],
+     "approxRiverMiles": [
+      0,
+      41.3
+     ]
+    },
+    {
+     "section": "de3",
+     "name": "Coho closed for the rest of 2026",
+     "closed": [
+      [
+       "08-15",
+       "12-31"
+      ]
+     ],
+     "species": [
+      "coho"
+     ],
+     "whole": true,
+     "approxRiverMiles": [
+      44.5,
+      69.7
+     ]
+    },
+    {
+     "section": "de4",
+     "name": "Coho closed for the rest of 2026",
+     "closed": [
+      [
+       "08-15",
+       "12-31"
+      ]
+     ],
+     "species": [
+      "coho"
+     ],
+     "whole": true,
+     "approxRiverMiles": [
+      69.7,
+      101.6
+     ]
+    },
+    {
+     "section": "de1",
+     "name": "Below Moody Rapids",
+     "closed": [
+      [
+       "07-15",
+       "09-15"
+      ]
+     ],
+     "species": [
+      "steelhead",
+      "chinook",
+      "coho",
+      "trout"
+     ],
+     "approxRiverMiles": [
+      0,
+      0.8
+     ]
+    },
+    {
+     "section": "de2",
+     "name": "Buck Hollow Creek to Sherars Falls",
+     "closed": [
+      [
+       "04-01",
+       "07-31"
+      ]
+     ],
+     "species": [
+      "steelhead",
+      "chinook",
+      "coho",
+      "trout"
+     ],
+     "whole": true,
+     "approxRiverMiles": [
+      43.5,
+      44.5
+     ]
+    },
+    {
+     "section": "de4",
+     "name": "Below Pelton Reregulating Dam",
+     "closed": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "species": [
+      "steelhead",
+      "chinook",
+      "coho",
+      "trout"
+     ],
+     "approxRiverMiles": [
+      101.4,
+      101.6
+     ]
+    },
+    {
      "section": "w2",
      "name": "December 2026 Chinook",
      "closed": [
@@ -3257,6 +3652,7 @@
       ]
      ],
      "species": [
+      "salmon",
       "steelhead",
       "trout"
      ],
@@ -3275,6 +3671,7 @@
       ]
      ],
      "species": [
+      "salmon",
       "steelhead",
       "trout"
      ],
@@ -3405,6 +3802,111 @@
     }
    ],
    "cautions": [
+    {
+     "section": "de1",
+     "short": "Powerful rapids: Moody, Rattlesnake, Colorado and Washout",
+     "text": "These are large rapids that flip boats and wash waders away. Look at each from the bank before you run it, and wear a life jacket.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      0.6,
+      7.7
+     ]
+    },
+    {
+     "section": "de1",
+     "short": "Boats may not stop from Rattlesnake Rapids to Moody Rapids",
+     "text": "State rules let boats pass through here but not stop or tie up along the bank, except in an emergency. Float tubes are exempt. To fish here, come on foot.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      0.5,
+      2.7
+     ]
+    },
+    {
+     "section": "de2",
+     "short": "Sherars Falls: no boats, stay back from the edge",
+     "text": "Sherars Falls kills people. Boats must leave the river at Sandy Beach or above, and may not go back in until Buck Hollow. Tribal members fish from platforms here, so keep off them and out of their way.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      43.5,
+      44.5
+     ]
+    },
+    {
+     "section": "de3",
+     "short": "Boats must leave the river at Sandy Beach",
+     "text": "Sherars Falls is about a mile below Sandy Beach, and it is deadly. Take boats out at Sandy Beach or above.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      44.5,
+      46.2
+     ]
+    },
+    {
+     "section": "de3",
+     "short": "Large rapids near Maupin",
+     "text": "Wapinitia, Box Car and Oak Springs are large rapids. Look at each from the bank before you run it, and wear a life jacket.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      47.9,
+      55.6
+     ]
+    },
+    {
+     "section": "de4",
+     "short": "Whitehorse Rapids",
+     "text": "Whitehorse is a long, rocky rapid that wrecks boats. Look at it from the bank before you run it, and wear a life jacket.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      76.6,
+      77.6
+     ]
+    },
+    {
+     "section": "de4",
+     "short": "East half of the river only",
+     "text": "The west half and its islands are the Warm Springs Reservation. Visitors may fish there only from the locked gate at Dry Creek Campground down to the Wasco and Jefferson county line, from April 22 to October 31, with a tribal permit.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      69.7,
+      101.6
+     ]
+    },
     {
      "section": "h1",
      "short": "Posted hatchery closure near here",
@@ -3724,7 +4226,7 @@
   },
   {
    "year": 2027,
-   "zone": "Northwest and Willamette",
+   "zone": "Central, Northwest and Willamette",
    "checked": "2026-12-29",
    "sources": [
     {
@@ -3754,6 +4256,211 @@
     }
    ],
    "sections": {
+    "de1": {
+     "name": "Deschutes River, Interstate 84 to Buck Hollow Creek",
+     "zone": "Central",
+     "note": "No fishing from a boat or any floating device. Get out and stand to fish. From July 15 to September 15 the water below Moody Rapids is closed to all fishing.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead only. Release wild steelhead. 2 adult salmon and steelhead a day combined, plus one more hatchery steelhead. You need a Combined Angling Tag and a Columbia River Basin Endorsement. Artificial flies and lures only. Bait is allowed only from the upper railroad trestle, near mile 41.3, up to Sherars Falls. ODFW closed steelhead from August 15, 2026 to May 31, 2027. Check its updates before you go."
+      },
+      "chinook": {
+       "seasons": [
+        [
+         "08-01",
+         "10-31"
+        ]
+       ],
+       "text": "August 1 to October 31. 2 adult salmon and steelhead a day combined, plus one more hatchery steelhead. You need a Combined Angling Tag and a Columbia River Basin Endorsement. Artificial flies and lures only. Bait is allowed only from the upper railroad trestle, near mile 41.3, up to Sherars Falls."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "08-01",
+         "12-31"
+        ]
+       ],
+       "text": "August 1 to December 31. 2 adult salmon and steelhead a day combined, plus one more hatchery steelhead. You need a Combined Angling Tag and a Columbia River Basin Endorsement. Artificial flies and lures only. Bait is allowed only from the upper railroad trestle, near mile 41.3, up to Sherars Falls."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "2 rainbow trout a day, each 10 to 13 inches long. Artificial flies and lures only. Bait is allowed only from the upper railroad trestle, near mile 41.3, up to Sherars Falls. A rainbow over 20 inches counts as a steelhead, so release it. Bull trout are closed, so release any you catch."
+      }
+     }
+    },
+    "de2": {
+     "name": "Deschutes River, Buck Hollow Creek to Sherars Falls",
+     "zone": "Central",
+     "note": "Closed to all fishing from April 1 to July 31. No fishing from a boat or any floating device. Get out and stand to fish.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead only. Release wild steelhead. 2 adult salmon and steelhead a day combined, plus one more hatchery steelhead. You need a Combined Angling Tag and a Columbia River Basin Endorsement. Artificial flies and lures only. Bait is allowed only from the upper railroad trestle, near mile 41.3, up to Sherars Falls. ODFW closed steelhead from August 15, 2026 to May 31, 2027. Check its updates before you go."
+      },
+      "chinook": {
+       "seasons": [
+        [
+         "08-01",
+         "10-31"
+        ]
+       ],
+       "text": "August 1 to October 31. 2 adult salmon and steelhead a day combined, plus one more hatchery steelhead. You need a Combined Angling Tag and a Columbia River Basin Endorsement. Artificial flies and lures only. Bait is allowed only from the upper railroad trestle, near mile 41.3, up to Sherars Falls."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "08-01",
+         "12-31"
+        ]
+       ],
+       "text": "August 1 to December 31. 2 adult salmon and steelhead a day combined, plus one more hatchery steelhead. You need a Combined Angling Tag and a Columbia River Basin Endorsement. Artificial flies and lures only. Bait is allowed only from the upper railroad trestle, near mile 41.3, up to Sherars Falls."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "2 rainbow trout a day, each 10 to 13 inches long. Artificial flies and lures only. Bait is allowed only from the upper railroad trestle, near mile 41.3, up to Sherars Falls. A rainbow over 20 inches counts as a steelhead, so release it. Bull trout are closed, so release any you catch."
+      }
+     }
+    },
+    "de3": {
+     "name": "Deschutes River, Sherars Falls to the Warm Springs Reservation",
+     "zone": "Central",
+     "note": "No fishing from a boat or any floating device. Get out and stand to fish. The White River has the same rules up to its first falls.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead only. Release wild steelhead. 2 adult salmon and steelhead a day combined, plus one more hatchery steelhead. You need a Combined Angling Tag and a Columbia River Basin Endorsement. Artificial flies and lures only. ODFW closed steelhead from August 15, 2026 to May 31, 2027. Check its updates before you go."
+      },
+      "chinook": {
+       "seasons": [],
+       "text": "Closed all year for Chinook."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "08-01",
+         "12-31"
+        ]
+       ],
+       "text": "August 1 to December 31. 2 adult salmon and steelhead a day combined, plus one more hatchery steelhead. You need a Combined Angling Tag and a Columbia River Basin Endorsement. Artificial flies and lures only."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "2 rainbow trout a day, each 10 to 13 inches long. Artificial flies and lures only. A rainbow over 20 inches counts as a steelhead, so release it. Bull trout are closed, so release any you catch."
+      }
+     }
+    },
+    "de4": {
+     "name": "Deschutes River, along the Warm Springs Reservation",
+     "zone": "Central",
+     "note": "Closed to all fishing from January 1 to April 21. No fishing from a boat or any floating device. Get out and stand to fish. Fish only the east half of the river. The west half and the islands on that side belong to the Reservation, where only about 6 miles below Dry Creek Campground are open to visitors, with a tribal permit, from April 22 to October 31.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "04-22",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead only. Release wild steelhead. 2 adult salmon and steelhead a day combined, plus one more hatchery steelhead. You need a Combined Angling Tag and a Columbia River Basin Endorsement. Artificial flies and lures only. ODFW closed steelhead from August 15, 2026 to May 31, 2027. Check its updates before you go."
+      },
+      "chinook": {
+       "seasons": [],
+       "text": "Closed all year for Chinook."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "08-01",
+         "12-31"
+        ]
+       ],
+       "text": "August 1 to December 31. 2 adult salmon and steelhead a day combined, plus one more hatchery steelhead. You need a Combined Angling Tag and a Columbia River Basin Endorsement. Artificial flies and lures only."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "04-22",
+         "12-31"
+        ]
+       ],
+       "text": "2 rainbow trout a day, each 10 to 13 inches long. Artificial flies and lures only. A rainbow over 20 inches counts as a steelhead, so release it. Bull trout are closed, so release any you catch."
+      }
+     }
+    },
+    "ho1": {
+     "name": "Hood River, mouth to the East and West Forks",
+     "zone": "Central",
+     "note": "The West Fork has the same rules up to a marker 200 ft below Punchbowl Falls and is closed above it. The other forks and creeks are open only for trout, which must be released, except Clear Branch and Pinnacle Creek, which are closed.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead only. Release wild steelhead. 2 adult salmon and steelhead a day combined, plus one more hatchery steelhead. You need a Combined Angling Tag and a Columbia River Basin Endorsement. Bait allowed."
+      },
+      "chinook": {
+       "seasons": [
+        [
+         "04-15",
+         "06-30"
+        ]
+       ],
+       "text": "Hatchery Chinook only, 1 adult a day. Release wild Chinook. You need a Combined Angling Tag and a Columbia River Basin Endorsement. Bait allowed."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery coho only. Release wild coho. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag and a Columbia River Basin Endorsement. Bait allowed."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "Catch and release only. Artificial flies and lures only."
+      }
+     }
+    },
     "w1": {
      "name": "Wilson River tidewater, below Highway 101",
      "zone": "Northwest",
@@ -6659,6 +7366,139 @@
    },
    "closures": [
     {
+     "section": "de1",
+     "name": "Steelhead closed from August 15, 2026 to May 31, 2027",
+     "closed": [
+      [
+       "01-01",
+       "05-31"
+      ]
+     ],
+     "species": [
+      "steelhead"
+     ],
+     "whole": true,
+     "approxRiverMiles": [
+      0,
+      43.5
+     ]
+    },
+    {
+     "section": "de2",
+     "name": "Steelhead closed from August 15, 2026 to May 31, 2027",
+     "closed": [
+      [
+       "01-01",
+       "05-31"
+      ]
+     ],
+     "species": [
+      "steelhead"
+     ],
+     "whole": true,
+     "approxRiverMiles": [
+      43.5,
+      44.5
+     ]
+    },
+    {
+     "section": "de3",
+     "name": "Steelhead closed from August 15, 2026 to May 31, 2027",
+     "closed": [
+      [
+       "01-01",
+       "05-31"
+      ]
+     ],
+     "species": [
+      "steelhead"
+     ],
+     "whole": true,
+     "approxRiverMiles": [
+      44.5,
+      69.7
+     ]
+    },
+    {
+     "section": "de4",
+     "name": "Steelhead closed from August 15, 2026 to May 31, 2027",
+     "closed": [
+      [
+       "01-01",
+       "05-31"
+      ]
+     ],
+     "species": [
+      "steelhead"
+     ],
+     "whole": true,
+     "approxRiverMiles": [
+      69.7,
+      101.6
+     ]
+    },
+    {
+     "section": "de1",
+     "name": "Below Moody Rapids",
+     "closed": [
+      [
+       "07-15",
+       "09-15"
+      ]
+     ],
+     "species": [
+      "steelhead",
+      "chinook",
+      "coho",
+      "trout"
+     ],
+     "approxRiverMiles": [
+      0,
+      0.8
+     ]
+    },
+    {
+     "section": "de2",
+     "name": "Buck Hollow Creek to Sherars Falls",
+     "closed": [
+      [
+       "04-01",
+       "07-31"
+      ]
+     ],
+     "species": [
+      "steelhead",
+      "chinook",
+      "coho",
+      "trout"
+     ],
+     "whole": true,
+     "approxRiverMiles": [
+      43.5,
+      44.5
+     ]
+    },
+    {
+     "section": "de4",
+     "name": "Below Pelton Reregulating Dam",
+     "closed": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "species": [
+      "steelhead",
+      "chinook",
+      "coho",
+      "trout"
+     ],
+     "approxRiverMiles": [
+      101.4,
+      101.6
+     ]
+    },
+    {
      "section": "t2",
      "name": "Dam Hole to Blue Ridge Creek",
      "closed": [
@@ -6788,6 +7628,7 @@
       ]
      ],
      "species": [
+      "salmon",
       "steelhead",
       "trout"
      ],
@@ -6806,6 +7647,7 @@
       ]
      ],
      "species": [
+      "salmon",
       "steelhead",
       "trout"
      ],
@@ -6936,6 +7778,111 @@
     }
    ],
    "cautions": [
+    {
+     "section": "de1",
+     "short": "Powerful rapids: Moody, Rattlesnake, Colorado and Washout",
+     "text": "These are large rapids that flip boats and wash waders away. Look at each from the bank before you run it, and wear a life jacket.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      0.6,
+      7.7
+     ]
+    },
+    {
+     "section": "de1",
+     "short": "Boats may not stop from Rattlesnake Rapids to Moody Rapids",
+     "text": "State rules let boats pass through here but not stop or tie up along the bank, except in an emergency. Float tubes are exempt. To fish here, come on foot.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      0.5,
+      2.7
+     ]
+    },
+    {
+     "section": "de2",
+     "short": "Sherars Falls: no boats, stay back from the edge",
+     "text": "Sherars Falls kills people. Boats must leave the river at Sandy Beach or above, and may not go back in until Buck Hollow. Tribal members fish from platforms here, so keep off them and out of their way.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      43.5,
+      44.5
+     ]
+    },
+    {
+     "section": "de3",
+     "short": "Boats must leave the river at Sandy Beach",
+     "text": "Sherars Falls is about a mile below Sandy Beach, and it is deadly. Take boats out at Sandy Beach or above.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      44.5,
+      46.2
+     ]
+    },
+    {
+     "section": "de3",
+     "short": "Large rapids near Maupin",
+     "text": "Wapinitia, Box Car and Oak Springs are large rapids. Look at each from the bank before you run it, and wear a life jacket.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      47.9,
+      55.6
+     ]
+    },
+    {
+     "section": "de4",
+     "short": "Whitehorse Rapids",
+     "text": "Whitehorse is a long, rocky rapid that wrecks boats. Look at it from the bank before you run it, and wear a life jacket.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      76.6,
+      77.6
+     ]
+    },
+    {
+     "section": "de4",
+     "short": "East half of the river only",
+     "text": "The west half and its islands are the Warm Springs Reservation. Visitors may fish there only from the locked gate at Dry Creek Campground down to the Wasco and Jefferson county line, from April 22 to October 31, with a tribal permit.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      69.7,
+      101.6
+     ]
+    },
     {
      "section": "h1",
      "short": "Posted hatchery closure near here",
@@ -7626,6 +8573,31 @@
    "salmonriver",
    13.4,
    13.9
+  ],
+  "ho1": [
+   "hood",
+   0,
+   12.2
+  ],
+  "de1": [
+   "deschutes",
+   0,
+   43.5
+  ],
+  "de2": [
+   "deschutes",
+   43.5,
+   44.5
+  ],
+  "de3": [
+   "deschutes",
+   44.5,
+   69.7
+  ],
+  "de4": [
+   "deschutes",
+   69.7,
+   101.6
   ]
  }
 }
