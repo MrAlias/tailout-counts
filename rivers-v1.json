@@ -1,11 +1,11 @@
 {
  "format": 1,
- "revision": 3,
- "rules": 4,
+ "revision": 4,
+ "rules": 5,
  "needs": 1,
  "shared": {
-  "path": "rivers/shared-b3a0490dc6ca.json",
-  "sha256": "b3a0490dc6cac81a1c9ff87831d55c0e316878a32f2308fbb89477b09a1d4d34"
+  "path": "rivers/shared-3b709e5cdc3e.json",
+  "sha256": "3b709e5cdc3e46438a08f5dbf0ea0196737364ff697def5c2e50284fd6b3ebb1"
  },
  "systems": [
   {
@@ -177,6 +177,21 @@
    "land": {
     "path": "rivers/mckenzie-land-d77d85633b9d.json",
     "sha256": "d77d85633b9d5af4b13bfbe62fa634c2179635c3d2a7da677c49a02196be9212"
+   }
+  },
+  {
+   "id": "mfwillamette",
+   "rivers": {
+    "mfwillamette": "Middle Fork Willamette River"
+   },
+   "needs": 1,
+   "data": {
+    "path": "rivers/mfwillamette-6310ada286db.json",
+    "sha256": "6310ada286db3f769eb616cba1221d56d90d45c8c524220796b3d4d10761c6bf"
+   },
+   "land": {
+    "path": "rivers/mfwillamette-land-8be62de3c5c6.json",
+    "sha256": "8be62de3c5c656687e1e14676c57ea4d6701d96f1dab23e524e83502c1760e56"
    }
   }
  ]

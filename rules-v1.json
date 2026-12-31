@@ -1,6 +1,6 @@
 {
  "format": 1,
- "revision": 4,
+ "revision": 5,
  "checked": "2026-12-30",
  "books": [
   {
@@ -1839,6 +1839,50 @@
        "text": "5 hatchery trout a day, no minimum length. Release wild trout, brook trout too. A rainbow over 20 inches counts as a steelhead. Do not fish for bull trout, and release any you hook. Artificial flies and lures only."
       }
      }
+    },
+    "mf1": {
+     "name": "Middle Fork Willamette River, mouth to Dexter Dam",
+     "zone": "Willamette",
+     "note": "From Dexter Dam down about 700 ft to the markers, use only one single-point hook with a gap of 5/8 inch or less, and do not fish from the north shore, from a boat or anything that floats, or while wading. From the dam down about half a mile to the power lines, any weight must be within 6 ft of the lowest hook. You may cast within 200 ft of the fish ladder at the dam. Fall Creek, Lost Creek and other tributaries have their own rules, which are not loaded.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead, and wild steelhead over 24 inches long. 3 adult steelhead a day, and at most 2 of them wild. Release smaller wild steelhead. Bait allowed. You need a Combined Angling Tag and a Columbia River Basin Endorsement."
+      },
+      "chinook": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery Chinook only, 2 adult salmon a day. Release wild Chinook. Bait allowed. You need a Combined Angling Tag and a Columbia River Basin Endorsement."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "10-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery coho only, 2 adult salmon a day. Release unclipped coho, because the zone's rules do not let you keep wild salmon. Bait allowed. You need a Combined Angling Tag and a Columbia River Basin Endorsement.",
+       "uncertain": "The book opens this water for coho without saying hatchery or wild, but the zone's own rule bars keeping wild salmon unless an entry allows it. This app reads that as hatchery coho only. Confirm with ODFW Springfield, 541-726-3515, before keeping an unclipped coho."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "2 wild trout a day, at least 8 inches long, and 5 hatchery trout a day with no minimum length. A rainbow over 20 inches counts as a steelhead. Do not fish for bull trout, and release any you hook. Bait allowed."
+      }
+     }
     }
    },
    "closures": [
@@ -2465,6 +2509,21 @@
      "approxRiverMiles": [
       24.3,
       27.1
+     ]
+    },
+    {
+     "section": "mf1",
+     "short": "Special rules below Dexter Dam",
+     "text": "From Dexter Dam down about 700 ft to the markers, use one single-point hook with a gap of 5/8 inch or less. No fishing there from the north shore, from anything that floats, or while wading. For about half a mile below the dam, any weight must be within 6 ft of the lowest hook. The app's miles are an estimate, so look for the markers.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      16.3,
+      16.9
      ]
     }
    ]
@@ -4297,6 +4356,50 @@
        "text": "5 hatchery trout a day, no minimum length. Release wild trout, brook trout too. A rainbow over 20 inches counts as a steelhead. Do not fish for bull trout, and release any you hook. Artificial flies and lures only."
       }
      }
+    },
+    "mf1": {
+     "name": "Middle Fork Willamette River, mouth to Dexter Dam",
+     "zone": "Willamette",
+     "note": "From Dexter Dam down about 700 ft to the markers, use only one single-point hook with a gap of 5/8 inch or less, and do not fish from the north shore, from a boat or anything that floats, or while wading. From the dam down about half a mile to the power lines, any weight must be within 6 ft of the lowest hook. You may cast within 200 ft of the fish ladder at the dam. Fall Creek, Lost Creek and other tributaries have their own rules, which are not loaded.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead, and wild steelhead over 24 inches long. 3 adult steelhead a day, and at most 2 of them wild. Release smaller wild steelhead. Bait allowed. You need a Combined Angling Tag and a Columbia River Basin Endorsement."
+      },
+      "chinook": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery Chinook only, 2 adult salmon a day. Release wild Chinook. Bait allowed. You need a Combined Angling Tag and a Columbia River Basin Endorsement."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "10-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery coho only, 2 adult salmon a day. Release unclipped coho, because the zone's rules do not let you keep wild salmon. Bait allowed. You need a Combined Angling Tag and a Columbia River Basin Endorsement.",
+       "uncertain": "The book opens this water for coho without saying hatchery or wild, but the zone's own rule bars keeping wild salmon unless an entry allows it. This app reads that as hatchery coho only. Confirm with ODFW Springfield, 541-726-3515, before keeping an unclipped coho."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "2 wild trout a day, at least 8 inches long, and 5 hatchery trout a day with no minimum length. A rainbow over 20 inches counts as a steelhead. Do not fish for bull trout, and release any you hook. Bait allowed."
+      }
+     }
     }
    },
    "closures": [
@@ -4762,6 +4865,21 @@
       24.3,
       27.1
      ]
+    },
+    {
+     "section": "mf1",
+     "short": "Special rules below Dexter Dam",
+     "text": "From Dexter Dam down about 700 ft to the markers, use one single-point hook with a gap of 5/8 inch or less. No fishing there from the north shore, from anything that floats, or while wading. For about half a mile below the dam, any weight must be within 6 ft of the lowest hook. The app's miles are an estimate, so look for the markers.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      16.3,
+      16.9
+     ]
     }
    ]
   }
@@ -5007,6 +5125,11 @@
    "mckenzie",
    53.8,
    78.35
+  ],
+  "mf1": [
+   "mfwillamette",
+   0,
+   16.92
   ]
  }
 }
