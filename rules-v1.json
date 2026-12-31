@@ -1,7 +1,7 @@
 {
  "format": 1,
- "revision": 12,
- "checked": "2026-12-30",
+ "revision": 13,
+ "checked": "2026-12-31",
  "books": [
   {
    "year": 2026,
@@ -2748,6 +2748,165 @@
       }
      }
     },
+    "mr1": {
+     "name": "Rogue River, Grave Creek to Hog Creek boat ramp",
+     "zone": "Southwest",
+     "note": "Any weight you attach may be no more than 6 ft above the lowest hook. Side streams are closed unless the book lists them.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead all year. From December 1 to April 30 you may also keep 1 wild steelhead over 24 inches a day, 3 from December 1 to April 30, with a Rogue-South Coast Wild Steelhead Harvest Tag. Release all other wild steelhead. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag, and from December 1 to April 30 also a Rogue-South Coast Steelhead Validation. Bait allowed.",
+       "periods": [
+        [
+         "01-01",
+         "04-30",
+         "Hatchery steelhead, and 1 wild steelhead over 24 inches a day, 3 a season. You need a Rogue-South Coast Steelhead Validation, and a wild steelhead harvest tag to keep a wild one."
+        ],
+        [
+         "05-01",
+         "11-30",
+         "Hatchery steelhead only. Release wild steelhead."
+        ],
+        [
+         "12-01",
+         "12-31",
+         "Hatchery steelhead, and 1 wild steelhead over 24 inches a day, 3 a season. You need a Rogue-South Coast Steelhead Validation, and a wild steelhead harvest tag to keep a wild one."
+        ]
+       ]
+      },
+      "chinook": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery Chinook only until May 31, hatchery or wild from June 1. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. Bait allowed.",
+       "periods": [
+        [
+         "01-01",
+         "05-31",
+         "Hatchery Chinook only. Release wild Chinook."
+        ],
+        [
+         "06-01",
+         "12-31",
+         "Hatchery and wild Chinook."
+        ]
+       ],
+       "uncertain": "ODFW sets the season and limits for wild Chinook each year, so check its updates before you keep one."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery coho only. Release wild coho. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. Bait allowed."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ],
+        [
+         "05-22",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery rainbow trout only, 5 a day, each at least 8 inches long. Release wild rainbow and cutthroat trout. A rainbow over 16 inches counts as a steelhead. Bait allowed."
+      }
+     }
+    },
+    "mr2": {
+     "name": "Rogue River, Hog Creek boat ramp to Fishers Ferry boat ramp",
+     "zone": "Southwest",
+     "note": "Any weight you attach may be no more than 6 ft above the lowest hook. Side streams are closed unless the book lists them.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead all year. From February 1 to April 30 you may also keep 1 wild steelhead over 24 inches a day, 3 from December 1 to April 30, with a Rogue-South Coast Wild Steelhead Harvest Tag. Release all other wild steelhead. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag, and from December 1 to April 30 also a Rogue-South Coast Steelhead Validation. Bait allowed.",
+       "periods": [
+        [
+         "01-01",
+         "01-31",
+         "Hatchery steelhead only. You need a Rogue-South Coast Steelhead Validation."
+        ],
+        [
+         "02-01",
+         "04-30",
+         "Hatchery steelhead, and 1 wild steelhead over 24 inches a day, 3 a season. You need a Rogue-South Coast Steelhead Validation, and a wild steelhead harvest tag to keep a wild one."
+        ],
+        [
+         "05-01",
+         "11-30",
+         "Hatchery steelhead only. Release wild steelhead."
+        ],
+        [
+         "12-01",
+         "12-31",
+         "Hatchery steelhead only. You need a Rogue-South Coast Steelhead Validation."
+        ]
+       ]
+      },
+      "chinook": {
+       "seasons": [
+        [
+         "01-01",
+         "09-30"
+        ]
+       ],
+       "text": "Hatchery Chinook only until May 31, hatchery or wild from June 1 to September 30. Closed for Chinook from October 1 to December 31. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. Bait allowed.",
+       "periods": [
+        [
+         "01-01",
+         "05-31",
+         "Hatchery Chinook only. Release wild Chinook."
+        ],
+        [
+         "06-01",
+         "09-30",
+         "Hatchery and wild Chinook."
+        ]
+       ],
+       "uncertain": "ODFW sets the season and limits for wild Chinook each year, so check its updates before you keep one."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery coho only. Release wild coho. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. Bait allowed."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ],
+        [
+         "05-22",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery rainbow trout only, 5 a day, each at least 8 inches long. Release wild rainbow and cutthroat trout. A rainbow over 16 inches counts as a steelhead. Bait allowed."
+      }
+     }
+    },
     "c1": {
      "name": "Clackamas River, mouth to River Mill Dam",
      "zone": "Willamette",
@@ -4428,6 +4587,26 @@
      ]
     },
     {
+     "section": "mr2",
+     "name": "Gold Hill boat ramp up to the city water intake",
+     "closed": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "species": [
+      "steelhead",
+      "chinook",
+      "coho",
+      "trout"
+     ],
+     "approxRiverMiles": [
+      52.4,
+      53.4
+     ]
+    },
+    {
      "section": "c2",
      "name": "Faraday Powerhouse",
      "closed": [
@@ -5005,6 +5184,96 @@
      "approxRiverMiles": [
       10.6,
       12.9
+     ]
+    },
+    {
+     "section": "mr2",
+     "short": "Closed water at Gold Hill",
+     "text": "All fishing is closed all year from the Gold Hill boat ramp up to the city's water intake, past Ti'lomikh Falls. The app's mile for the intake is an estimate, so look for signs.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      52,
+      53.8
+     ]
+    },
+    {
+     "section": "mr2",
+     "short": "Dangerous falls above Gold Hill",
+     "text": "Nugget Falls is rated class III+, and Ti'lomikh Falls, about a mile and a half below it, class IV. Do not float this water without whitewater skill and a scout. Wade well away from the ledges.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      52.8,
+      55.2
+     ]
+    },
+    {
+     "section": "mr2",
+     "short": "No anchoring in marked water",
+     "text": "From August 1 to September 30 boats may not anchor in the marked water near the Applegate River, except within 10 ft of shore.",
+     "dates": [
+      [
+       "08-01",
+       "09-30"
+      ]
+     ],
+     "approxRiverMiles": [
+      25.6,
+      27.3
+     ]
+    },
+    {
+     "section": "mr2",
+     "short": "No anchoring in marked water",
+     "text": "From August 1 to September 30 boats may not anchor in Highway Hole, about half a mile above Robertson Bridge, except within 10 ft of shore, or stop in the marked channel at Brushy Chutes, about a mile farther up.",
+     "dates": [
+      [
+       "08-01",
+       "09-30"
+      ]
+     ],
+     "approxRiverMiles": [
+      18.7,
+      20.5
+     ]
+    },
+    {
+     "section": "mr2",
+     "short": "Stricter rules above Fishers Ferry",
+     "text": "Stricter rules start at the Fishers Ferry ramp. Above it only hatchery Chinook may be kept in June, and Chinook is closed from September 1. Bait is not allowed there from September 1, and the gear limits are tighter still until October 31. Read the rules for the upper Rogue before you fish above the ramp.",
+     "dates": [
+      [
+       "06-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      57,
+      57.33
+     ]
+    },
+    {
+     "section": "mr1",
+     "short": "Rapids start below Grave Creek",
+     "text": "Take out at Grave Creek. A class III rapid is just below the ramp, and below it you need a federal permit to float from May 15 to October 15.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      0,
+      1.5
      ]
     },
     {
@@ -7905,6 +8174,165 @@
       }
      }
     },
+    "mr1": {
+     "name": "Rogue River, Grave Creek to Hog Creek boat ramp",
+     "zone": "Southwest",
+     "note": "Any weight you attach may be no more than 6 ft above the lowest hook. Side streams are closed unless the book lists them.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead all year. From December 1 to April 30 you may also keep 1 wild steelhead over 24 inches a day, 3 from December 1 to April 30, with a Rogue-South Coast Wild Steelhead Harvest Tag. Release all other wild steelhead. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag, and from December 1 to April 30 also a Rogue-South Coast Steelhead Validation. Bait allowed.",
+       "periods": [
+        [
+         "01-01",
+         "04-30",
+         "Hatchery steelhead, and 1 wild steelhead over 24 inches a day, 3 a season. You need a Rogue-South Coast Steelhead Validation, and a wild steelhead harvest tag to keep a wild one."
+        ],
+        [
+         "05-01",
+         "11-30",
+         "Hatchery steelhead only. Release wild steelhead."
+        ],
+        [
+         "12-01",
+         "12-31",
+         "Hatchery steelhead, and 1 wild steelhead over 24 inches a day, 3 a season. You need a Rogue-South Coast Steelhead Validation, and a wild steelhead harvest tag to keep a wild one."
+        ]
+       ]
+      },
+      "chinook": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery Chinook only until May 31, hatchery or wild from June 1. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. Bait allowed.",
+       "periods": [
+        [
+         "01-01",
+         "05-31",
+         "Hatchery Chinook only. Release wild Chinook."
+        ],
+        [
+         "06-01",
+         "12-31",
+         "Hatchery and wild Chinook."
+        ]
+       ],
+       "uncertain": "ODFW sets the season and limits for wild Chinook each year, so check its updates before you keep one."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery coho only. Release wild coho. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. Bait allowed."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ],
+        [
+         "05-22",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery rainbow trout only, 5 a day, each at least 8 inches long. Release wild rainbow and cutthroat trout. A rainbow over 16 inches counts as a steelhead. Bait allowed."
+      }
+     }
+    },
+    "mr2": {
+     "name": "Rogue River, Hog Creek boat ramp to Fishers Ferry boat ramp",
+     "zone": "Southwest",
+     "note": "Any weight you attach may be no more than 6 ft above the lowest hook. Side streams are closed unless the book lists them.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead all year. From February 1 to April 30 you may also keep 1 wild steelhead over 24 inches a day, 3 from December 1 to April 30, with a Rogue-South Coast Wild Steelhead Harvest Tag. Release all other wild steelhead. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag, and from December 1 to April 30 also a Rogue-South Coast Steelhead Validation. Bait allowed.",
+       "periods": [
+        [
+         "01-01",
+         "01-31",
+         "Hatchery steelhead only. You need a Rogue-South Coast Steelhead Validation."
+        ],
+        [
+         "02-01",
+         "04-30",
+         "Hatchery steelhead, and 1 wild steelhead over 24 inches a day, 3 a season. You need a Rogue-South Coast Steelhead Validation, and a wild steelhead harvest tag to keep a wild one."
+        ],
+        [
+         "05-01",
+         "11-30",
+         "Hatchery steelhead only. Release wild steelhead."
+        ],
+        [
+         "12-01",
+         "12-31",
+         "Hatchery steelhead only. You need a Rogue-South Coast Steelhead Validation."
+        ]
+       ]
+      },
+      "chinook": {
+       "seasons": [
+        [
+         "01-01",
+         "09-30"
+        ]
+       ],
+       "text": "Hatchery Chinook only until May 31, hatchery or wild from June 1 to September 30. Closed for Chinook from October 1 to December 31. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. Bait allowed.",
+       "periods": [
+        [
+         "01-01",
+         "05-31",
+         "Hatchery Chinook only. Release wild Chinook."
+        ],
+        [
+         "06-01",
+         "09-30",
+         "Hatchery and wild Chinook."
+        ]
+       ],
+       "uncertain": "ODFW sets the season and limits for wild Chinook each year, so check its updates before you keep one."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery coho only. Release wild coho. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. Bait allowed."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ],
+        [
+         "05-22",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery rainbow trout only, 5 a day, each at least 8 inches long. Release wild rainbow and cutthroat trout. A rainbow over 16 inches counts as a steelhead. Bait allowed."
+      }
+     }
+    },
     "c1": {
      "name": "Clackamas River, mouth to River Mill Dam",
      "zone": "Willamette",
@@ -9298,6 +9726,26 @@
      ]
     },
     {
+     "section": "mr2",
+     "name": "Gold Hill boat ramp up to the city water intake",
+     "closed": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "species": [
+      "steelhead",
+      "chinook",
+      "coho",
+      "trout"
+     ],
+     "approxRiverMiles": [
+      52.4,
+      53.4
+     ]
+    },
+    {
      "section": "c2",
      "name": "Faraday Powerhouse",
      "closed": [
@@ -9875,6 +10323,96 @@
      "approxRiverMiles": [
       10.6,
       12.9
+     ]
+    },
+    {
+     "section": "mr2",
+     "short": "Closed water at Gold Hill",
+     "text": "All fishing is closed all year from the Gold Hill boat ramp up to the city's water intake, past Ti'lomikh Falls. The app's mile for the intake is an estimate, so look for signs.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      52,
+      53.8
+     ]
+    },
+    {
+     "section": "mr2",
+     "short": "Dangerous falls above Gold Hill",
+     "text": "Nugget Falls is rated class III+, and Ti'lomikh Falls, about a mile and a half below it, class IV. Do not float this water without whitewater skill and a scout. Wade well away from the ledges.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      52.8,
+      55.2
+     ]
+    },
+    {
+     "section": "mr2",
+     "short": "No anchoring in marked water",
+     "text": "From August 1 to September 30 boats may not anchor in the marked water near the Applegate River, except within 10 ft of shore.",
+     "dates": [
+      [
+       "08-01",
+       "09-30"
+      ]
+     ],
+     "approxRiverMiles": [
+      25.6,
+      27.3
+     ]
+    },
+    {
+     "section": "mr2",
+     "short": "No anchoring in marked water",
+     "text": "From August 1 to September 30 boats may not anchor in Highway Hole, about half a mile above Robertson Bridge, except within 10 ft of shore, or stop in the marked channel at Brushy Chutes, about a mile farther up.",
+     "dates": [
+      [
+       "08-01",
+       "09-30"
+      ]
+     ],
+     "approxRiverMiles": [
+      18.7,
+      20.5
+     ]
+    },
+    {
+     "section": "mr2",
+     "short": "Stricter rules above Fishers Ferry",
+     "text": "Stricter rules start at the Fishers Ferry ramp. Above it only hatchery Chinook may be kept in June, and Chinook is closed from September 1. Bait is not allowed there from September 1, and the gear limits are tighter still until October 31. Read the rules for the upper Rogue before you fish above the ramp.",
+     "dates": [
+      [
+       "06-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      57,
+      57.33
+     ]
+    },
+    {
+     "section": "mr1",
+     "short": "Rapids start below Grave Creek",
+     "text": "Take out at Grave Creek. A class III rapid is just below the ramp, and below it you need a federal permit to float from May 15 to October 15.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      0,
+      1.5
      ]
     },
     {
@@ -10517,6 +11055,16 @@
    "upperrogue",
    31.4,
    31.75
+  ],
+  "mr1": [
+   "middlerogue",
+   0,
+   14.45
+  ],
+  "mr2": [
+   "middlerogue",
+   14.45,
+   57.33
   ]
  }
 }

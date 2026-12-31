@@ -1,7 +1,7 @@
 {
  "format": 1,
- "revision": 13,
- "rules": 12,
+ "revision": 14,
+ "rules": 13,
  "needs": 1,
  "shared": {
   "path": "rivers/shared-84a6baebef7d.json",
@@ -383,12 +383,23 @@
    },
    "needs": 4,
    "data": {
-    "path": "rivers/upperrogue-fe32c386cdb7.json",
-    "sha256": "fe32c386cdb73d0903d498d9619fa2e3116397b033971577120b57d3063b6bbb"
+    "path": "rivers/upperrogue-dc442dd9ce95.json",
+    "sha256": "dc442dd9ce9514705713523cb0467af988e105add56a2479615a2a43ec167e78"
+   }
+  },
+  {
+   "id": "middlerogue",
+   "rivers": {
+    "middlerogue": "Middle Rogue River"
+   },
+   "needs": 4,
+   "data": {
+    "path": "rivers/middlerogue-6a6db8b1cd1d.json",
+    "sha256": "6a6db8b1cd1db97c3a839189d683a01686b57941207d3c81da1d6da52251cda8"
    },
    "land": {
-    "path": "rivers/upperrogue-land-8b02c3e1f987.json",
-    "sha256": "8b02c3e1f987c770649eea0252eb702089df3b350f5a0ffdda385e1868ccada5"
+    "path": "rivers/middlerogue-land-48594af0b0ae.json",
+    "sha256": "48594af0b0ae825c6f0bffb866d427fe29ba3a57b61a785ae53165d5200db7a7"
    }
   }
  ]
