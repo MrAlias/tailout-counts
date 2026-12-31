@@ -1,6 +1,6 @@
 {
  "format": 1,
- "revision": 13,
+ "revision": 14,
  "checked": "2026-12-31",
  "books": [
   {
@@ -2907,6 +2907,237 @@
       }
      }
     },
+    "lr1": {
+     "name": "Rogue River, mouth to Foster Creek",
+     "zone": "Southwest",
+     "note": "Any weight you attach may be no more than 6 ft above the lowest hook. Side streams are closed unless the book lists them.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead all year. From December 1 to April 30 you may also keep 1 wild steelhead over 24 inches a day, 3 from December 1 to April 30, with a Rogue-South Coast Wild Steelhead Harvest Tag. Release all other wild steelhead. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag, and from December 1 to April 30 also a Rogue-South Coast Steelhead Validation. Bait allowed.",
+       "periods": [
+        [
+         "01-01",
+         "04-30",
+         "Hatchery steelhead, and 1 wild steelhead over 24 inches a day, 3 a season. You need a Rogue-South Coast Steelhead Validation, and a wild steelhead harvest tag to keep a wild one."
+        ],
+        [
+         "05-01",
+         "11-30",
+         "Hatchery steelhead only. Release wild steelhead."
+        ],
+        [
+         "12-01",
+         "12-31",
+         "Hatchery steelhead, and 1 wild steelhead over 24 inches a day, 3 a season. You need a Rogue-South Coast Steelhead Validation, and a wild steelhead harvest tag to keep a wild one."
+        ]
+       ]
+      },
+      "chinook": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery Chinook only until May 31, hatchery or wild from June 1. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. Bait allowed.",
+       "periods": [
+        [
+         "01-01",
+         "05-31",
+         "Hatchery Chinook only. Release wild Chinook."
+        ],
+        [
+         "06-01",
+         "12-31",
+         "Hatchery and wild Chinook."
+        ]
+       ],
+       "uncertain": "ODFW sets the season and limits for wild Chinook each year, so check its updates before you keep one."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery coho only. Release wild coho. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. Bait allowed."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ],
+        [
+         "05-22",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery rainbow trout only, 5 a day, each at least 8 inches long. Release wild rainbow and cutthroat trout. A rainbow over 16 inches counts as a steelhead. Bait allowed."
+      }
+     }
+    },
+    "lr2": {
+     "name": "Rogue River, Foster Creek to Whisky Creek",
+     "zone": "Southwest",
+     "note": "Any weight you attach may be no more than 6 ft above the lowest hook. Side streams are closed unless the book lists them.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead all year. From December 1 to April 30 you may also keep 1 wild steelhead over 24 inches a day, 3 from December 1 to April 30, with a Rogue-South Coast Wild Steelhead Harvest Tag. Release all other wild steelhead. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag, and from December 1 to April 30 also a Rogue-South Coast Steelhead Validation. Bait allowed from January 1 to August 31 and in November and December. Artificial flies and lures only from September 1 to October 31.",
+       "periods": [
+        [
+         "01-01",
+         "04-30",
+         "Hatchery steelhead, and 1 wild steelhead over 24 inches a day, 3 a season. You need a Rogue-South Coast Steelhead Validation, and a wild steelhead harvest tag to keep a wild one."
+        ],
+        [
+         "05-01",
+         "11-30",
+         "Hatchery steelhead only. Release wild steelhead."
+        ],
+        [
+         "12-01",
+         "12-31",
+         "Hatchery steelhead, and 1 wild steelhead over 24 inches a day, 3 a season. You need a Rogue-South Coast Steelhead Validation, and a wild steelhead harvest tag to keep a wild one."
+        ]
+       ]
+      },
+      "chinook": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery Chinook only until May 31, hatchery or wild from June 1. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. Bait allowed from January 1 to August 31 and in November and December. Artificial flies and lures only from September 1 to October 31.",
+       "periods": [
+        [
+         "01-01",
+         "05-31",
+         "Hatchery Chinook only. Release wild Chinook."
+        ],
+        [
+         "06-01",
+         "12-31",
+         "Hatchery and wild Chinook."
+        ]
+       ],
+       "uncertain": "ODFW sets the season and limits for wild Chinook each year, so check its updates before you keep one."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery coho only. Release wild coho. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. Bait allowed from January 1 to August 31 and in November and December. Artificial flies and lures only from September 1 to October 31."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ],
+        [
+         "05-22",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery rainbow trout only, 5 a day, each at least 8 inches long. Release wild rainbow and cutthroat trout. A rainbow over 16 inches counts as a steelhead. Bait allowed from January 1 to August 31 and in November and December. Artificial flies and lures only from September 1 to October 31."
+      }
+     }
+    },
+    "lr3": {
+     "name": "Rogue River, Whisky Creek to Grave Creek",
+     "zone": "Southwest",
+     "note": "Any weight you attach may be no more than 6 ft above the lowest hook. Side streams are closed unless the book lists them.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead all year. From December 1 to April 30 you may also keep 1 wild steelhead over 24 inches a day, 3 from December 1 to April 30, with a Rogue-South Coast Wild Steelhead Harvest Tag. Release all other wild steelhead. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag, and from December 1 to April 30 also a Rogue-South Coast Steelhead Validation. Bait allowed.",
+       "periods": [
+        [
+         "01-01",
+         "04-30",
+         "Hatchery steelhead, and 1 wild steelhead over 24 inches a day, 3 a season. You need a Rogue-South Coast Steelhead Validation, and a wild steelhead harvest tag to keep a wild one."
+        ],
+        [
+         "05-01",
+         "11-30",
+         "Hatchery steelhead only. Release wild steelhead."
+        ],
+        [
+         "12-01",
+         "12-31",
+         "Hatchery steelhead, and 1 wild steelhead over 24 inches a day, 3 a season. You need a Rogue-South Coast Steelhead Validation, and a wild steelhead harvest tag to keep a wild one."
+        ]
+       ]
+      },
+      "chinook": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery Chinook only until May 31, hatchery or wild from June 1. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. Bait allowed.",
+       "periods": [
+        [
+         "01-01",
+         "05-31",
+         "Hatchery Chinook only. Release wild Chinook."
+        ],
+        [
+         "06-01",
+         "12-31",
+         "Hatchery and wild Chinook."
+        ]
+       ],
+       "uncertain": "ODFW sets the season and limits for wild Chinook each year, so check its updates before you keep one."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery coho only. Release wild coho. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. Bait allowed."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ],
+        [
+         "05-22",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery rainbow trout only, 5 a day, each at least 8 inches long. Release wild rainbow and cutthroat trout. A rainbow over 16 inches counts as a steelhead. Bait allowed."
+      }
+     }
+    },
     "c1": {
      "name": "Clackamas River, mouth to River Mill Dam",
      "zone": "Willamette",
@@ -4607,6 +4838,26 @@
      ]
     },
     {
+     "section": "lr3",
+     "name": "Rainie Falls and 400 ft below it",
+     "closed": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "species": [
+      "steelhead",
+      "chinook",
+      "coho",
+      "trout"
+     ],
+     "approxRiverMiles": [
+      66.9,
+      67.3
+     ]
+    },
+    {
      "section": "c2",
      "name": "Faraday Powerhouse",
      "closed": [
@@ -5274,6 +5525,261 @@
      "approxRiverMiles": [
       0,
       1.5
+     ]
+    },
+    {
+     "section": "lr2",
+     "short": "Rough trail along the river",
+     "text": "The trails along this part of the river are open, but expect slides, trees across the trail, and narrow, steep or missing stretches. Look up their condition before a long walk.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      43.6,
+      53.4
+     ]
+    },
+    {
+     "section": "lr2",
+     "short": "Rough trail along the river",
+     "text": "The trails along this part of the river are open, but expect slides, trees across the trail, and narrow, steep or missing stretches. Look up their condition before a long walk.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      64.6,
+      65.87
+     ]
+    },
+    {
+     "section": "lr3",
+     "short": "Rough trail along the river",
+     "text": "The trails along this part of the river are open, but expect slides, trees across the trail, and narrow, steep or missing stretches. Look up their condition before a long walk.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      65.87,
+      68.6
+     ]
+    },
+    {
+     "section": "lr1",
+     "short": "Dangerous bar at the ocean",
+     "text": "The river meets the ocean between two jetties, and waves break off the ends of both jetties almost all the time, and on the shoals along the south side. Our own advice: in a boat, stay well inside, above the harbor. On foot, keep off the jetties and the rocks when waves are breaking.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      0,
+      0.6
+     ]
+    },
+    {
+     "section": "lr1",
+     "short": "Rapid below Foster Bar",
+     "text": "The USGS map puts Illahe Riffle less than half a mile below the Foster Bar ramp. A guide that rates it class II to III puts it just above the ramp, so watch for it on both sides.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      33.7,
+      34.44
+     ]
+    },
+    {
+     "section": "lr1",
+     "short": "Trail closed above Foster Bar",
+     "text": "The Rogue River Trail is closed by the Forest Service from Foster Bar 3.5 miles east to Flora Dell Creek. The order runs to December 31, 2026, but the Forest Service says the trail stays closed until it is repaired. Stay off it until the Forest Service says it is open.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      34,
+      34.44
+     ]
+    },
+    {
+     "section": "lr2",
+     "short": "Trail closed above Foster Bar",
+     "text": "The Rogue River Trail is closed by the Forest Service from Foster Bar 3.5 miles east to Flora Dell Creek. The order runs to December 31, 2026, but the Forest Service says the trail stays closed until it is repaired. Stay off it until the Forest Service says it is open.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      34.44,
+      38.9
+     ]
+    },
+    {
+     "section": "lr2",
+     "short": "Artificial flies and lures only in September and October",
+     "text": "From September 1 to October 31 bait is not allowed between Foster Creek and Whisky Creek.",
+     "dates": [
+      [
+       "09-01",
+       "10-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      34.44,
+      65.87
+     ]
+    },
+    {
+     "section": "lr3",
+     "short": "Closed water at Rainie Falls",
+     "text": "All fishing is closed all year from the posted markers 400 ft below Rainie Falls up to the falls. The app's mile for the markers is an estimate, so look for them.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      66.8,
+      67.4
+     ]
+    },
+    {
+     "section": "lr3",
+     "short": "Dangerous falls: Rainie and Grave Creek",
+     "text": "Rainie Falls is rated class V, and people have died there. Grave Creek Rapids and Grave Creek Falls, just below the ramp, are class III. Do not float here without whitewater skill, and keep back from the ledges on foot.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      66.8,
+      68.9
+     ]
+    },
+    {
+     "section": "lr2",
+     "short": "Whitewater, class III and harder",
+     "text": "Between Whisky Creek and Mule Creek the river runs through class III rapids such as Tyee, Wildcat, Slim Pickens, Black Bar Falls and Horseshoe Bend. People have died at Wildcat and Horseshoe Bend. This water is for skilled crews only.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      48.9,
+      65.87
+     ]
+    },
+    {
+     "section": "lr2",
+     "short": "Mule Creek Canyon and Blossom Bar",
+     "text": "Mule Creek Canyon has strong whirlpools between rock walls, and Blossom Bar is a class IV rapid with severe consequences. Scout from the right bank, though the most important move is hard to see from there. This water is for skilled crews only.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      45,
+      48.9
+     ]
+    },
+    {
+     "section": "lr2",
+     "short": "Rapids down to Foster Bar",
+     "text": "Below Blossom Bar the river still has class II and III rapids, among them Clay Hill and, just above the Foster Bar ramp by one guide, Illahe.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      34.44,
+      45
+     ]
+    },
+    {
+     "section": "lr2",
+     "short": "Federal permit to float",
+     "text": "From May 15 to October 15 you need a federal permit to float between Grave Creek and Watson Creek.",
+     "dates": [
+      [
+       "05-15",
+       "10-15"
+      ]
+     ],
+     "approxRiverMiles": [
+      36.1,
+      65.87
+     ]
+    },
+    {
+     "section": "lr3",
+     "short": "Federal permit to float",
+     "text": "From May 15 to October 15 you need a federal permit to float between Grave Creek and Watson Creek.",
+     "dates": [
+      [
+       "05-15",
+       "10-15"
+      ]
+     ],
+     "approxRiverMiles": [
+      65.87,
+      68.9
+     ]
+    },
+    {
+     "section": "lr2",
+     "short": "No boat motors above Blossom Bar",
+     "text": "From May 15 to November 15 boats may not use a motor between Grave Creek and the foot of Blossom Bar Rapids.",
+     "dates": [
+      [
+       "05-15",
+       "11-15"
+      ]
+     ],
+     "approxRiverMiles": [
+      45.4,
+      65.87
+     ]
+    },
+    {
+     "section": "lr3",
+     "short": "No boat motors above Blossom Bar",
+     "text": "From May 15 to November 15 boats may not use a motor between Grave Creek and the foot of Blossom Bar Rapids.",
+     "dates": [
+      [
+       "05-15",
+       "11-15"
+      ]
+     ],
+     "approxRiverMiles": [
+      65.87,
+      68.9
      ]
     },
     {
@@ -8333,6 +8839,237 @@
       }
      }
     },
+    "lr1": {
+     "name": "Rogue River, mouth to Foster Creek",
+     "zone": "Southwest",
+     "note": "Any weight you attach may be no more than 6 ft above the lowest hook. Side streams are closed unless the book lists them.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead all year. From December 1 to April 30 you may also keep 1 wild steelhead over 24 inches a day, 3 from December 1 to April 30, with a Rogue-South Coast Wild Steelhead Harvest Tag. Release all other wild steelhead. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag, and from December 1 to April 30 also a Rogue-South Coast Steelhead Validation. Bait allowed.",
+       "periods": [
+        [
+         "01-01",
+         "04-30",
+         "Hatchery steelhead, and 1 wild steelhead over 24 inches a day, 3 a season. You need a Rogue-South Coast Steelhead Validation, and a wild steelhead harvest tag to keep a wild one."
+        ],
+        [
+         "05-01",
+         "11-30",
+         "Hatchery steelhead only. Release wild steelhead."
+        ],
+        [
+         "12-01",
+         "12-31",
+         "Hatchery steelhead, and 1 wild steelhead over 24 inches a day, 3 a season. You need a Rogue-South Coast Steelhead Validation, and a wild steelhead harvest tag to keep a wild one."
+        ]
+       ]
+      },
+      "chinook": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery Chinook only until May 31, hatchery or wild from June 1. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. Bait allowed.",
+       "periods": [
+        [
+         "01-01",
+         "05-31",
+         "Hatchery Chinook only. Release wild Chinook."
+        ],
+        [
+         "06-01",
+         "12-31",
+         "Hatchery and wild Chinook."
+        ]
+       ],
+       "uncertain": "ODFW sets the season and limits for wild Chinook each year, so check its updates before you keep one."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery coho only. Release wild coho. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. Bait allowed."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ],
+        [
+         "05-22",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery rainbow trout only, 5 a day, each at least 8 inches long. Release wild rainbow and cutthroat trout. A rainbow over 16 inches counts as a steelhead. Bait allowed."
+      }
+     }
+    },
+    "lr2": {
+     "name": "Rogue River, Foster Creek to Whisky Creek",
+     "zone": "Southwest",
+     "note": "Any weight you attach may be no more than 6 ft above the lowest hook. Side streams are closed unless the book lists them.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead all year. From December 1 to April 30 you may also keep 1 wild steelhead over 24 inches a day, 3 from December 1 to April 30, with a Rogue-South Coast Wild Steelhead Harvest Tag. Release all other wild steelhead. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag, and from December 1 to April 30 also a Rogue-South Coast Steelhead Validation. Bait allowed from January 1 to August 31 and in November and December. Artificial flies and lures only from September 1 to October 31.",
+       "periods": [
+        [
+         "01-01",
+         "04-30",
+         "Hatchery steelhead, and 1 wild steelhead over 24 inches a day, 3 a season. You need a Rogue-South Coast Steelhead Validation, and a wild steelhead harvest tag to keep a wild one."
+        ],
+        [
+         "05-01",
+         "11-30",
+         "Hatchery steelhead only. Release wild steelhead."
+        ],
+        [
+         "12-01",
+         "12-31",
+         "Hatchery steelhead, and 1 wild steelhead over 24 inches a day, 3 a season. You need a Rogue-South Coast Steelhead Validation, and a wild steelhead harvest tag to keep a wild one."
+        ]
+       ]
+      },
+      "chinook": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery Chinook only until May 31, hatchery or wild from June 1. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. Bait allowed from January 1 to August 31 and in November and December. Artificial flies and lures only from September 1 to October 31.",
+       "periods": [
+        [
+         "01-01",
+         "05-31",
+         "Hatchery Chinook only. Release wild Chinook."
+        ],
+        [
+         "06-01",
+         "12-31",
+         "Hatchery and wild Chinook."
+        ]
+       ],
+       "uncertain": "ODFW sets the season and limits for wild Chinook each year, so check its updates before you keep one."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery coho only. Release wild coho. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. Bait allowed from January 1 to August 31 and in November and December. Artificial flies and lures only from September 1 to October 31."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ],
+        [
+         "05-22",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery rainbow trout only, 5 a day, each at least 8 inches long. Release wild rainbow and cutthroat trout. A rainbow over 16 inches counts as a steelhead. Bait allowed from January 1 to August 31 and in November and December. Artificial flies and lures only from September 1 to October 31."
+      }
+     }
+    },
+    "lr3": {
+     "name": "Rogue River, Whisky Creek to Grave Creek",
+     "zone": "Southwest",
+     "note": "Any weight you attach may be no more than 6 ft above the lowest hook. Side streams are closed unless the book lists them.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead all year. From December 1 to April 30 you may also keep 1 wild steelhead over 24 inches a day, 3 from December 1 to April 30, with a Rogue-South Coast Wild Steelhead Harvest Tag. Release all other wild steelhead. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag, and from December 1 to April 30 also a Rogue-South Coast Steelhead Validation. Bait allowed.",
+       "periods": [
+        [
+         "01-01",
+         "04-30",
+         "Hatchery steelhead, and 1 wild steelhead over 24 inches a day, 3 a season. You need a Rogue-South Coast Steelhead Validation, and a wild steelhead harvest tag to keep a wild one."
+        ],
+        [
+         "05-01",
+         "11-30",
+         "Hatchery steelhead only. Release wild steelhead."
+        ],
+        [
+         "12-01",
+         "12-31",
+         "Hatchery steelhead, and 1 wild steelhead over 24 inches a day, 3 a season. You need a Rogue-South Coast Steelhead Validation, and a wild steelhead harvest tag to keep a wild one."
+        ]
+       ]
+      },
+      "chinook": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery Chinook only until May 31, hatchery or wild from June 1. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. Bait allowed.",
+       "periods": [
+        [
+         "01-01",
+         "05-31",
+         "Hatchery Chinook only. Release wild Chinook."
+        ],
+        [
+         "06-01",
+         "12-31",
+         "Hatchery and wild Chinook."
+        ]
+       ],
+       "uncertain": "ODFW sets the season and limits for wild Chinook each year, so check its updates before you keep one."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery coho only. Release wild coho. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. Bait allowed."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ],
+        [
+         "05-22",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery rainbow trout only, 5 a day, each at least 8 inches long. Release wild rainbow and cutthroat trout. A rainbow over 16 inches counts as a steelhead. Bait allowed."
+      }
+     }
+    },
     "c1": {
      "name": "Clackamas River, mouth to River Mill Dam",
      "zone": "Willamette",
@@ -9746,6 +10483,26 @@
      ]
     },
     {
+     "section": "lr3",
+     "name": "Rainie Falls and 400 ft below it",
+     "closed": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "species": [
+      "steelhead",
+      "chinook",
+      "coho",
+      "trout"
+     ],
+     "approxRiverMiles": [
+      66.9,
+      67.3
+     ]
+    },
+    {
      "section": "c2",
      "name": "Faraday Powerhouse",
      "closed": [
@@ -10416,6 +11173,261 @@
      ]
     },
     {
+     "section": "lr2",
+     "short": "Rough trail along the river",
+     "text": "The trails along this part of the river are open, but expect slides, trees across the trail, and narrow, steep or missing stretches. Look up their condition before a long walk.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      43.6,
+      53.4
+     ]
+    },
+    {
+     "section": "lr2",
+     "short": "Rough trail along the river",
+     "text": "The trails along this part of the river are open, but expect slides, trees across the trail, and narrow, steep or missing stretches. Look up their condition before a long walk.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      64.6,
+      65.87
+     ]
+    },
+    {
+     "section": "lr3",
+     "short": "Rough trail along the river",
+     "text": "The trails along this part of the river are open, but expect slides, trees across the trail, and narrow, steep or missing stretches. Look up their condition before a long walk.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      65.87,
+      68.6
+     ]
+    },
+    {
+     "section": "lr1",
+     "short": "Dangerous bar at the ocean",
+     "text": "The river meets the ocean between two jetties, and waves break off the ends of both jetties almost all the time, and on the shoals along the south side. Our own advice: in a boat, stay well inside, above the harbor. On foot, keep off the jetties and the rocks when waves are breaking.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      0,
+      0.6
+     ]
+    },
+    {
+     "section": "lr1",
+     "short": "Rapid below Foster Bar",
+     "text": "The USGS map puts Illahe Riffle less than half a mile below the Foster Bar ramp. A guide that rates it class II to III puts it just above the ramp, so watch for it on both sides.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      33.7,
+      34.44
+     ]
+    },
+    {
+     "section": "lr1",
+     "short": "Trail closed above Foster Bar",
+     "text": "The Rogue River Trail is closed by the Forest Service from Foster Bar 3.5 miles east to Flora Dell Creek. The order runs to December 31, 2026, but the Forest Service says the trail stays closed until it is repaired. Stay off it until the Forest Service says it is open.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      34,
+      34.44
+     ]
+    },
+    {
+     "section": "lr2",
+     "short": "Trail closed above Foster Bar",
+     "text": "The Rogue River Trail is closed by the Forest Service from Foster Bar 3.5 miles east to Flora Dell Creek. The order runs to December 31, 2026, but the Forest Service says the trail stays closed until it is repaired. Stay off it until the Forest Service says it is open.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      34.44,
+      38.9
+     ]
+    },
+    {
+     "section": "lr2",
+     "short": "Artificial flies and lures only in September and October",
+     "text": "From September 1 to October 31 bait is not allowed between Foster Creek and Whisky Creek.",
+     "dates": [
+      [
+       "09-01",
+       "10-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      34.44,
+      65.87
+     ]
+    },
+    {
+     "section": "lr3",
+     "short": "Closed water at Rainie Falls",
+     "text": "All fishing is closed all year from the posted markers 400 ft below Rainie Falls up to the falls. The app's mile for the markers is an estimate, so look for them.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      66.8,
+      67.4
+     ]
+    },
+    {
+     "section": "lr3",
+     "short": "Dangerous falls: Rainie and Grave Creek",
+     "text": "Rainie Falls is rated class V, and people have died there. Grave Creek Rapids and Grave Creek Falls, just below the ramp, are class III. Do not float here without whitewater skill, and keep back from the ledges on foot.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      66.8,
+      68.9
+     ]
+    },
+    {
+     "section": "lr2",
+     "short": "Whitewater, class III and harder",
+     "text": "Between Whisky Creek and Mule Creek the river runs through class III rapids such as Tyee, Wildcat, Slim Pickens, Black Bar Falls and Horseshoe Bend. People have died at Wildcat and Horseshoe Bend. This water is for skilled crews only.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      48.9,
+      65.87
+     ]
+    },
+    {
+     "section": "lr2",
+     "short": "Mule Creek Canyon and Blossom Bar",
+     "text": "Mule Creek Canyon has strong whirlpools between rock walls, and Blossom Bar is a class IV rapid with severe consequences. Scout from the right bank, though the most important move is hard to see from there. This water is for skilled crews only.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      45,
+      48.9
+     ]
+    },
+    {
+     "section": "lr2",
+     "short": "Rapids down to Foster Bar",
+     "text": "Below Blossom Bar the river still has class II and III rapids, among them Clay Hill and, just above the Foster Bar ramp by one guide, Illahe.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      34.44,
+      45
+     ]
+    },
+    {
+     "section": "lr2",
+     "short": "Federal permit to float",
+     "text": "From May 15 to October 15 you need a federal permit to float between Grave Creek and Watson Creek.",
+     "dates": [
+      [
+       "05-15",
+       "10-15"
+      ]
+     ],
+     "approxRiverMiles": [
+      36.1,
+      65.87
+     ]
+    },
+    {
+     "section": "lr3",
+     "short": "Federal permit to float",
+     "text": "From May 15 to October 15 you need a federal permit to float between Grave Creek and Watson Creek.",
+     "dates": [
+      [
+       "05-15",
+       "10-15"
+      ]
+     ],
+     "approxRiverMiles": [
+      65.87,
+      68.9
+     ]
+    },
+    {
+     "section": "lr2",
+     "short": "No boat motors above Blossom Bar",
+     "text": "From May 15 to November 15 boats may not use a motor between Grave Creek and the foot of Blossom Bar Rapids.",
+     "dates": [
+      [
+       "05-15",
+       "11-15"
+      ]
+     ],
+     "approxRiverMiles": [
+      45.4,
+      65.87
+     ]
+    },
+    {
+     "section": "lr3",
+     "short": "No boat motors above Blossom Bar",
+     "text": "From May 15 to November 15 boats may not use a motor between Grave Creek and the foot of Blossom Bar Rapids.",
+     "dates": [
+      [
+       "05-15",
+       "11-15"
+      ]
+     ],
+     "approxRiverMiles": [
+      65.87,
+      68.9
+     ]
+    },
+    {
      "section": "s1",
      "short": "Posted spawning closures near here",
      "text": "In Oxbow Park, water within 200 ft of posted Chinook spawning areas is closed September 16 to November 15. Look for ODFW's markers.",
@@ -11065,6 +12077,21 @@
    "middlerogue",
    14.45,
    57.33
+  ],
+  "lr1": [
+   "lowerrogue",
+   0,
+   34.44
+  ],
+  "lr2": [
+   "lowerrogue",
+   34.44,
+   65.87
+  ],
+  "lr3": [
+   "lowerrogue",
+   65.87,
+   68.9
   ]
  }
 }
