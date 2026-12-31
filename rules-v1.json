@@ -1,11 +1,11 @@
 {
  "format": 1,
- "revision": 9,
+ "revision": 10,
  "checked": "2026-12-30",
  "books": [
   {
    "year": 2026,
-   "zone": "Central, Northwest and Willamette",
+   "zone": "Central, Northeast, Northwest and Willamette",
    "checked": "2026-12-29",
    "sources": [
     {
@@ -15,6 +15,10 @@
     {
      "title": "ODFW in-season updates",
      "url": "https://myodfw.com/articles/regulation-updates"
+    },
+    {
+     "title": "Oregon Sport Fishing Regulations, Northeast Zone",
+     "url": "https://www.eregulations.com/oregon/fishing/northeast-zone"
     },
     {
      "title": "Oregon Sport Fishing Regulations, Northwest Zone",
@@ -249,6 +253,162 @@
         ]
        ],
        "text": "Catch and release only. Artificial flies and lures only."
+      }
+     }
+    },
+    "gr1": {
+     "name": "Grande Ronde River, Washington line to Wildcat Bridge",
+     "zone": "Northeast",
+     "note": "Below the state line Washington's rules and license apply.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "04-30"
+        ],
+        [
+         "09-01",
+         "12-31"
+        ]
+       ],
+       "text": "September 1 to April 30. Hatchery steelhead only, 3 a day. Release wild steelhead. You need a Combined Angling Tag and a Columbia River Basin Endorsement. Bait allowed."
+      },
+      "chinook": {
+       "seasons": [],
+       "text": "Closed all year for Chinook."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "09-01",
+         "11-30"
+        ]
+       ],
+       "text": "September 1 to November 30. 2 adult coho and 5 jack coho a day. You need a Combined Angling Tag and a Columbia River Basin Endorsement. Bait allowed."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Up to 5 hatchery rainbow trout a day, each at least 8 inches long. Release wild rainbow trout. A rainbow over 20 inches counts as a steelhead. Bull trout are closed, so release any you catch. Bait allowed."
+      }
+     }
+    },
+    "gr2": {
+     "name": "Grande Ronde River, Wildcat Bridge to Clark Creek Road in Elgin",
+     "zone": "Northeast",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "04-30"
+        ],
+        [
+         "09-01",
+         "12-31"
+        ]
+       ],
+       "text": "September 1 to April 30. Hatchery steelhead only, 3 a day. Release wild steelhead. You need a Combined Angling Tag and a Columbia River Basin Endorsement. Bait allowed."
+      },
+      "chinook": {
+       "seasons": [],
+       "text": "Closed all year for Chinook."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "09-01",
+         "11-30"
+        ]
+       ],
+       "text": "September 1 to November 30. 2 adult coho and 5 jack coho a day. You need a Combined Angling Tag and a Columbia River Basin Endorsement. Bait allowed."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Up to 5 hatchery rainbow trout a day, each at least 8 inches long. Release wild rainbow trout. A rainbow over 20 inches counts as a steelhead. Bull trout are closed, so release any you catch. Bait allowed."
+      }
+     }
+    },
+    "wa1": {
+     "name": "Wallowa River, mouth to Minam State Park",
+     "zone": "Northeast",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "04-30"
+        ],
+        [
+         "09-01",
+         "12-31"
+        ]
+       ],
+       "text": "September 1 to April 30. Hatchery steelhead only, 3 a day. Release wild steelhead. You need a Combined Angling Tag and a Columbia River Basin Endorsement. Bait allowed."
+      },
+      "chinook": {
+       "seasons": [],
+       "text": "Closed all year for Chinook."
+      },
+      "coho": {
+       "seasons": [],
+       "text": "Closed all year for coho."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Up to 5 hatchery rainbow trout a day, each at least 8 inches long. Release wild rainbow trout. A rainbow over 20 inches counts as a steelhead. Bull trout are closed, so release any you catch. Bait allowed."
+      }
+     }
+    },
+    "wa2": {
+     "name": "Wallowa River, Minam State Park to Trout Creek",
+     "zone": "Northeast",
+     "note": "Above Trout Creek, near Enterprise, the river is closed to steelhead. The mouth of Deer Creek at Big Canyon is closed to all fishing for about 0.2 miles up the creek.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "04-30"
+        ],
+        [
+         "09-01",
+         "12-31"
+        ]
+       ],
+       "text": "September 1 to April 30. Hatchery steelhead only, 3 a day. Release wild steelhead. You need a Combined Angling Tag and a Columbia River Basin Endorsement. Bait allowed."
+      },
+      "chinook": {
+       "seasons": [],
+       "text": "Closed all year for Chinook."
+      },
+      "coho": {
+       "seasons": [],
+       "text": "Closed all year for coho."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Up to 5 hatchery rainbow trout a day, each at least 8 inches long. Release wild rainbow trout. A rainbow over 20 inches counts as a steelhead. Bull trout are closed, so release any you catch. Bait allowed."
       }
      }
     },
@@ -4226,7 +4386,7 @@
   },
   {
    "year": 2027,
-   "zone": "Central, Northwest and Willamette",
+   "zone": "Central, Northeast, Northwest and Willamette",
    "checked": "2026-12-29",
    "sources": [
     {
@@ -4458,6 +4618,162 @@
         ]
        ],
        "text": "Catch and release only. Artificial flies and lures only."
+      }
+     }
+    },
+    "gr1": {
+     "name": "Grande Ronde River, Washington line to Wildcat Bridge",
+     "zone": "Northeast",
+     "note": "Below the state line Washington's rules and license apply.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "04-30"
+        ],
+        [
+         "09-01",
+         "12-31"
+        ]
+       ],
+       "text": "September 1 to April 30. Hatchery steelhead only, 3 a day. Release wild steelhead. You need a Combined Angling Tag and a Columbia River Basin Endorsement. Bait allowed."
+      },
+      "chinook": {
+       "seasons": [],
+       "text": "Closed all year for Chinook."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "09-01",
+         "11-30"
+        ]
+       ],
+       "text": "September 1 to November 30. 2 adult coho and 5 jack coho a day. You need a Combined Angling Tag and a Columbia River Basin Endorsement. Bait allowed."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Up to 5 hatchery rainbow trout a day, each at least 8 inches long. Release wild rainbow trout. A rainbow over 20 inches counts as a steelhead. Bull trout are closed, so release any you catch. Bait allowed."
+      }
+     }
+    },
+    "gr2": {
+     "name": "Grande Ronde River, Wildcat Bridge to Clark Creek Road in Elgin",
+     "zone": "Northeast",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "04-30"
+        ],
+        [
+         "09-01",
+         "12-31"
+        ]
+       ],
+       "text": "September 1 to April 30. Hatchery steelhead only, 3 a day. Release wild steelhead. You need a Combined Angling Tag and a Columbia River Basin Endorsement. Bait allowed."
+      },
+      "chinook": {
+       "seasons": [],
+       "text": "Closed all year for Chinook."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "09-01",
+         "11-30"
+        ]
+       ],
+       "text": "September 1 to November 30. 2 adult coho and 5 jack coho a day. You need a Combined Angling Tag and a Columbia River Basin Endorsement. Bait allowed."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Up to 5 hatchery rainbow trout a day, each at least 8 inches long. Release wild rainbow trout. A rainbow over 20 inches counts as a steelhead. Bull trout are closed, so release any you catch. Bait allowed."
+      }
+     }
+    },
+    "wa1": {
+     "name": "Wallowa River, mouth to Minam State Park",
+     "zone": "Northeast",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "04-30"
+        ],
+        [
+         "09-01",
+         "12-31"
+        ]
+       ],
+       "text": "September 1 to April 30. Hatchery steelhead only, 3 a day. Release wild steelhead. You need a Combined Angling Tag and a Columbia River Basin Endorsement. Bait allowed."
+      },
+      "chinook": {
+       "seasons": [],
+       "text": "Closed all year for Chinook."
+      },
+      "coho": {
+       "seasons": [],
+       "text": "Closed all year for coho."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Up to 5 hatchery rainbow trout a day, each at least 8 inches long. Release wild rainbow trout. A rainbow over 20 inches counts as a steelhead. Bull trout are closed, so release any you catch. Bait allowed."
+      }
+     }
+    },
+    "wa2": {
+     "name": "Wallowa River, Minam State Park to Trout Creek",
+     "zone": "Northeast",
+     "note": "Above Trout Creek, near Enterprise, the river is closed to steelhead. The mouth of Deer Creek at Big Canyon is closed to all fishing for about 0.2 miles up the creek.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "04-30"
+        ],
+        [
+         "09-01",
+         "12-31"
+        ]
+       ],
+       "text": "September 1 to April 30. Hatchery steelhead only, 3 a day. Release wild steelhead. You need a Combined Angling Tag and a Columbia River Basin Endorsement. Bait allowed."
+      },
+      "chinook": {
+       "seasons": [],
+       "text": "Closed all year for Chinook."
+      },
+      "coho": {
+       "seasons": [],
+       "text": "Closed all year for coho."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Up to 5 hatchery rainbow trout a day, each at least 8 inches long. Release wild rainbow trout. A rainbow over 20 inches counts as a steelhead. Bull trout are closed, so release any you catch. Bait allowed."
       }
      }
     },
@@ -8598,6 +8914,26 @@
    "deschutes",
    69.7,
    101.6
+  ],
+  "gr1": [
+   "granderonde",
+   0,
+   14.2
+  ],
+  "gr2": [
+   "granderonde",
+   14.2,
+   60.7
+  ],
+  "wa1": [
+   "wallowa",
+   0,
+   7.6
+  ],
+  "wa2": [
+   "wallowa",
+   7.6,
+   41
   ]
  }
 }

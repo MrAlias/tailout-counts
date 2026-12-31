@@ -1,7 +1,7 @@
 {
  "format": 1,
- "revision": 9,
- "rules": 9,
+ "revision": 11,
+ "rules": 10,
  "needs": 1,
  "shared": {
   "path": "rivers/shared-2b0857aa1540.json",
@@ -73,8 +73,8 @@
    },
    "needs": 1,
    "data": {
-    "path": "rivers/nehalem-6be8fca8fd53.json",
-    "sha256": "6be8fca8fd537e5dd212233d8b497fe2a0c4069d4a2b212cde036606de0ea72b"
+    "path": "rivers/nehalem-c2594d71331d.json",
+    "sha256": "c2594d71331d206c47d487e45a32858d7b8d5b49c7cafc0a53e20deab30600f4"
    },
    "land": {
     "path": "rivers/nehalem-land-7e4994f11a1b.json",
@@ -145,8 +145,8 @@
    },
    "needs": 1,
    "data": {
-    "path": "rivers/ssantiam-4ba656d10427.json",
-    "sha256": "4ba656d10427758a91d7770a28b29351191ed9aabb662d7531417bb862499571"
+    "path": "rivers/ssantiam-c6a707bd203b.json",
+    "sha256": "c6a707bd203bc2092f349c454dcebd5750ed0b804cfb1cfe45ac7e1a40255ccf"
    }
   },
   {
@@ -171,8 +171,8 @@
    },
    "needs": 1,
    "data": {
-    "path": "rivers/mckenzie-6ad440a2a320.json",
-    "sha256": "6ad440a2a3207853f8ad1436c3a09581a9d5a2db448d85f2a36d094d4c93cefa"
+    "path": "rivers/mckenzie-791fd4597db3.json",
+    "sha256": "791fd4597db37af342150a8eb95e743f67dd46b71b002ba35175f8f51e5f0dfa"
    },
    "land": {
     "path": "rivers/mckenzie-land-63837a3ffbc3.json",
@@ -234,8 +234,8 @@
    },
    "needs": 1,
    "data": {
-    "path": "rivers/siuslaw-0abdc9d37f53.json",
-    "sha256": "0abdc9d37f53d8b91ea227ebe09f85ec02a578ffb3155e29da256675bd19e74f"
+    "path": "rivers/siuslaw-4cc6cb1575d4.json",
+    "sha256": "4cc6cb1575d4b6f9200fdea913427118c9b7c40923690d9b7a9777c59e4beeef"
    },
    "land": {
     "path": "rivers/siuslaw-land-67de166108a5.json",
@@ -312,12 +312,38 @@
    },
    "needs": 1,
    "data": {
-    "path": "rivers/deschutes-66b833d8df5a.json",
-    "sha256": "66b833d8df5ae6fd323b2e2e6ef6f257b29ce658145f1980a4590af7be79ea1e"
+    "path": "rivers/deschutes-3262e0e08314.json",
+    "sha256": "3262e0e08314541633792dcc874e41b089453e79032eccba51ef29472d2f25e1"
    },
    "land": {
     "path": "rivers/deschutes-land-315675f8ad0f.json",
     "sha256": "315675f8ad0f666ad6a33de84ff3705be41a9c31759a796102ce815cb18c36cc"
+   }
+  },
+  {
+   "id": "granderonde",
+   "rivers": {
+    "granderonde": "Grande Ronde River"
+   },
+   "needs": 4,
+   "data": {
+    "path": "rivers/granderonde-27876e617284.json",
+    "sha256": "27876e617284c1b0462f11cb66a79753211a1af28141aba51490eb8983549561"
+   },
+   "land": {
+    "path": "rivers/granderonde-land-defd94e2ff40.json",
+    "sha256": "defd94e2ff40175e535a2d4edd266c1fb25931d85b53eaff6f526c758d16d9fb"
+   }
+  },
+  {
+   "id": "wallowa",
+   "rivers": {
+    "wallowa": "Wallowa River"
+   },
+   "needs": 4,
+   "data": {
+    "path": "rivers/wallowa-1c5c58cb7027.json",
+    "sha256": "1c5c58cb7027208ceb1b4adb39448f814f47a7880920b9e79bbe02688d3924b2"
    }
   }
  ]
