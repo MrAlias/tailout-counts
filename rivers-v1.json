@@ -1,11 +1,11 @@
 {
  "format": 1,
- "revision": 20,
- "rules": 16,
+ "revision": 22,
+ "rules": 17,
  "needs": 1,
  "shared": {
-  "path": "rivers/shared-a348e9a0c94e.json",
-  "sha256": "a348e9a0c94e86fdda8d8834102f42aa84ab2df8c22a67604fc8d0fe7d67cbc1"
+  "path": "rivers/shared-233388611644.json",
+  "sha256": "233388611644397cf485995f86626660a3dc9c25f9b1bf54819090305a991178"
  },
  "systems": [
   {
@@ -108,8 +108,8 @@
     "sha256": "845e3bd5089cf71d230f5319e4899c2f268fd78b33eae82d0dec756e151af548"
    },
    "land": {
-    "path": "rivers/trask-land-c5728f144ff0.json",
-    "sha256": "c5728f144ff05dcf90885ceb5a316c920e12befa0597f23ffa77bdba1699f0f3"
+    "path": "rivers/trask-land-35e77801e6ba.json",
+    "sha256": "35e77801e6ba8e2328571b8e13e85f440c1ae6f7cdbab6f5905ab64fde91ef2c"
    }
   },
   {
@@ -383,8 +383,8 @@
    },
    "needs": 4,
    "data": {
-    "path": "rivers/upperrogue-b89f89e59ca6.json",
-    "sha256": "b89f89e59ca6e2862965876b571a78c14393dd8810c476d7d031330d58677b3f"
+    "path": "rivers/upperrogue-9443f5b8f06c.json",
+    "sha256": "9443f5b8f06cc5ba6ac8bf176a3b90e1b5c7e725b4e6ecd8e600521d51fc3dab"
    }
   },
   {
@@ -426,6 +426,32 @@
    "land": {
     "path": "rivers/johnday-land-b700fd1b7f82.json",
     "sha256": "b700fd1b7f82485c5b7c88fc05edafdbb69c96f90730c527867965821542a40c"
+   }
+  },
+  {
+   "id": "kilchis",
+   "rivers": {
+    "kilchis": "Kilchis River"
+   },
+   "needs": 3,
+   "data": {
+    "path": "rivers/kilchis-20a1e97069c7.json",
+    "sha256": "20a1e97069c74afabdc34e15f74c6ced3818d039d11db0a86aabfdc332aba740"
+   }
+  },
+  {
+   "id": "bigelk",
+   "rivers": {
+    "bigelk": "Big Elk Creek"
+   },
+   "needs": 3,
+   "data": {
+    "path": "rivers/bigelk-39e7ed8f437e.json",
+    "sha256": "39e7ed8f437e135308ad461bafbe8213bd1d0d49468d2320d65047e2cf9e9030"
+   },
+   "land": {
+    "path": "rivers/bigelk-land-ec22a9cb7208.json",
+    "sha256": "ec22a9cb7208dbede3905a2c6136fe120323e4a1f8b568f37a056e7267e0c793"
    }
   }
  ]

@@ -1,6 +1,6 @@
 {
  "format": 1,
- "revision": 16,
+ "revision": 17,
  "checked": "2026-12-31",
  "books": [
   {
@@ -2455,6 +2455,245 @@
         ]
        ],
        "text": "Hatchery steelhead, and wild steelhead up to 1 a day and 3 a year. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. Artificial flies and lures only from May 22 to August 31 above tidewater."
+      },
+      "salmon": {
+       "seasons": [],
+       "text": "Closed all year for salmon."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "2 trout a day, 8 inch minimum, only 1 of them over 20 inches. A rainbow over 16 inches counts as a steelhead, so release it unless it is a hatchery fish and steelhead are open. Artificial flies and lures only from May 22 to August 31 above tidewater."
+      }
+     }
+    },
+    "ki1": {
+     "name": "Kilchis River tidewater, below Highway 101",
+     "zone": "Northwest",
+     "note": "This is part of Tillamook Bay in the rules, which have other lines for the bay itself. Chum salmon are closed here, even to catch and release.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead only. Release wild steelhead. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. Bait allowed."
+      },
+      "chinook": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "January 1 to July 31: hatchery spring Chinook only. August 1 to December 31: fall Chinook. 2 adult salmon and steelhead a day combined. Bait allowed. Seasons and limits for wild Chinook are set each year, so check ODFW's updates before you go.",
+       "periods": [
+        [
+         "01-01",
+         "07-31",
+         "Hatchery spring Chinook only until July 31."
+        ],
+        [
+         "08-01",
+         "12-31",
+         "Open for fall Chinook."
+        ]
+       ]
+      },
+      "coho": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery coho only, and only while Chinook or steelhead are open here. Release wild coho. 2 adult salmon and steelhead a day combined. Bait allowed. ODFW decides before September each year whether to open a wild coho season, so check its updates."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "2 trout a day, 8 inch minimum, only 1 of them over 20 inches. A rainbow over 16 inches counts as a steelhead, so release it unless it is a hatchery fish and steelhead are open. Bait allowed."
+      }
+     }
+    },
+    "ki2": {
+     "name": "Kilchis River, Highway 101 to Tilden Bluffs Road",
+     "zone": "Northwest",
+     "note": "From September 16 to November 15 you may catch chum salmon here, but release them all. ODFW ends salmon fishing at its Tilden Bluff Road bridge. That is taken to be the lower of the two bridges at mile 13.5, where the road that maps call Tilden Bluffs starts.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead only. Release wild steelhead. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. Artificial flies and lures only from May 22 to August 31 above tidewater."
+      },
+      "chinook": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "January 1 to July 31: hatchery spring Chinook only. August 1 to December 31: fall Chinook. 2 adult salmon and steelhead a day combined. Artificial flies and lures only from May 22 to August 31 above tidewater. Seasons and limits for wild Chinook are set each year, so check ODFW's updates before you go.",
+       "periods": [
+        [
+         "01-01",
+         "07-31",
+         "Hatchery spring Chinook only until July 31."
+        ],
+        [
+         "08-01",
+         "12-31",
+         "Open for fall Chinook."
+        ]
+       ]
+      },
+      "coho": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery coho only, and only while Chinook or steelhead are open here. Release wild coho. 2 adult salmon and steelhead a day combined. Artificial flies and lures only from May 22 to August 31 above tidewater. ODFW decides before September each year whether to open a wild coho season, so check its updates."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "2 trout a day, 8 inch minimum, only 1 of them over 20 inches. A rainbow over 16 inches counts as a steelhead, so release it unless it is a hatchery fish and steelhead are open. Artificial flies and lures only from May 22 to August 31 above tidewater."
+      }
+     }
+    },
+    "ki3": {
+     "name": "Kilchis River, Tilden Bluffs Road to the North Fork",
+     "zone": "Northwest",
+     "note": "Closed all year for salmon.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead only. Release wild steelhead. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. Artificial flies and lures only from May 22 to August 31 above tidewater."
+      },
+      "salmon": {
+       "seasons": [],
+       "text": "Closed all year for salmon."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "2 trout a day, 8 inch minimum, only 1 of them over 20 inches. A rainbow over 16 inches counts as a steelhead, so release it unless it is a hatchery fish and steelhead are open. Artificial flies and lures only from May 22 to August 31 above tidewater."
+      }
+     }
+    },
+    "be1": {
+     "name": "Big Elk Creek, mouth to Bear Creek",
+     "zone": "Northwest",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ],
+        [
+         "08-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead from August 1 to March 31. Wild steelhead from December 1 to March 31 only, 1 a day and 3 a year. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. Artificial flies and lures only from May 22 to August 31 above tidewater.",
+       "periods": [
+        [
+         "01-01",
+         "03-31",
+         "Hatchery steelhead, and wild steelhead up to 1 a day and 3 a year."
+        ],
+        [
+         "08-01",
+         "11-30",
+         "Hatchery steelhead only. Release wild steelhead until December 1."
+        ],
+        [
+         "12-01",
+         "12-31",
+         "Hatchery steelhead, and wild steelhead up to 1 a day and 3 a year."
+        ]
+       ]
+      },
+      "chinook": {
+       "seasons": [
+        [
+         "08-01",
+         "12-31"
+        ]
+       ],
+       "text": "August 1 to December 31. 2 adult salmon and steelhead a day combined. Artificial flies and lures only from May 22 to August 31 above tidewater. From August 1 to December 31, keep no more than 10 adult wild Chinook in all from the Yaquina and Big Elk Creek. Seasons and limits for wild Chinook are set each year, so check ODFW's updates before you go."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ],
+        [
+         "08-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery coho only, and only while Chinook or steelhead are open here. Release wild coho. 2 adult salmon and steelhead a day combined. Artificial flies and lures only from May 22 to August 31 above tidewater. ODFW decides before September each year whether to open a wild coho season, so check its updates."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "2 trout a day, 8 inch minimum, only 1 of them over 20 inches. A rainbow over 16 inches counts as a steelhead, so release it unless it is a hatchery fish and steelhead are open. Artificial flies and lures only from May 22 to August 31 above tidewater."
+      }
+     }
+    },
+    "be2": {
+     "name": "Big Elk Creek, Bear Creek to Grant Creek bridge",
+     "zone": "Northwest",
+     "note": "Above the Grant Creek bridge the book lists no steelhead season, so this map stops there.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ],
+        [
+         "12-01",
+         "12-31"
+        ]
+       ],
+       "text": "December 1 to March 31. Hatchery steelhead, and wild steelhead up to 1 a day and 3 a year. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag."
       },
       "salmon": {
        "seasons": [],
@@ -5011,6 +5250,42 @@
      "approxRiverMiles": [
       32.8,
       33
+     ]
+    },
+    {
+     "section": "ki1",
+     "name": "December 2026 Chinook",
+     "closed": [
+      [
+       "12-01",
+       "12-31"
+      ]
+     ],
+     "species": [
+      "chinook"
+     ],
+     "whole": true,
+     "approxRiverMiles": [
+      0,
+      2.1
+     ]
+    },
+    {
+     "section": "ki2",
+     "name": "December 2026 Chinook",
+     "closed": [
+      [
+       "12-01",
+       "12-31"
+      ]
+     ],
+     "species": [
+      "chinook"
+     ],
+     "whole": true,
+     "approxRiverMiles": [
+      2.1,
+      13.5
      ]
     },
     {
@@ -8855,6 +9130,245 @@
         ]
        ],
        "text": "Hatchery steelhead, and wild steelhead up to 1 a day and 3 a year. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. Artificial flies and lures only from May 22 to August 31 above tidewater."
+      },
+      "salmon": {
+       "seasons": [],
+       "text": "Closed all year for salmon."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "2 trout a day, 8 inch minimum, only 1 of them over 20 inches. A rainbow over 16 inches counts as a steelhead, so release it unless it is a hatchery fish and steelhead are open. Artificial flies and lures only from May 22 to August 31 above tidewater."
+      }
+     }
+    },
+    "ki1": {
+     "name": "Kilchis River tidewater, below Highway 101",
+     "zone": "Northwest",
+     "note": "This is part of Tillamook Bay in the rules, which have other lines for the bay itself. Chum salmon are closed here, even to catch and release.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead only. Release wild steelhead. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. Bait allowed."
+      },
+      "chinook": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "January 1 to July 31: hatchery spring Chinook only. August 1 to December 31: fall Chinook. 2 adult salmon and steelhead a day combined. Bait allowed. Seasons and limits for wild Chinook are set each year, so check ODFW's updates before you go.",
+       "periods": [
+        [
+         "01-01",
+         "07-31",
+         "Hatchery spring Chinook only until July 31."
+        ],
+        [
+         "08-01",
+         "12-31",
+         "Open for fall Chinook."
+        ]
+       ]
+      },
+      "coho": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery coho only, and only while Chinook or steelhead are open here. Release wild coho. 2 adult salmon and steelhead a day combined. Bait allowed. ODFW decides before September each year whether to open a wild coho season, so check its updates."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "2 trout a day, 8 inch minimum, only 1 of them over 20 inches. A rainbow over 16 inches counts as a steelhead, so release it unless it is a hatchery fish and steelhead are open. Bait allowed."
+      }
+     }
+    },
+    "ki2": {
+     "name": "Kilchis River, Highway 101 to Tilden Bluffs Road",
+     "zone": "Northwest",
+     "note": "From September 16 to November 15 you may catch chum salmon here, but release them all. ODFW ends salmon fishing at its Tilden Bluff Road bridge. That is taken to be the lower of the two bridges at mile 13.5, where the road that maps call Tilden Bluffs starts.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead only. Release wild steelhead. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. Artificial flies and lures only from May 22 to August 31 above tidewater."
+      },
+      "chinook": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "January 1 to July 31: hatchery spring Chinook only. August 1 to December 31: fall Chinook. 2 adult salmon and steelhead a day combined. Artificial flies and lures only from May 22 to August 31 above tidewater. Seasons and limits for wild Chinook are set each year, so check ODFW's updates before you go.",
+       "periods": [
+        [
+         "01-01",
+         "07-31",
+         "Hatchery spring Chinook only until July 31."
+        ],
+        [
+         "08-01",
+         "12-31",
+         "Open for fall Chinook."
+        ]
+       ]
+      },
+      "coho": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery coho only, and only while Chinook or steelhead are open here. Release wild coho. 2 adult salmon and steelhead a day combined. Artificial flies and lures only from May 22 to August 31 above tidewater. ODFW decides before September each year whether to open a wild coho season, so check its updates."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "2 trout a day, 8 inch minimum, only 1 of them over 20 inches. A rainbow over 16 inches counts as a steelhead, so release it unless it is a hatchery fish and steelhead are open. Artificial flies and lures only from May 22 to August 31 above tidewater."
+      }
+     }
+    },
+    "ki3": {
+     "name": "Kilchis River, Tilden Bluffs Road to the North Fork",
+     "zone": "Northwest",
+     "note": "Closed all year for salmon.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead only. Release wild steelhead. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. Artificial flies and lures only from May 22 to August 31 above tidewater."
+      },
+      "salmon": {
+       "seasons": [],
+       "text": "Closed all year for salmon."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "2 trout a day, 8 inch minimum, only 1 of them over 20 inches. A rainbow over 16 inches counts as a steelhead, so release it unless it is a hatchery fish and steelhead are open. Artificial flies and lures only from May 22 to August 31 above tidewater."
+      }
+     }
+    },
+    "be1": {
+     "name": "Big Elk Creek, mouth to Bear Creek",
+     "zone": "Northwest",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ],
+        [
+         "08-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead from August 1 to March 31. Wild steelhead from December 1 to March 31 only, 1 a day and 3 a year. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. Artificial flies and lures only from May 22 to August 31 above tidewater.",
+       "periods": [
+        [
+         "01-01",
+         "03-31",
+         "Hatchery steelhead, and wild steelhead up to 1 a day and 3 a year."
+        ],
+        [
+         "08-01",
+         "11-30",
+         "Hatchery steelhead only. Release wild steelhead until December 1."
+        ],
+        [
+         "12-01",
+         "12-31",
+         "Hatchery steelhead, and wild steelhead up to 1 a day and 3 a year."
+        ]
+       ]
+      },
+      "chinook": {
+       "seasons": [
+        [
+         "08-01",
+         "12-31"
+        ]
+       ],
+       "text": "August 1 to December 31. 2 adult salmon and steelhead a day combined. Artificial flies and lures only from May 22 to August 31 above tidewater. Seasons and limits for wild Chinook are set each year, so check ODFW's updates before you go."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ],
+        [
+         "08-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery coho only, and only while Chinook or steelhead are open here. Release wild coho. 2 adult salmon and steelhead a day combined. Artificial flies and lures only from May 22 to August 31 above tidewater. ODFW decides before September each year whether to open a wild coho season, so check its updates."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "2 trout a day, 8 inch minimum, only 1 of them over 20 inches. A rainbow over 16 inches counts as a steelhead, so release it unless it is a hatchery fish and steelhead are open. Artificial flies and lures only from May 22 to August 31 above tidewater."
+      }
+     }
+    },
+    "be2": {
+     "name": "Big Elk Creek, Bear Creek to Grant Creek bridge",
+     "zone": "Northwest",
+     "note": "Above the Grant Creek bridge the book lists no steelhead season, so this map stops there.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ],
+        [
+         "12-01",
+         "12-31"
+        ]
+       ],
+       "text": "December 1 to March 31. Hatchery steelhead, and wild steelhead up to 1 a day and 3 a year. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag."
       },
       "salmon": {
        "seasons": [],
@@ -13058,6 +13572,31 @@
    "johnday",
    9.9,
    184.32
+  ],
+  "ki1": [
+   "kilchis",
+   0,
+   2.1
+  ],
+  "ki2": [
+   "kilchis",
+   2.1,
+   13.5
+  ],
+  "ki3": [
+   "kilchis",
+   13.5,
+   16.57
+  ],
+  "be1": [
+   "bigelk",
+   0,
+   5.1
+  ],
+  "be2": [
+   "bigelk",
+   5.1,
+   22.1
   ]
  }
 }
