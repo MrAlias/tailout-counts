@@ -1,6 +1,6 @@
 {
  "format": 1,
- "revision": 31,
+ "revision": 32,
  "rules": 22,
  "needs": 1,
  "shared": {
@@ -46,8 +46,8 @@
    },
    "needs": 1,
    "data": {
-    "path": "rivers/sandy-787e6d1c1a46.json",
-    "sha256": "787e6d1c1a4601cbaf7c6f2639a5bd6dd04c2887400d02acdb754c730147d885"
+    "path": "rivers/sandy-92f3cbc4c347.json",
+    "sha256": "92f3cbc4c3472120395364875e7f0860b364eccc62f5feb6eb5e0d8d3bde46a7"
    },
    "land": {
     "path": "rivers/sandy-land-71ba90bce0cd.json",
@@ -119,8 +119,8 @@
    },
    "needs": 1,
    "data": {
-    "path": "rivers/santiam-9216b5b73ec1.json",
-    "sha256": "9216b5b73ec139642b2618d938c9799441ba894b606c306ec181c03dce8d124d"
+    "path": "rivers/santiam-ddd0ceb6c2c8.json",
+    "sha256": "ddd0ceb6c2c880d4d0e7871c5103112beed0246ca6f3f28552e236e0b0a123b8"
    }
   },
   {
@@ -130,8 +130,8 @@
    },
    "needs": 1,
    "data": {
-    "path": "rivers/nsantiam-366ada9b9865.json",
-    "sha256": "366ada9b9865252a60678d6dbc56520f5ff6e182117e779d6e1dd02aeb576a6b"
+    "path": "rivers/nsantiam-658085edd543.json",
+    "sha256": "658085edd54347d509e567eb65ac10655612cfdf564f8f4a5ccc5689c2ad19d1"
    },
    "land": {
     "path": "rivers/nsantiam-land-842c71a99871.json",
@@ -145,8 +145,8 @@
    },
    "needs": 1,
    "data": {
-    "path": "rivers/ssantiam-20065e1d07fd.json",
-    "sha256": "20065e1d07fdbce781bfd68e219b96ec104ad73393961581934b13c692f7f224"
+    "path": "rivers/ssantiam-74cf1e873991.json",
+    "sha256": "74cf1e873991834aae6c9eacd6bf416f68afb461103ceaa0b3a27344c4276782"
    }
   },
   {
@@ -156,8 +156,8 @@
    },
    "needs": 1,
    "data": {
-    "path": "rivers/molalla-869c51c5d499.json",
-    "sha256": "869c51c5d4995ba111f0eb656d2fac7fe612da2a663c8c65001ef71ebba37f94"
+    "path": "rivers/molalla-1a86d4e071c9.json",
+    "sha256": "1a86d4e071c9527716be9cfa115a19a07810180ca6c3d3e7e84269b9b317881f"
    },
    "land": {
     "path": "rivers/molalla-land-f9bbf0c5ab89.json",
@@ -236,8 +236,8 @@
    },
    "needs": 1,
    "data": {
-    "path": "rivers/siuslaw-410c734791cd.json",
-    "sha256": "410c734791cdabc47dd223b0da5c6fca088512cde948b9433d617c8c99fac551"
+    "path": "rivers/siuslaw-55ce4df9fa56.json",
+    "sha256": "55ce4df9fa56d444218c8cc78ecfe6bbaca89053c812f46e61741e8ca5ef0650"
    },
    "land": {
     "path": "rivers/siuslaw-land-9d40f0679494.json",
@@ -490,8 +490,8 @@
    },
    "needs": 1,
    "data": {
-    "path": "rivers/umpqua-cbd971a24aef.json",
-    "sha256": "cbd971a24aeff03017a8e4961c7901252daa721b625e921c8d55da8d5f852135"
+    "path": "rivers/umpqua-fb75e96ca0c1.json",
+    "sha256": "fb75e96ca0c1cf64cf0b6723bac980a3b13c484a0d0a8955dc62e2cd91b85390"
    }
   },
   {
