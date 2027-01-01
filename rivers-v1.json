@@ -1,11 +1,11 @@
 {
  "format": 1,
- "revision": 25,
- "rules": 19,
+ "revision": 26,
+ "rules": 20,
  "needs": 1,
  "shared": {
-  "path": "rivers/shared-98dd0ba7aa39.json",
-  "sha256": "98dd0ba7aa399e9e0632428b7cd1b035153f9626eee9a6cc427b1312bffca777"
+  "path": "rivers/shared-cacc42f0e45f.json",
+  "sha256": "cacc42f0e45f822d30b6a9fe33e2a997b803bc19812f8bc263f1c0c24cdac9f8"
  },
  "systems": [
   {
@@ -16,8 +16,8 @@
    },
    "needs": 1,
    "data": {
-    "path": "rivers/clackamas-1785fcaa64d3.json",
-    "sha256": "1785fcaa64d3e0dae861e7e6ee5203abd09735ef8c18c66e11aa7f4b95b1ad36"
+    "path": "rivers/clackamas-66faa7de01e3.json",
+    "sha256": "66faa7de01e37d0c48e39534ab6d7ce298a5d4df2a08c7aa9d5642a5df0bf856"
    },
    "land": {
     "path": "rivers/clackamas-land-f25935f45dbf.json",
@@ -108,8 +108,8 @@
     "sha256": "df3246ecb0e6d74f2adc97143747c32b82bf720b5d04b1c9be099a77460cdecc"
    },
    "land": {
-    "path": "rivers/trask-land-39c2ca6ffbb8.json",
-    "sha256": "39c2ca6ffbb899fb850765a21c18553b1f9fea9c9171fa197c9cd78d79b1b1e8"
+    "path": "rivers/trask-land-0b95e0a3cc9f.json",
+    "sha256": "0b95e0a3cc9f73ed67bf03bc4cb8659be829c04c340c8a9d92f22a1640c2d854"
    }
   },
   {
@@ -171,8 +171,8 @@
    },
    "needs": 1,
    "data": {
-    "path": "rivers/mckenzie-a519aeab655e.json",
-    "sha256": "a519aeab655e7249b0ff3a7fb6eb194584d6eaf5f0d2f4fb84f4c071112cc56f"
+    "path": "rivers/mckenzie-9e5bb4b474c6.json",
+    "sha256": "9e5bb4b474c6e7e6e76c6ffe78e1afcca8b51298898a2bcd7ef28bddf448d48a"
    },
    "land": {
     "path": "rivers/mckenzie-land-24bbee74bf8c.json",
@@ -186,8 +186,8 @@
    },
    "needs": 1,
    "data": {
-    "path": "rivers/mfwillamette-a919071c773e.json",
-    "sha256": "a919071c773ed4b67d4cbdf6b7341a15b9b600b7f58d601c619e5236f65d1b69"
+    "path": "rivers/mfwillamette-6e1372f8fb8e.json",
+    "sha256": "6e1372f8fb8e41f0277c8ad815ed742044f576b6bfabfe1d81a1f11730afa1ef"
    },
    "land": {
     "path": "rivers/mfwillamette-land-7376717ea4b6.json",
@@ -197,32 +197,34 @@
   {
    "id": "siletz",
    "rivers": {
-    "siletz": "Siletz River"
+    "siletz": "Siletz River",
+    "driftsiletz": "Drift Creek of the Siletz"
    },
    "needs": 1,
    "data": {
-    "path": "rivers/siletz-360bc3872280.json",
-    "sha256": "360bc3872280d58a917ab53d703f205b046be5bc5084621d74f0f7cfb2a64ae8"
+    "path": "rivers/siletz-8334db2388ca.json",
+    "sha256": "8334db2388cac3a5f0cfc222e1164d6d8e28265201efca9d1ac478d0be107f77"
    },
    "land": {
-    "path": "rivers/siletz-land-f44e00c504ca.json",
-    "sha256": "f44e00c504cab45a68d6415946b2d756870200fe28b6a63d0c2a64b3f4dba422"
+    "path": "rivers/siletz-land-cdd700bdeb99.json",
+    "sha256": "cdd700bdeb99779156fadc0d446142fcd3b834713af838b5250fd714abcc17f9"
    }
   },
   {
    "id": "alsea",
    "rivers": {
     "alsea": "Alsea River",
-    "nfalsea": "North Fork Alsea River"
+    "nfalsea": "North Fork Alsea River",
+    "driftalsea": "Drift Creek of the Alsea"
    },
    "needs": 2,
    "data": {
-    "path": "rivers/alsea-6fbabe02f5fa.json",
-    "sha256": "6fbabe02f5fa792f142c13c9b0234eef511b6d6424e468b0be600dbcb5e44e14"
+    "path": "rivers/alsea-375b78150a87.json",
+    "sha256": "375b78150a87415b2c07f64379e0b72e9a71e464f19bb324f74f921687854757"
    },
    "land": {
-    "path": "rivers/alsea-land-2d05bf3550ac.json",
-    "sha256": "2d05bf3550acc940217328ca71b33ebe565a3c0c470cefa54ffe6a183a90a222"
+    "path": "rivers/alsea-land-6c6570fedfa9.json",
+    "sha256": "6c6570fedfa9fe31fc8d50d461e57dbcee043dc9461cf5c336bb5373e603c271"
    }
   },
   {
@@ -263,16 +265,17 @@
     "bigcreek": "Big Creek",
     "gnatcreek": "Gnat Creek",
     "klaskanine": "Klaskanine River",
-    "nfklaskanine": "North Fork Klaskanine River"
+    "nfklaskanine": "North Fork Klaskanine River",
+    "youngs": "Youngs River"
    },
    "needs": 3,
    "data": {
-    "path": "rivers/lowercolumbia-98d99fbbc874.json",
-    "sha256": "98d99fbbc874c7f74c2a84cba1c858ba0a2b3fc66ff3bcd011aa80ff76d06916"
+    "path": "rivers/lowercolumbia-7b7f5690c07a.json",
+    "sha256": "7b7f5690c07a29066d25b1f2a66d6229bdcc6a064ac08405f9d9d1e409dd6001"
    },
    "land": {
-    "path": "rivers/lowercolumbia-land-e0cd9986caea.json",
-    "sha256": "e0cd9986caeab9edd78c16bd4b7a7fe912d20dc3275dd409b6aafa3b98c113b7"
+    "path": "rivers/lowercolumbia-land-8f11122b255e.json",
+    "sha256": "8f11122b255ee0e9aabfd556672e99f8d1ebb1de8ac4f55a9aeb43d89ee98776"
    }
   },
   {
@@ -450,8 +453,8 @@
     "sha256": "39e7ed8f437e135308ad461bafbe8213bd1d0d49468d2320d65047e2cf9e9030"
    },
    "land": {
-    "path": "rivers/bigelk-land-a841f749a5a3.json",
-    "sha256": "a841f749a5a314533e0e6be1de1cb3befd5c612a953a346af93e8d8c12374989"
+    "path": "rivers/bigelk-land-280f1bd7c0a0.json",
+    "sha256": "280f1bd7c0a0ec0dad9147ff2289984741dd12402ac5f915ebc99cf164a1ec5b"
    }
   },
   {
@@ -502,12 +505,64 @@
    },
    "needs": 1,
    "data": {
-    "path": "rivers/coquille-2b717cbd48e1.json",
-    "sha256": "2b717cbd48e1ccfb7939260288aa753b41f6a6018446fa47818cdf4cc3488198"
+    "path": "rivers/coquille-14706e254ad6.json",
+    "sha256": "14706e254ad6e11cde33230cc3c76c02fe29bcba00cb47ef18778a66ec7de757"
    },
    "land": {
     "path": "rivers/coquille-land-35bf0333ac19.json",
     "sha256": "35bf0333ac1981ff001128130e39b2a32fbba7ae434f84eb0bb660dd53858f4a"
+   }
+  },
+  {
+   "id": "miami",
+   "rivers": {
+    "miami": "Miami River"
+   },
+   "needs": 3,
+   "data": {
+    "path": "rivers/miami-d0bce78f5619.json",
+    "sha256": "d0bce78f5619d8cadf78c7dfab2fba2f13716d1b121ffb2d8b63909ce9eef7dc"
+   },
+   "land": {
+    "path": "rivers/miami-land-4c3780869a7d.json",
+    "sha256": "4c3780869a7d4ccb82509e13cd486f2c5b6f5525a60db83874eb790234d9e293"
+   }
+  },
+  {
+   "id": "tillamook",
+   "rivers": {
+    "tillamook": "Tillamook River"
+   },
+   "needs": 3,
+   "data": {
+    "path": "rivers/tillamook-b4e5c4f14f58.json",
+    "sha256": "b4e5c4f14f588ea1d3c4754617c64dafef95645005d3b4f9d1fa6967b4c76e9e"
+   }
+  },
+  {
+   "id": "yaquina",
+   "rivers": {
+    "yaquina": "Yaquina River"
+   },
+   "needs": 3,
+   "data": {
+    "path": "rivers/yaquina-750f0d4c2fba.json",
+    "sha256": "750f0d4c2fba4f175e8c064340d769feabe503f2f89c64945ded5101d53436c2"
+   }
+  },
+  {
+   "id": "yachats",
+   "rivers": {
+    "yachats": "Yachats River"
+   },
+   "needs": 3,
+   "data": {
+    "path": "rivers/yachats-deb5f5914906.json",
+    "sha256": "deb5f5914906c832a78c6d94b0275c05251a13478739143998816dbb830730e6"
+   },
+   "land": {
+    "path": "rivers/yachats-land-e6eac5263dd5.json",
+    "sha256": "e6eac5263dd5c088a81d2e195408779da0a747814b2063a021996f73944b37a4"
    }
   }
  ]
