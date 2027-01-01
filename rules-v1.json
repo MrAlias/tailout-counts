@@ -1,11 +1,11 @@
 {
  "format": 1,
- "revision": 20,
+ "revision": 21,
  "checked": "2027-01-01",
  "books": [
   {
    "year": 2026,
-   "zone": "Central, Northeast, Northwest, Southwest and Willamette",
+   "zone": "Central, Northeast, Northwest, Snake River, Southwest and Willamette",
    "checked": "2026-12-29",
    "sources": [
     {
@@ -27,6 +27,10 @@
     {
      "title": "ODFW Northwest Zone fishing report",
      "url": "https://myodfw.com/recreation-report/fishing-report/northwest-zone"
+    },
+    {
+     "title": "Oregon Sport Fishing Regulations, Snake River Zone",
+     "url": "https://www.eregulations.com/oregon/fishing/snake-river-zone"
     },
     {
      "title": "Oregon Sport Fishing Regulations, Southwest Zone",
@@ -3324,6 +3328,102 @@
         ]
        ],
        "text": "2 trout a day, 8 inch minimum, only 1 of them over 20 inches. A rainbow over 16 inches counts as a steelhead, so release it unless it is a hatchery fish and steelhead are open. Bait allowed."
+      }
+     }
+    },
+    "hc1": {
+     "name": "Snake River, Washington line to Dug Bar",
+     "zone": "Snake River",
+     "note": "The east bank is Idaho. Your Oregon license covers you in a boat and on the Oregon bank. On the Idaho bank, and in creeks and sloughs on that side, you need an Idaho license and follow Idaho's rules.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "04-30"
+        ],
+        [
+         "09-01",
+         "12-31"
+        ]
+       ],
+       "text": "September 1 to April 30. Hatchery steelhead only, 3 a day, and 2 a day from September 23 to December 31, 2026. Release wild steelhead. You need a Combined Angling Tag and a Columbia River Basin Endorsement. Barbless hooks only."
+      },
+      "chinook": {
+       "seasons": [
+        [
+         "08-18",
+         "10-31"
+        ]
+       ],
+       "text": "August 18 to October 31: 3 adult Chinook a day, hatchery or wild, and no limit on jacks. You need a Combined Angling Tag and a Columbia River Basin Endorsement. Barbless hooks only."
+      },
+      "coho": {
+       "seasons": [],
+       "text": "Closed all year for coho."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Up to 6 hatchery trout a day, with no minimum length. Release wild trout. A rainbow over 20 inches counts as a steelhead. Fishing for bull trout is closed, so release any you hook."
+      }
+     }
+    },
+    "hc2": {
+     "name": "Snake River, Dug Bar to Hells Canyon Dam",
+     "zone": "Snake River",
+     "note": "The east bank is Idaho. Your Oregon license covers you in a boat and on the Oregon bank. On the Idaho bank, and in creeks and sloughs on that side, you need an Idaho license and follow Idaho's rules.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "04-30"
+        ],
+        [
+         "09-01",
+         "12-31"
+        ]
+       ],
+       "text": "September 1 to April 30. Hatchery steelhead only, 3 a day, and 2 a day from September 23 to December 31, 2026. Release wild steelhead. You need a Combined Angling Tag and a Columbia River Basin Endorsement. Barbless hooks only."
+      },
+      "chinook": {
+       "seasons": [
+        [
+         "04-22",
+         "10-31"
+        ]
+       ],
+       "text": "April 22 to August 17: 4 hatchery Chinook a day, only 2 of them adults. Release wild Chinook. August 18 to October 31: 3 adult Chinook a day, hatchery or wild, and no limit on jacks. You need a Combined Angling Tag and a Columbia River Basin Endorsement. Barbless hooks only.",
+       "periods": [
+        [
+         "04-22",
+         "08-17",
+         "Hatchery Chinook only until August 17."
+        ],
+        [
+         "08-18",
+         "10-31",
+         "Open for hatchery and wild Chinook."
+        ]
+       ]
+      },
+      "coho": {
+       "seasons": [],
+       "text": "Closed all year for coho."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Up to 6 hatchery trout a day, with no minimum length. Release wild trout. A rainbow over 20 inches counts as a steelhead. Fishing for bull trout is closed, so release any you hook."
       }
      }
     },
@@ -7750,6 +7850,51 @@
      ]
     },
     {
+     "section": "hc2",
+     "short": "Closed water below the dam",
+     "text": "All fishing is closed from Hells Canyon Dam down to the cable across the river, about 400 ft below it. The map stops just short of that.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      72.2,
+      72.9
+     ]
+    },
+    {
+     "section": "hc1",
+     "short": "The east bank is Idaho",
+     "text": "On the Idaho bank you need an Idaho license and follow Idaho's rules. In a boat or on the Oregon bank, an Oregon license will do.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      0,
+      21.2
+     ]
+    },
+    {
+     "section": "hc2",
+     "short": "The east bank is Idaho",
+     "text": "On the Idaho bank you need an Idaho license and follow Idaho's rules. In a boat or on the Oregon bank, an Oregon license will do.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      21.2,
+      72.9
+     ]
+    },
+    {
      "section": "ru1",
      "short": "Artificial flies only, with no added weight",
      "text": "From September 1 to October 31 you may fish only with artificial flies, on any rod. Nothing may be added to the line except a bubble or a similar float, so no split shot and no sinking weight.",
@@ -8627,7 +8772,7 @@
   },
   {
    "year": 2027,
-   "zone": "Central, Northeast, Northwest, Southwest and Willamette",
+   "zone": "Central, Northeast, Northwest, Snake River, Southwest and Willamette",
    "checked": "2026-12-29",
    "sources": [
     {
@@ -11905,6 +12050,102 @@
         ]
        ],
        "text": "2 trout a day, 8 inch minimum, only 1 of them over 20 inches. A rainbow over 16 inches counts as a steelhead, so release it unless it is a hatchery fish and steelhead are open. Bait allowed."
+      }
+     }
+    },
+    "hc1": {
+     "name": "Snake River, Washington line to Dug Bar",
+     "zone": "Snake River",
+     "note": "The east bank is Idaho. Your Oregon license covers you in a boat and on the Oregon bank. On the Idaho bank, and in creeks and sloughs on that side, you need an Idaho license and follow Idaho's rules.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "04-30"
+        ],
+        [
+         "09-01",
+         "12-31"
+        ]
+       ],
+       "text": "September 1 to April 30. Hatchery steelhead only, 3 a day. Release wild steelhead. You need a Combined Angling Tag and a Columbia River Basin Endorsement. Barbless hooks only."
+      },
+      "chinook": {
+       "seasons": [
+        [
+         "08-18",
+         "10-31"
+        ]
+       ],
+       "text": "August 18 to October 31: 3 adult Chinook a day, hatchery or wild, and no limit on jacks. You need a Combined Angling Tag and a Columbia River Basin Endorsement. Barbless hooks only."
+      },
+      "coho": {
+       "seasons": [],
+       "text": "Closed all year for coho."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Up to 6 hatchery trout a day, with no minimum length. Release wild trout. A rainbow over 20 inches counts as a steelhead. Fishing for bull trout is closed, so release any you hook."
+      }
+     }
+    },
+    "hc2": {
+     "name": "Snake River, Dug Bar to Hells Canyon Dam",
+     "zone": "Snake River",
+     "note": "The east bank is Idaho. Your Oregon license covers you in a boat and on the Oregon bank. On the Idaho bank, and in creeks and sloughs on that side, you need an Idaho license and follow Idaho's rules.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "04-30"
+        ],
+        [
+         "09-01",
+         "12-31"
+        ]
+       ],
+       "text": "September 1 to April 30. Hatchery steelhead only, 3 a day. Release wild steelhead. You need a Combined Angling Tag and a Columbia River Basin Endorsement. Barbless hooks only."
+      },
+      "chinook": {
+       "seasons": [
+        [
+         "04-22",
+         "10-31"
+        ]
+       ],
+       "text": "April 22 to August 17: 4 hatchery Chinook a day, only 2 of them adults. Release wild Chinook. August 18 to October 31: 3 adult Chinook a day, hatchery or wild, and no limit on jacks. You need a Combined Angling Tag and a Columbia River Basin Endorsement. Barbless hooks only.",
+       "periods": [
+        [
+         "04-22",
+         "08-17",
+         "Hatchery Chinook only until August 17."
+        ],
+        [
+         "08-18",
+         "10-31",
+         "Open for hatchery and wild Chinook."
+        ]
+       ]
+      },
+      "coho": {
+       "seasons": [],
+       "text": "Closed all year for coho."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Up to 6 hatchery trout a day, with no minimum length. Release wild trout. A rainbow over 20 inches counts as a steelhead. Fishing for bull trout is closed, so release any you hook."
       }
      }
     },
@@ -15864,6 +16105,51 @@
      ]
     },
     {
+     "section": "hc2",
+     "short": "Closed water below the dam",
+     "text": "All fishing is closed from Hells Canyon Dam down to the cable across the river, about 400 ft below it. The map stops just short of that.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      72.2,
+      72.9
+     ]
+    },
+    {
+     "section": "hc1",
+     "short": "The east bank is Idaho",
+     "text": "On the Idaho bank you need an Idaho license and follow Idaho's rules. In a boat or on the Oregon bank, an Oregon license will do.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      0,
+      21.2
+     ]
+    },
+    {
+     "section": "hc2",
+     "short": "The east bank is Idaho",
+     "text": "On the Idaho bank you need an Idaho license and follow Idaho's rules. In a boat or on the Oregon bank, an Oregon license will do.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      21.2,
+      72.9
+     ]
+    },
+    {
      "section": "ru1",
      "short": "Artificial flies only, with no added weight",
      "text": "From September 1 to October 31 you may fish only with artificial flies, on any rod. Nothing may be added to the line except a bubble or a similar float, so no split shot and no sinking weight.",
@@ -17390,6 +17676,16 @@
    "yachats",
    0,
    8.6
+  ],
+  "hc1": [
+   "snake",
+   0,
+   21.2
+  ],
+  "hc2": [
+   "snake",
+   21.2,
+   72.9
   ]
  }
 }
