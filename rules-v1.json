@@ -1,6 +1,6 @@
 {
  "format": 1,
- "revision": 18,
+ "revision": 19,
  "checked": "2026-12-31",
  "books": [
   {
@@ -3800,6 +3800,273 @@
       }
      }
     },
+    "cq1": {
+     "name": "Coquille River, mouth to the forks at Myrtle Point",
+     "zone": "Southwest",
+     "note": "Creeks that run in and are not named in the book are closed for salmon and steelhead. They are open for trout May 22 to October 31, and above tidewater only artificial flies and lures are allowed in them until August 31. Ferry Creek at Bandon is closed to all fishing above the Fillmore Street bridge.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead only. Release wild steelhead. 2 adult salmon and steelhead a day combined, or 3 from December 1 to April 30 if at least one is a hatchery steelhead. You need a Combined Angling Tag. Bait allowed."
+      },
+      "chinook": {
+       "seasons": [],
+       "text": "Closed for Chinook unless ODFW opens a season. The book lists none for this river. ODFW allowed hatchery Chinook from September 19 to October 18, 2026, from the Highway 101 bridge up to the Highway 42S bridge at Sturdivant Park.",
+       "uncertain": "ODFW can open a fall season for hatchery Chinook here, so check its updates from September."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery coho only, and only while steelhead are open here. Release wild coho. 2 adult salmon and steelhead a day combined, or 3 from December 1 to April 30 if at least one is a hatchery steelhead. You need a Combined Angling Tag. Bait allowed. From September 19 to October 18, 2026 one wild coho a day could be kept between the same bridges. ODFW decides before September each year whether to open a wild coho season, so check its updates.",
+       "uncertain": "ODFW decides each year whether and where wild coho may be kept in fall, so check its updates."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "2 trout a day, each at least 8 inches long, and only 1 over 20 inches. A rainbow over 16 inches counts as a steelhead. Bait allowed."
+      }
+     }
+    },
+    "sq1": {
+     "name": "South Fork Coquille River, mouth to the Middle Fork",
+     "zone": "Southwest",
+     "note": "Creeks that run in and are not named in the book are closed for salmon and steelhead. They are open for trout May 22 to October 31, and above tidewater only artificial flies and lures are allowed in them until August 31. The Middle Fork has its own rules.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead only. Release wild steelhead. 2 adult salmon and steelhead a day combined, or 3 from December 1 to April 30 if at least one is a hatchery steelhead. You need a Combined Angling Tag. Bait allowed."
+      },
+      "chinook": {
+       "seasons": [],
+       "text": "Closed for Chinook unless ODFW opens a season. The book lists none for this river."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery coho only, and only while steelhead are open here. Release wild coho. 2 adult salmon and steelhead a day combined, or 3 from December 1 to April 30 if at least one is a hatchery steelhead. You need a Combined Angling Tag. Bait allowed. ODFW decides before September each year whether to open a wild coho season, so check its updates.",
+       "uncertain": "ODFW decides each year whether and where wild coho may be kept in fall, so check its updates."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "2 trout a day, each at least 8 inches long, and only 1 over 20 inches. A rainbow over 16 inches counts as a steelhead. Bait allowed."
+      }
+     }
+    },
+    "sq2": {
+     "name": "South Fork Coquille River, Middle Fork to the national forest above Powers",
+     "zone": "Southwest",
+     "note": "Creeks that run in and are not named in the book are closed for salmon and steelhead. They are open for trout May 22 to October 31, and above tidewater only artificial flies and lures are allowed in them until August 31. The Middle Fork has its own rules. Above the national forest boundary, where this map ends, salmon and steelhead are closed and bait is not allowed from May 22 to August 31.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "04-30"
+        ],
+        [
+         "10-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead only. Release wild steelhead. 2 adult salmon and steelhead a day combined, or 3 from December 1 to April 30 if at least one is a hatchery steelhead. You need a Combined Angling Tag. Bait allowed."
+      },
+      "chinook": {
+       "seasons": [],
+       "text": "Closed for Chinook unless ODFW opens a season. The book lists none for this river."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "01-01",
+         "04-30"
+        ],
+        [
+         "10-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery coho only, and only while steelhead are open here. Release wild coho. 2 adult salmon and steelhead a day combined, or 3 from December 1 to April 30 if at least one is a hatchery steelhead. You need a Combined Angling Tag. Bait allowed. ODFW decides before September each year whether to open a wild coho season, so check its updates.",
+       "uncertain": "ODFW decides each year whether and where wild coho may be kept in fall, so check its updates."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "2 trout a day, each at least 8 inches long, and only 1 over 20 inches. A rainbow over 16 inches counts as a steelhead. Bait allowed."
+      }
+     }
+    },
+    "nq1": {
+     "name": "North Fork Coquille River",
+     "zone": "Southwest",
+     "note": "Creeks that run in and are not named in the book are closed for salmon and steelhead. They are open for trout May 22 to October 31, and above tidewater only artificial flies and lures are allowed in them until August 31. Middle Creek is open for hatchery steelhead up to Cherry Creek, January 1 to April 30 and October 1 to December 31, and bait is not allowed in it from May 22 to August 31. The East Fork has its own rules.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "04-30"
+        ],
+        [
+         "10-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead only. Release wild steelhead. 2 adult salmon and steelhead a day combined, or 3 from December 1 to April 30 if at least one is a hatchery steelhead. You need a Combined Angling Tag. Bait allowed."
+      },
+      "chinook": {
+       "seasons": [],
+       "text": "Closed for Chinook unless ODFW opens a season. The book lists none for this river."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "01-01",
+         "04-30"
+        ],
+        [
+         "10-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery coho only, and only while steelhead are open here. Release wild coho. 2 adult salmon and steelhead a day combined, or 3 from December 1 to April 30 if at least one is a hatchery steelhead. You need a Combined Angling Tag. Bait allowed. ODFW decides before September each year whether to open a wild coho season, so check its updates.",
+       "uncertain": "ODFW decides each year whether and where wild coho may be kept in fall, so check its updates."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "2 trout a day, each at least 8 inches long, and only 1 over 20 inches. A rainbow over 16 inches counts as a steelhead. Bait allowed."
+      }
+     }
+    },
+    "eq1": {
+     "name": "East Fork Coquille River, mouth to Brewster Gorge",
+     "zone": "Southwest",
+     "note": "Creeks that run in and are not named in the book are closed for salmon and steelhead. They are open for trout May 22 to October 31, and above tidewater only artificial flies and lures are allowed in them until August 31. Steelhead are closed above a marker at the lower end of Brewster Gorge, about road milepost 23. This map stops a little below it.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "04-30"
+        ],
+        [
+         "10-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead, and wild steelhead up to 1 a day and 3 a year. 2 adult salmon and steelhead a day combined, or 3 from December 1 to April 30 if at least one is a hatchery steelhead. You need a Combined Angling Tag. Bait allowed."
+      },
+      "chinook": {
+       "seasons": [],
+       "text": "Closed for Chinook unless ODFW opens a season. The book lists none for this river."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "01-01",
+         "04-30"
+        ],
+        [
+         "10-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery coho only, and only while steelhead are open here. Release wild coho. 2 adult salmon and steelhead a day combined, or 3 from December 1 to April 30 if at least one is a hatchery steelhead. You need a Combined Angling Tag. Bait allowed. ODFW decides before September each year whether to open a wild coho season, so check its updates.",
+       "uncertain": "ODFW decides each year whether and where wild coho may be kept in fall, so check its updates."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "2 trout a day, each at least 8 inches long, and only 1 over 20 inches. A rainbow over 16 inches counts as a steelhead. Bait allowed."
+      }
+     }
+    },
+    "mq1": {
+     "name": "Middle Fork Coquille River",
+     "zone": "Southwest",
+     "note": "Creeks that run in and are not named in the book are closed for salmon and steelhead. They are open for trout May 22 to October 31, and above tidewater only artificial flies and lures are allowed in them until August 31.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "04-30"
+        ],
+        [
+         "10-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead only. Release wild steelhead. 2 adult salmon and steelhead a day combined, or 3 from December 1 to April 30 if at least one is a hatchery steelhead. You need a Combined Angling Tag. Bait allowed."
+      },
+      "chinook": {
+       "seasons": [],
+       "text": "Closed for Chinook unless ODFW opens a season. The book lists none for this river."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "01-01",
+         "04-30"
+        ],
+        [
+         "10-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery coho only, and only while steelhead are open here. Release wild coho. 2 adult salmon and steelhead a day combined, or 3 from December 1 to April 30 if at least one is a hatchery steelhead. You need a Combined Angling Tag. Bait allowed. ODFW decides before September each year whether to open a wild coho season, so check its updates.",
+       "uncertain": "ODFW decides each year whether and where wild coho may be kept in fall, so check its updates."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "2 trout a day, each at least 8 inches long, and only 1 over 20 inches. A rainbow over 16 inches counts as a steelhead. Bait allowed."
+      }
+     }
+    },
     "c1": {
      "name": "Clackamas River, mouth to River Mill Dam",
      "zone": "Willamette",
@@ -6060,6 +6327,46 @@
      ]
     },
     {
+     "section": "nq1",
+     "name": "LaVerne Falls",
+     "closed": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "species": [
+      "steelhead",
+      "chinook",
+      "coho",
+      "trout"
+     ],
+     "approxRiverMiles": [
+      32.7,
+      32.9
+     ]
+    },
+    {
+     "section": "eq1",
+     "name": "Falls above Dora",
+     "closed": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "species": [
+      "steelhead",
+      "chinook",
+      "coho",
+      "trout"
+     ],
+     "approxRiverMiles": [
+      15.9,
+      17.6
+     ]
+    },
+    {
      "section": "c2",
      "name": "Faraday Powerhouse",
      "closed": [
@@ -7400,6 +7707,21 @@
      "approxRiverMiles": [
       37.2,
       109.99
+     ]
+    },
+    {
+     "section": "eq1",
+     "short": "Closed water near the falls",
+     "text": "All fishing is closed within 200 ft above and below falls near milepost 21 on the county road. The book does not say which falls, so the app closes the water around every steep drop there. Keep 200 ft from any falls.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      15.6,
+      17.9
      ]
     },
     {
@@ -11355,6 +11677,273 @@
       }
      }
     },
+    "cq1": {
+     "name": "Coquille River, mouth to the forks at Myrtle Point",
+     "zone": "Southwest",
+     "note": "Creeks that run in and are not named in the book are closed for salmon and steelhead. They are open for trout May 22 to October 31, and above tidewater only artificial flies and lures are allowed in them until August 31. Ferry Creek at Bandon is closed to all fishing above the Fillmore Street bridge.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead only. Release wild steelhead. 2 adult salmon and steelhead a day combined, or 3 from December 1 to April 30 if at least one is a hatchery steelhead. You need a Combined Angling Tag. Bait allowed."
+      },
+      "chinook": {
+       "seasons": [],
+       "text": "Closed for Chinook unless ODFW opens a season. The book lists none for this river. In fall 2025 and fall 2026 ODFW allowed hatchery Chinook from the Highway 101 bridge up to the Highway 42S bridge at Sturdivant Park.",
+       "uncertain": "ODFW can open a fall season for hatchery Chinook here, so check its updates from September."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery coho only, and only while steelhead are open here. Release wild coho. 2 adult salmon and steelhead a day combined, or 3 from December 1 to April 30 if at least one is a hatchery steelhead. You need a Combined Angling Tag. Bait allowed. ODFW decides before September each year whether to open a wild coho season, so check its updates.",
+       "uncertain": "ODFW decides each year whether and where wild coho may be kept in fall, so check its updates."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "2 trout a day, each at least 8 inches long, and only 1 over 20 inches. A rainbow over 16 inches counts as a steelhead. Bait allowed."
+      }
+     }
+    },
+    "sq1": {
+     "name": "South Fork Coquille River, mouth to the Middle Fork",
+     "zone": "Southwest",
+     "note": "Creeks that run in and are not named in the book are closed for salmon and steelhead. They are open for trout May 22 to October 31, and above tidewater only artificial flies and lures are allowed in them until August 31. The Middle Fork has its own rules.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead only. Release wild steelhead. 2 adult salmon and steelhead a day combined, or 3 from December 1 to April 30 if at least one is a hatchery steelhead. You need a Combined Angling Tag. Bait allowed."
+      },
+      "chinook": {
+       "seasons": [],
+       "text": "Closed for Chinook unless ODFW opens a season. The book lists none for this river."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery coho only, and only while steelhead are open here. Release wild coho. 2 adult salmon and steelhead a day combined, or 3 from December 1 to April 30 if at least one is a hatchery steelhead. You need a Combined Angling Tag. Bait allowed. ODFW decides before September each year whether to open a wild coho season, so check its updates.",
+       "uncertain": "ODFW decides each year whether and where wild coho may be kept in fall, so check its updates."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "2 trout a day, each at least 8 inches long, and only 1 over 20 inches. A rainbow over 16 inches counts as a steelhead. Bait allowed."
+      }
+     }
+    },
+    "sq2": {
+     "name": "South Fork Coquille River, Middle Fork to the national forest above Powers",
+     "zone": "Southwest",
+     "note": "Creeks that run in and are not named in the book are closed for salmon and steelhead. They are open for trout May 22 to October 31, and above tidewater only artificial flies and lures are allowed in them until August 31. The Middle Fork has its own rules. Above the national forest boundary, where this map ends, salmon and steelhead are closed and bait is not allowed from May 22 to August 31.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "04-30"
+        ],
+        [
+         "10-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead only. Release wild steelhead. 2 adult salmon and steelhead a day combined, or 3 from December 1 to April 30 if at least one is a hatchery steelhead. You need a Combined Angling Tag. Bait allowed."
+      },
+      "chinook": {
+       "seasons": [],
+       "text": "Closed for Chinook unless ODFW opens a season. The book lists none for this river."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "01-01",
+         "04-30"
+        ],
+        [
+         "10-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery coho only, and only while steelhead are open here. Release wild coho. 2 adult salmon and steelhead a day combined, or 3 from December 1 to April 30 if at least one is a hatchery steelhead. You need a Combined Angling Tag. Bait allowed. ODFW decides before September each year whether to open a wild coho season, so check its updates.",
+       "uncertain": "ODFW decides each year whether and where wild coho may be kept in fall, so check its updates."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "2 trout a day, each at least 8 inches long, and only 1 over 20 inches. A rainbow over 16 inches counts as a steelhead. Bait allowed."
+      }
+     }
+    },
+    "nq1": {
+     "name": "North Fork Coquille River",
+     "zone": "Southwest",
+     "note": "Creeks that run in and are not named in the book are closed for salmon and steelhead. They are open for trout May 22 to October 31, and above tidewater only artificial flies and lures are allowed in them until August 31. Middle Creek is open for hatchery steelhead up to Cherry Creek, January 1 to April 30 and October 1 to December 31, and bait is not allowed in it from May 22 to August 31. The East Fork has its own rules.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "04-30"
+        ],
+        [
+         "10-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead only. Release wild steelhead. 2 adult salmon and steelhead a day combined, or 3 from December 1 to April 30 if at least one is a hatchery steelhead. You need a Combined Angling Tag. Bait allowed."
+      },
+      "chinook": {
+       "seasons": [],
+       "text": "Closed for Chinook unless ODFW opens a season. The book lists none for this river."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "01-01",
+         "04-30"
+        ],
+        [
+         "10-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery coho only, and only while steelhead are open here. Release wild coho. 2 adult salmon and steelhead a day combined, or 3 from December 1 to April 30 if at least one is a hatchery steelhead. You need a Combined Angling Tag. Bait allowed. ODFW decides before September each year whether to open a wild coho season, so check its updates.",
+       "uncertain": "ODFW decides each year whether and where wild coho may be kept in fall, so check its updates."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "2 trout a day, each at least 8 inches long, and only 1 over 20 inches. A rainbow over 16 inches counts as a steelhead. Bait allowed."
+      }
+     }
+    },
+    "eq1": {
+     "name": "East Fork Coquille River, mouth to Brewster Gorge",
+     "zone": "Southwest",
+     "note": "Creeks that run in and are not named in the book are closed for salmon and steelhead. They are open for trout May 22 to October 31, and above tidewater only artificial flies and lures are allowed in them until August 31. Steelhead are closed above a marker at the lower end of Brewster Gorge, about road milepost 23. This map stops a little below it.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "04-30"
+        ],
+        [
+         "10-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead, and wild steelhead up to 1 a day and 3 a year. 2 adult salmon and steelhead a day combined, or 3 from December 1 to April 30 if at least one is a hatchery steelhead. You need a Combined Angling Tag. Bait allowed."
+      },
+      "chinook": {
+       "seasons": [],
+       "text": "Closed for Chinook unless ODFW opens a season. The book lists none for this river."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "01-01",
+         "04-30"
+        ],
+        [
+         "10-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery coho only, and only while steelhead are open here. Release wild coho. 2 adult salmon and steelhead a day combined, or 3 from December 1 to April 30 if at least one is a hatchery steelhead. You need a Combined Angling Tag. Bait allowed. ODFW decides before September each year whether to open a wild coho season, so check its updates.",
+       "uncertain": "ODFW decides each year whether and where wild coho may be kept in fall, so check its updates."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "2 trout a day, each at least 8 inches long, and only 1 over 20 inches. A rainbow over 16 inches counts as a steelhead. Bait allowed."
+      }
+     }
+    },
+    "mq1": {
+     "name": "Middle Fork Coquille River",
+     "zone": "Southwest",
+     "note": "Creeks that run in and are not named in the book are closed for salmon and steelhead. They are open for trout May 22 to October 31, and above tidewater only artificial flies and lures are allowed in them until August 31.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "04-30"
+        ],
+        [
+         "10-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead only. Release wild steelhead. 2 adult salmon and steelhead a day combined, or 3 from December 1 to April 30 if at least one is a hatchery steelhead. You need a Combined Angling Tag. Bait allowed."
+      },
+      "chinook": {
+       "seasons": [],
+       "text": "Closed for Chinook unless ODFW opens a season. The book lists none for this river."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "01-01",
+         "04-30"
+        ],
+        [
+         "10-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery coho only, and only while steelhead are open here. Release wild coho. 2 adult salmon and steelhead a day combined, or 3 from December 1 to April 30 if at least one is a hatchery steelhead. You need a Combined Angling Tag. Bait allowed. ODFW decides before September each year whether to open a wild coho season, so check its updates.",
+       "uncertain": "ODFW decides each year whether and where wild coho may be kept in fall, so check its updates."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "2 trout a day, each at least 8 inches long, and only 1 over 20 inches. A rainbow over 16 inches counts as a steelhead. Bait allowed."
+      }
+     }
+    },
     "c1": {
      "name": "Clackamas River, mouth to River Mill Dam",
      "zone": "Willamette",
@@ -13220,6 +13809,46 @@
      ]
     },
     {
+     "section": "nq1",
+     "name": "LaVerne Falls",
+     "closed": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "species": [
+      "steelhead",
+      "chinook",
+      "coho",
+      "trout"
+     ],
+     "approxRiverMiles": [
+      32.7,
+      32.9
+     ]
+    },
+    {
+     "section": "eq1",
+     "name": "Falls above Dora",
+     "closed": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "species": [
+      "steelhead",
+      "chinook",
+      "coho",
+      "trout"
+     ],
+     "approxRiverMiles": [
+      15.9,
+      17.6
+     ]
+    },
+    {
      "section": "c2",
      "name": "Faraday Powerhouse",
      "closed": [
@@ -14563,6 +15192,21 @@
      ]
     },
     {
+     "section": "eq1",
+     "short": "Closed water near the falls",
+     "text": "All fishing is closed within 200 ft above and below falls near milepost 21 on the county road. The book does not say which falls, so the app closes the water around every steep drop there. Keep 200 ft from any falls.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      15.6,
+      17.9
+     ]
+    },
+    {
      "section": "s1",
      "short": "Posted spawning closures near here",
      "text": "In Oxbow Park, water within 200 ft of posted Chinook spawning areas is closed September 16 to November 15. Look for ODFW's markers.",
@@ -15320,6 +15964,36 @@
    "umpqua",
    25.7,
    109.99
+  ],
+  "cq1": [
+   "coquille",
+   0,
+   36.4
+  ],
+  "sq1": [
+   "sfcoquille",
+   0,
+   4.7
+  ],
+  "sq2": [
+   "sfcoquille",
+   4.7,
+   36
+  ],
+  "nq1": [
+   "nfcoquille",
+   0,
+   46
+  ],
+  "eq1": [
+   "efcoquille",
+   0,
+   17.9
+  ],
+  "mq1": [
+   "mfcoquille",
+   0,
+   27.5
   ]
  }
 }

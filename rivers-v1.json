@@ -1,11 +1,11 @@
 {
  "format": 1,
- "revision": 24,
- "rules": 18,
+ "revision": 25,
+ "rules": 19,
  "needs": 1,
  "shared": {
-  "path": "rivers/shared-aed3716679a7.json",
-  "sha256": "aed3716679a70a13de4b8a3386ac5ec27f8b7ec23ff6ad7824439f7798ad0e47"
+  "path": "rivers/shared-98dd0ba7aa39.json",
+  "sha256": "98dd0ba7aa399e9e0632428b7cd1b035153f9626eee9a6cc427b1312bffca777"
  },
  "systems": [
   {
@@ -489,6 +489,25 @@
    "data": {
     "path": "rivers/umpqua-9b8ef59e4c42.json",
     "sha256": "9b8ef59e4c4253d1045847d2ed4e4c1575d85cd7aced4f3c97fe0b1515f2641d"
+   }
+  },
+  {
+   "id": "coquille",
+   "rivers": {
+    "coquille": "Coquille River",
+    "sfcoquille": "South Fork Coquille River",
+    "nfcoquille": "North Fork Coquille River",
+    "efcoquille": "East Fork Coquille River",
+    "mfcoquille": "Middle Fork Coquille River"
+   },
+   "needs": 1,
+   "data": {
+    "path": "rivers/coquille-2b717cbd48e1.json",
+    "sha256": "2b717cbd48e1ccfb7939260288aa753b41f6a6018446fa47818cdf4cc3488198"
+   },
+   "land": {
+    "path": "rivers/coquille-land-35bf0333ac19.json",
+    "sha256": "35bf0333ac1981ff001128130e39b2a32fbba7ae434f84eb0bb660dd53858f4a"
    }
   }
  ]
