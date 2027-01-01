@@ -1,6 +1,6 @@
 {
  "format": 1,
- "revision": 26,
+ "revision": 27,
  "rules": 20,
  "needs": 1,
  "shared": {
@@ -31,8 +31,8 @@
    },
    "needs": 1,
    "data": {
-    "path": "rivers/breitenbush-91cbf7538303.json",
-    "sha256": "91cbf753830337068b3e298763b55470245f679ca37f0155bba87481e8c881b4"
+    "path": "rivers/breitenbush-c909cbbf63e3.json",
+    "sha256": "c909cbbf63e3a0d0edaa00f3d69334258b4f73b5aa6744b095482dd908be8b2b"
    },
    "land": {
     "path": "rivers/breitenbush-land-094f67c8818b.json",
@@ -89,8 +89,8 @@
    },
    "needs": 1,
    "data": {
-    "path": "rivers/nestucca-384dfc6aee7d.json",
-    "sha256": "384dfc6aee7dd18f827ed64792c9b35250333bce55d35cf142718d16b067673d"
+    "path": "rivers/nestucca-30ce45ee562b.json",
+    "sha256": "30ce45ee562bbefb10ed109e3fb2a37d36226e114bdd68f55a09677637bad0f6"
    },
    "land": {
     "path": "rivers/nestucca-land-221959f48ecc.json",
@@ -171,8 +171,8 @@
    },
    "needs": 1,
    "data": {
-    "path": "rivers/mckenzie-9e5bb4b474c6.json",
-    "sha256": "9e5bb4b474c6e7e6e76c6ffe78e1afcca8b51298898a2bcd7ef28bddf448d48a"
+    "path": "rivers/mckenzie-f18448b41974.json",
+    "sha256": "f18448b41974a5bdef275d3e86bd9e36c96ef1ff49149ff8b9b7d94a8f047660"
    },
    "land": {
     "path": "rivers/mckenzie-land-24bbee74bf8c.json",
@@ -219,8 +219,8 @@
    },
    "needs": 2,
    "data": {
-    "path": "rivers/alsea-375b78150a87.json",
-    "sha256": "375b78150a87415b2c07f64379e0b72e9a71e464f19bb324f74f921687854757"
+    "path": "rivers/alsea-b7d8547e33c0.json",
+    "sha256": "b7d8547e33c0f8dc80fe9409d774550836b24894489db59dbf3d99a2c0b7ca78"
    },
    "land": {
     "path": "rivers/alsea-land-6c6570fedfa9.json",
@@ -408,8 +408,8 @@
    },
    "needs": 4,
    "data": {
-    "path": "rivers/lowerrogue-845f90329f98.json",
-    "sha256": "845f90329f9819b618c29335af6bfa0c2147a7fa0871a599a93f8a43fdfa4c29"
+    "path": "rivers/lowerrogue-485cf5e56e4f.json",
+    "sha256": "485cf5e56e4fd1fcad07a4599a1b38aff78aa2aaec5d9be44a9b8a3a66a1b702"
    },
    "land": {
     "path": "rivers/lowerrogue-land-51fba5f1cb29.json",
