@@ -1,11 +1,11 @@
 {
  "format": 1,
- "revision": 21,
+ "revision": 22,
  "checked": "2027-01-01",
  "books": [
   {
    "year": 2026,
-   "zone": "Central, Northeast, Northwest, Snake River, Southwest and Willamette",
+   "zone": "Central, Columbia River, Northeast, Northwest, Snake River, Southwest and Willamette",
    "checked": "2026-12-29",
    "sources": [
     {
@@ -15,6 +15,10 @@
     {
      "title": "ODFW in-season updates",
      "url": "https://myodfw.com/articles/regulation-updates"
+    },
+    {
+     "title": "Oregon Sport Fishing Regulations, Columbia River Zone",
+     "url": "https://www.eregulations.com/oregon/fishing/columbia-river-zone"
     },
     {
      "title": "Oregon Sport Fishing Regulations, Northeast Zone",
@@ -265,6 +269,174 @@
         ]
        ],
        "text": "Catch and release only. Artificial flies and lures only."
+      }
+     }
+    },
+    "co1": {
+     "name": "Columbia River, Buoy 10 to Tongue Point",
+     "zone": "Columbia River",
+     "note": "A license from Oregon or Washington is good in a boat, as long as the season is open in that state. Follow the rules of the state whose water you are in, and keep one daily limit for the whole river. You need an Oregon license to fish from the Oregon bank, and to land fish in Oregon by boat unless you live in Washington. On the Washington bank and in its creeks and sloughs you need a Washington license.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ],
+        [
+         "11-01",
+         "12-31"
+        ]
+       ],
+       "text": "November 1 to March 31. Hatchery steelhead only, 2 adult salmon and steelhead a day in all. Release wild steelhead. You need a Combined Angling Tag and a Columbia River Basin Endorsement. Barbless hooks only.",
+       "uncertain": "Oregon and Washington open, change and close salmon and steelhead seasons here by notice during the year. Check ODFW’s updates right before you go."
+      },
+      "chinook": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ]
+       ],
+       "text": "January 1 to March 31. Hatchery Chinook only, 2 adult salmon and steelhead a day in all, and 5 jacks. A jack is 12 to 24 inches. Once you have kept 2 adult salmon or steelhead, stop fishing for jacks. Any other season is set by notice. You need a Combined Angling Tag and a Columbia River Basin Endorsement. Barbless hooks only.",
+       "uncertain": "Oregon and Washington open, change and close salmon and steelhead seasons here by notice during the year. Check ODFW’s updates right before you go."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "11-01",
+         "12-31"
+        ]
+       ],
+       "text": "By notice, November 1 to December 31, 2026: hatchery coho, 2 adult salmon and steelhead a day in all. Release every Chinook then. You need a Combined Angling Tag and a Columbia River Basin Endorsement. Barbless hooks only.",
+       "uncertain": "Oregon and Washington open, change and close salmon and steelhead seasons here by notice during the year. Check ODFW’s updates right before you go."
+      },
+      "trout": {
+       "seasons": [],
+       "text": "Closed all year for trout."
+      }
+     }
+    },
+    "co2": {
+     "name": "Columbia River, Tongue Point to the I-5 bridge",
+     "zone": "Columbia River",
+     "note": "A license from Oregon or Washington is good in a boat, as long as the season is open in that state. Follow the rules of the state whose water you are in, and keep one daily limit for the whole river. You need an Oregon license to fish from the Oregon bank, and to land fish in Oregon by boat unless you live in Washington. On the Washington bank and in its creeks and sloughs you need a Washington license.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ],
+        [
+         "05-16",
+         "07-31"
+        ],
+        [
+         "11-01",
+         "12-31"
+        ]
+       ],
+       "text": "January 1 to March 31, May 16 to July 31 and November 1 to December 31. Hatchery steelhead only, 2 adult salmon and steelhead a day in all. Release wild steelhead. You need a Combined Angling Tag and a Columbia River Basin Endorsement. Barbless hooks only.",
+       "uncertain": "Oregon and Washington open, change and close salmon and steelhead seasons here by notice during the year. Check ODFW’s updates right before you go."
+      },
+      "chinook": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ],
+        [
+         "05-16",
+         "07-31"
+        ]
+       ],
+       "text": "January 1 to March 31: hatchery Chinook only, 2 adult salmon and steelhead a day in all, and 5 jacks. May 16 to July 31: hatchery jacks only, 5 a day, so release every adult. A jack is 12 to 24 inches. Once you have kept 2 adult salmon or steelhead, stop fishing for jacks. Any other season is set by notice. You need a Combined Angling Tag and a Columbia River Basin Endorsement. Barbless hooks only.",
+       "periods": [
+        [
+         "01-01",
+         "03-31",
+         "Hatchery Chinook only, 2 adult salmon and steelhead a day in all, and 5 jacks. A jack is 12 to 24 inches. Once you have kept 2 adult salmon or steelhead, stop fishing for jacks."
+        ],
+        [
+         "05-16",
+         "07-31",
+         "Hatchery jacks only, 5 a day. Release every adult Chinook. A jack is 12 to 24 inches. Once you have kept 2 adult salmon or steelhead, stop fishing for jacks."
+        ]
+       ],
+       "uncertain": "Oregon and Washington open, change and close salmon and steelhead seasons here by notice during the year. Check ODFW’s updates right before you go."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "11-01",
+         "12-31"
+        ]
+       ],
+       "text": "By notice, November 1 to December 31, 2026: hatchery coho, 2 adult salmon and steelhead a day in all. Release every Chinook then. You need a Combined Angling Tag and a Columbia River Basin Endorsement. Barbless hooks only.",
+       "uncertain": "Oregon and Washington open, change and close salmon and steelhead seasons here by notice during the year. Check ODFW’s updates right before you go."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ],
+        [
+         "05-22",
+         "12-31"
+        ]
+       ],
+       "text": "January 1 to March 31 and May 22 to December 31. Hatchery cutthroat only, 2 a day, at least 12 inches. Barbless hooks only. Fishing for bull trout is closed."
+      }
+     }
+    },
+    "co3": {
+     "name": "Columbia River, I-5 bridge to Bonneville Dam",
+     "zone": "Columbia River",
+     "note": "A license from Oregon or Washington is good in a boat, as long as the season is open in that state. Follow the rules of the state whose water you are in, and keep one daily limit for the whole river. You need an Oregon license to fish from the Oregon bank, and to land fish in Oregon by boat unless you live in Washington. On the Washington bank and in its creeks and sloughs you need a Washington license.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ],
+        [
+         "06-16",
+         "07-31"
+        ],
+        [
+         "11-01",
+         "12-31"
+        ]
+       ],
+       "text": "January 1 to March 31, June 16 to July 31 and November 1 to December 31. Hatchery steelhead only, 2 adult salmon and steelhead a day in all. Release wild steelhead. You need a Combined Angling Tag and a Columbia River Basin Endorsement. Barbless hooks only.",
+       "uncertain": "Oregon and Washington open, change and close salmon and steelhead seasons here by notice during the year. Check ODFW’s updates right before you go."
+      },
+      "chinook": {
+       "seasons": [
+        [
+         "06-16",
+         "07-31"
+        ]
+       ],
+       "text": "June 16 to July 31: hatchery jacks only, 5 a day, so release every adult. A jack is 12 to 24 inches. Once you have kept 2 adult salmon or steelhead, stop fishing for jacks. Any other season is set by notice. You need a Combined Angling Tag and a Columbia River Basin Endorsement. Barbless hooks only.",
+       "uncertain": "Oregon and Washington open, change and close salmon and steelhead seasons here by notice during the year. Check ODFW’s updates right before you go."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "11-01",
+         "12-31"
+        ]
+       ],
+       "text": "By notice, November 1 to December 31, 2026: hatchery coho, 2 adult salmon and steelhead a day in all. Release every Chinook then. You need a Combined Angling Tag and a Columbia River Basin Endorsement. Barbless hooks only.",
+       "uncertain": "Oregon and Washington open, change and close salmon and steelhead seasons here by notice during the year. Check ODFW’s updates right before you go."
+      },
+      "trout": {
+       "seasons": [],
+       "text": "Closed all year for trout."
       }
      }
     },
@@ -6075,6 +6247,66 @@
      ]
     },
     {
+     "section": "co1",
+     "name": "Youngs Bay Control Zone, on the Oregon side",
+     "closed": [
+      [
+       "08-01",
+       "09-15"
+      ]
+     ],
+     "species": [
+      "steelhead",
+      "chinook",
+      "coho",
+      "trout"
+     ],
+     "approxRiverMiles": [
+      6.7,
+      9.9
+     ]
+    },
+    {
+     "section": "co3",
+     "name": "Channel behind Sand Island at Rooster Rock",
+     "closed": [
+      [
+       "01-01",
+       "04-30"
+      ]
+     ],
+     "species": [
+      "steelhead",
+      "chinook",
+      "coho",
+      "trout"
+     ],
+     "approxRiverMiles": [
+      126.1,
+      128.1
+     ]
+    },
+    {
+     "section": "co3",
+     "name": "Mouth of Tanner Creek, out to the middle of the river",
+     "closed": [
+      [
+       "08-16",
+       "10-15"
+      ]
+     ],
+     "species": [
+      "steelhead",
+      "chinook",
+      "coho",
+      "trout"
+     ],
+     "approxRiverMiles": [
+      140.1,
+      140.4
+     ]
+    },
+    {
      "section": "um1",
      "name": "Spring Chinook closed from May 30, 2026",
      "closed": [
@@ -7441,6 +7673,96 @@
      ]
     },
     {
+     "section": "co2",
+     "short": "Keep fish you must release in the water",
+     "text": "February 15 to June 15, in a boat under 30 ft, do not lift a salmon or steelhead out of the water if you must release it.",
+     "dates": [
+      [
+       "02-15",
+       "06-15"
+      ]
+     ],
+     "approxRiverMiles": [
+      14.8,
+      102.5
+     ]
+    },
+    {
+     "section": "co3",
+     "short": "Keep fish you must release in the water",
+     "text": "February 15 to June 15, in a boat under 30 ft, do not lift a salmon or steelhead out of the water if you must release it.",
+     "dates": [
+      [
+       "02-15",
+       "06-15"
+      ]
+     ],
+     "approxRiverMiles": [
+      102.5,
+      141.7
+     ]
+    },
+    {
+     "section": "co2",
+     "short": "Big Creek railroad trestle closed",
+     "text": "No fishing from the Big Creek railroad trestle, August 16 to October 15.",
+     "dates": [
+      [
+       "08-16",
+       "10-15"
+      ]
+     ],
+     "approxRiverMiles": [
+      22,
+      27
+     ]
+    },
+    {
+     "section": "co3",
+     "short": "No salmon fishing from a boat",
+     "text": "November 1 to December 31, no salmon fishing from anything that floats between Beacon Rock and the dam.",
+     "dates": [
+      [
+       "11-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      137.1,
+      141.7
+     ]
+    },
+    {
+     "section": "co3",
+     "short": "No fishing from a boat",
+     "text": "No fishing from anything that floats between the dam and a line from the west tip of Robins Island to just above the Hamilton Island boat ramp. Signs mark both ends.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      140.3,
+      141.7
+     ]
+    },
+    {
+     "section": "co3",
+     "short": "Closed banks near the dam",
+     "text": "No fishing from parts of Bradford Island and Robins Island, or inside the south navigation lock. Look for the markers.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      140.4,
+      141.7
+     ]
+    },
+    {
      "section": "um1",
      "short": "Little water in summer",
      "text": "Farms take most of the river in summer. Near the mouth it usually runs at about 80 cfs in early August, so expect shallow, warm water and few fish.",
@@ -8772,7 +9094,7 @@
   },
   {
    "year": 2027,
-   "zone": "Central, Northeast, Northwest, Snake River, Southwest and Willamette",
+   "zone": "Central, Columbia River, Northeast, Northwest, Snake River, Southwest and Willamette",
    "checked": "2026-12-29",
    "sources": [
     {
@@ -9004,6 +9326,159 @@
         ]
        ],
        "text": "Catch and release only. Artificial flies and lures only."
+      }
+     }
+    },
+    "co1": {
+     "name": "Columbia River, Buoy 10 to Tongue Point",
+     "zone": "Columbia River",
+     "note": "A license from Oregon or Washington is good in a boat, as long as the season is open in that state. Follow the rules of the state whose water you are in, and keep one daily limit for the whole river. You need an Oregon license to fish from the Oregon bank, and to land fish in Oregon by boat unless you live in Washington. On the Washington bank and in its creeks and sloughs you need a Washington license.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ],
+        [
+         "11-01",
+         "12-31"
+        ]
+       ],
+       "text": "November 1 to March 31. Hatchery steelhead only, 2 adult salmon and steelhead a day in all. Release wild steelhead. You need a Combined Angling Tag and a Columbia River Basin Endorsement. Barbless hooks only.",
+       "uncertain": "Oregon and Washington open, change and close salmon and steelhead seasons here by notice during the year. Check ODFW’s updates right before you go."
+      },
+      "chinook": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ]
+       ],
+       "text": "January 1 to March 31. Hatchery Chinook only, 2 adult salmon and steelhead a day in all, and 5 jacks. A jack is 12 to 24 inches. Once you have kept 2 adult salmon or steelhead, stop fishing for jacks. Any other season is set by notice. You need a Combined Angling Tag and a Columbia River Basin Endorsement. Barbless hooks only.",
+       "uncertain": "Oregon and Washington open, change and close salmon and steelhead seasons here by notice during the year. Check ODFW’s updates right before you go."
+      },
+      "coho": {
+       "seasons": [],
+       "text": "Closed unless a notice opens it, which usually happens in late summer and fall.",
+       "uncertain": "Oregon and Washington open, change and close salmon and steelhead seasons here by notice during the year. Check ODFW’s updates right before you go."
+      },
+      "trout": {
+       "seasons": [],
+       "text": "Closed all year for trout."
+      }
+     }
+    },
+    "co2": {
+     "name": "Columbia River, Tongue Point to the I-5 bridge",
+     "zone": "Columbia River",
+     "note": "A license from Oregon or Washington is good in a boat, as long as the season is open in that state. Follow the rules of the state whose water you are in, and keep one daily limit for the whole river. You need an Oregon license to fish from the Oregon bank, and to land fish in Oregon by boat unless you live in Washington. On the Washington bank and in its creeks and sloughs you need a Washington license.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ],
+        [
+         "05-16",
+         "07-31"
+        ],
+        [
+         "11-01",
+         "12-31"
+        ]
+       ],
+       "text": "January 1 to March 31, May 16 to July 31 and November 1 to December 31. Hatchery steelhead only, 2 adult salmon and steelhead a day in all. Release wild steelhead. You need a Combined Angling Tag and a Columbia River Basin Endorsement. Barbless hooks only.",
+       "uncertain": "Oregon and Washington open, change and close salmon and steelhead seasons here by notice during the year. Check ODFW’s updates right before you go."
+      },
+      "chinook": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ],
+        [
+         "05-16",
+         "07-31"
+        ]
+       ],
+       "text": "January 1 to March 31: hatchery Chinook only, 2 adult salmon and steelhead a day in all, and 5 jacks. May 16 to July 31: hatchery jacks only, 5 a day, so release every adult. A jack is 12 to 24 inches. Once you have kept 2 adult salmon or steelhead, stop fishing for jacks. Any other season is set by notice. You need a Combined Angling Tag and a Columbia River Basin Endorsement. Barbless hooks only.",
+       "periods": [
+        [
+         "01-01",
+         "03-31",
+         "Hatchery Chinook only, 2 adult salmon and steelhead a day in all, and 5 jacks. A jack is 12 to 24 inches. Once you have kept 2 adult salmon or steelhead, stop fishing for jacks."
+        ],
+        [
+         "05-16",
+         "07-31",
+         "Hatchery jacks only, 5 a day. Release every adult Chinook. A jack is 12 to 24 inches. Once you have kept 2 adult salmon or steelhead, stop fishing for jacks."
+        ]
+       ],
+       "uncertain": "Oregon and Washington open, change and close salmon and steelhead seasons here by notice during the year. Check ODFW’s updates right before you go."
+      },
+      "coho": {
+       "seasons": [],
+       "text": "Closed unless a notice opens it, which usually happens in late summer and fall.",
+       "uncertain": "Oregon and Washington open, change and close salmon and steelhead seasons here by notice during the year. Check ODFW’s updates right before you go."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ],
+        [
+         "05-22",
+         "12-31"
+        ]
+       ],
+       "text": "January 1 to March 31 and May 22 to December 31. Hatchery cutthroat only, 2 a day, at least 12 inches. Barbless hooks only. Fishing for bull trout is closed."
+      }
+     }
+    },
+    "co3": {
+     "name": "Columbia River, I-5 bridge to Bonneville Dam",
+     "zone": "Columbia River",
+     "note": "A license from Oregon or Washington is good in a boat, as long as the season is open in that state. Follow the rules of the state whose water you are in, and keep one daily limit for the whole river. You need an Oregon license to fish from the Oregon bank, and to land fish in Oregon by boat unless you live in Washington. On the Washington bank and in its creeks and sloughs you need a Washington license.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ],
+        [
+         "06-16",
+         "07-31"
+        ],
+        [
+         "11-01",
+         "12-31"
+        ]
+       ],
+       "text": "January 1 to March 31, June 16 to July 31 and November 1 to December 31. Hatchery steelhead only, 2 adult salmon and steelhead a day in all. Release wild steelhead. You need a Combined Angling Tag and a Columbia River Basin Endorsement. Barbless hooks only.",
+       "uncertain": "Oregon and Washington open, change and close salmon and steelhead seasons here by notice during the year. Check ODFW’s updates right before you go."
+      },
+      "chinook": {
+       "seasons": [
+        [
+         "06-16",
+         "07-31"
+        ]
+       ],
+       "text": "June 16 to July 31: hatchery jacks only, 5 a day, so release every adult. A jack is 12 to 24 inches. Once you have kept 2 adult salmon or steelhead, stop fishing for jacks. Any other season is set by notice. You need a Combined Angling Tag and a Columbia River Basin Endorsement. Barbless hooks only.",
+       "uncertain": "Oregon and Washington open, change and close salmon and steelhead seasons here by notice during the year. Check ODFW’s updates right before you go."
+      },
+      "coho": {
+       "seasons": [],
+       "text": "Closed unless a notice opens it, which usually happens in late summer and fall.",
+       "uncertain": "Oregon and Washington open, change and close salmon and steelhead seasons here by notice during the year. Check ODFW’s updates right before you go."
+      },
+      "trout": {
+       "seasons": [],
+       "text": "Closed all year for trout."
       }
      }
     },
@@ -14744,6 +15219,66 @@
      ]
     },
     {
+     "section": "co1",
+     "name": "Youngs Bay Control Zone, on the Oregon side",
+     "closed": [
+      [
+       "08-01",
+       "09-15"
+      ]
+     ],
+     "species": [
+      "steelhead",
+      "chinook",
+      "coho",
+      "trout"
+     ],
+     "approxRiverMiles": [
+      6.7,
+      9.9
+     ]
+    },
+    {
+     "section": "co3",
+     "name": "Channel behind Sand Island at Rooster Rock",
+     "closed": [
+      [
+       "01-01",
+       "04-30"
+      ]
+     ],
+     "species": [
+      "steelhead",
+      "chinook",
+      "coho",
+      "trout"
+     ],
+     "approxRiverMiles": [
+      126.1,
+      128.1
+     ]
+    },
+    {
+     "section": "co3",
+     "name": "Mouth of Tanner Creek, out to the middle of the river",
+     "closed": [
+      [
+       "08-16",
+       "10-15"
+      ]
+     ],
+     "species": [
+      "steelhead",
+      "chinook",
+      "coho",
+      "trout"
+     ],
+     "approxRiverMiles": [
+      140.1,
+      140.4
+     ]
+    },
+    {
      "section": "jd2",
      "name": "Tumwater Falls, from a quarter mile below to 200 ft above",
      "closed": [
@@ -15693,6 +16228,96 @@
      "approxRiverMiles": [
       69.7,
       101.6
+     ]
+    },
+    {
+     "section": "co2",
+     "short": "Keep fish you must release in the water",
+     "text": "February 15 to June 15, in a boat under 30 ft, do not lift a salmon or steelhead out of the water if you must release it.",
+     "dates": [
+      [
+       "02-15",
+       "06-15"
+      ]
+     ],
+     "approxRiverMiles": [
+      14.8,
+      102.5
+     ]
+    },
+    {
+     "section": "co3",
+     "short": "Keep fish you must release in the water",
+     "text": "February 15 to June 15, in a boat under 30 ft, do not lift a salmon or steelhead out of the water if you must release it.",
+     "dates": [
+      [
+       "02-15",
+       "06-15"
+      ]
+     ],
+     "approxRiverMiles": [
+      102.5,
+      141.7
+     ]
+    },
+    {
+     "section": "co2",
+     "short": "Big Creek railroad trestle closed",
+     "text": "No fishing from the Big Creek railroad trestle, August 16 to October 15.",
+     "dates": [
+      [
+       "08-16",
+       "10-15"
+      ]
+     ],
+     "approxRiverMiles": [
+      22,
+      27
+     ]
+    },
+    {
+     "section": "co3",
+     "short": "No salmon fishing from a boat",
+     "text": "November 1 to December 31, no salmon fishing from anything that floats between Beacon Rock and the dam.",
+     "dates": [
+      [
+       "11-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      137.1,
+      141.7
+     ]
+    },
+    {
+     "section": "co3",
+     "short": "No fishing from a boat",
+     "text": "No fishing from anything that floats between the dam and a line from the west tip of Robins Island to just above the Hamilton Island boat ramp. Signs mark both ends.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      140.3,
+      141.7
+     ]
+    },
+    {
+     "section": "co3",
+     "short": "Closed banks near the dam",
+     "text": "No fishing from parts of Bradford Island and Robins Island, or inside the south navigation lock. Look for the markers.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      140.4,
+      141.7
      ]
     },
     {
@@ -17064,6 +17689,14 @@
    "short": "Part of the land here is closed",
    "text": "The camping area at John Day Crossing, on McDonald Ferry Road just below McDonald Crossing, is still closed after the 2026 fires. The Bureau of Land Management gives no end date and no map, so stay out of posted areas.",
    "url": "https://www.blm.gov/sites/default/files/docs/2026-09/orwa-fpo-pri-090426.pdf"
+  },
+  {
+   "river": "columbia",
+   "lo": 116.6,
+   "hi": 121,
+   "short": "Part of the land here is closed",
+   "text": "Part of the Sandy River Delta is closed. The state has shut its own land by the mouth of the Sandy, about 50 acres with the islands, through January 31, 2027. It has extended this before, so check its page after that too. It gives no map of which ground that is, so stay out of posted areas.",
+   "url": "https://www.oregon.gov/dsl/waterways/Pages/sandy-river-delta.aspx"
   }
  ],
  "spans": {
@@ -17686,6 +18319,21 @@
    "snake",
    21.2,
    72.9
+  ],
+  "co1": [
+   "columbia",
+   0,
+   14.8
+  ],
+  "co2": [
+   "columbia",
+   14.8,
+   102.5
+  ],
+  "co3": [
+   "columbia",
+   102.5,
+   141.7
   ]
  }
 }

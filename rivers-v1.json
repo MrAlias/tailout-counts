@@ -1,11 +1,11 @@
 {
  "format": 1,
- "revision": 28,
- "rules": 21,
+ "revision": 29,
+ "rules": 22,
  "needs": 1,
  "shared": {
-  "path": "rivers/shared-1dd01ebab629.json",
-  "sha256": "1dd01ebab629862c41534daf0bae3df1a9fa0d8d0a11952bdb899cf991944216"
+  "path": "rivers/shared-f594a657a615.json",
+  "sha256": "f594a657a615f0ef27e39d1e90b7d43ffa3c4f01d2141b417c195ab401cb5951"
  },
  "systems": [
   {
@@ -46,8 +46,8 @@
    },
    "needs": 1,
    "data": {
-    "path": "rivers/sandy-ffc7b281596a.json",
-    "sha256": "ffc7b281596a7ee08835a85e32b2850b80cf1377b1c9365df470514948f98c98"
+    "path": "rivers/sandy-8279c809cee5.json",
+    "sha256": "8279c809cee502f6d794a31cb94dca700e19ad087e6e2d2dc36d62040a00b2b2"
    },
    "land": {
     "path": "rivers/sandy-land-f82034ceabfc.json",
@@ -574,6 +574,21 @@
    "data": {
     "path": "rivers/snake-f96317131c64.json",
     "sha256": "f96317131c64e02985383e0f01f6da89c052db6ce9e23eaf58cdf7f7bb0be0e6"
+   }
+  },
+  {
+   "id": "columbia",
+   "rivers": {
+    "columbia": "Columbia River"
+   },
+   "needs": 5,
+   "data": {
+    "path": "rivers/columbia-91ef53cff084.json",
+    "sha256": "91ef53cff084fe72b400147cbcc8f5aa5df6084e15747f363748295e4ed10284"
+   },
+   "land": {
+    "path": "rivers/columbia-land-70fb447a4343.json",
+    "sha256": "70fb447a4343b41f0b6d8c80c718d05d3706a514e1be04b26bac17a4652896e6"
    }
   }
  ]
