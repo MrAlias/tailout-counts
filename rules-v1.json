@@ -1,6 +1,6 @@
 {
  "format": 1,
- "revision": 17,
+ "revision": 18,
  "checked": "2026-12-31",
  "books": [
   {
@@ -3461,6 +3461,345 @@
       }
      }
     },
+    "su1": {
+     "name": "South Umpqua River, mouth to the Jackson Creek bridge",
+     "zone": "Southwest",
+     "note": "Closed to all fishing from May 1 to 21 and from September 16 to November 30. Jackson Creek and the river above its bridge are closed all year. Other side streams are open only for trout, May 22 to September 15, catch and release, with artificial flies and lures only. Cow Creek has its own rules.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "04-30"
+        ],
+        [
+         "12-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead only. Release wild steelhead. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. Bait allowed."
+      },
+      "chinook": {
+       "seasons": [],
+       "text": "Closed all year for Chinook."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "01-01",
+         "04-30"
+        ],
+        [
+         "12-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery coho only. Release wild coho. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. Bait allowed."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "09-15"
+        ]
+       ],
+       "text": "Catch and release only. Bait allowed."
+      }
+     }
+    },
+    "up1": {
+     "name": "Umpqua River, mouth to the Scottsburg Bridge",
+     "zone": "Southwest",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead only. Release wild steelhead. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. Bait allowed."
+      },
+      "chinook": {
+       "seasons": [
+        [
+         "02-01",
+         "11-30"
+        ]
+       ],
+       "text": "Hatchery Chinook only from February 1 to June 30. From July 1 to November 30 ODFW sets each year how many wild Chinook you may keep and on which days. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. Bait allowed.",
+       "periods": [
+        [
+         "02-01",
+         "06-30",
+         "Hatchery Chinook only. Release wild Chinook."
+        ],
+        [
+         "07-01",
+         "11-30",
+         "Hatchery Chinook, and wild ones where ODFW allows it that year."
+        ]
+       ],
+       "uncertain": "ODFW sets the season and limits for wild Chinook each year, so check its updates before you keep one."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery coho only. Release wild coho. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. Bait allowed. ODFW decides before September each year whether to open a wild coho season, so check its updates."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "Release all rainbow and cutthroat trout. Bait allowed."
+      }
+     }
+    },
+    "up2": {
+     "name": "Umpqua River, Scottsburg Bridge to the forks",
+     "zone": "Southwest",
+     "note": "From June 1 to September 30 all fishing is closed within 200 ft of the mouth of every side stream, and 200 ft up the side stream.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead only. Release wild steelhead. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. Bait allowed."
+      },
+      "chinook": {
+       "seasons": [
+        [
+         "02-01",
+         "11-30"
+        ]
+       ],
+       "text": "Hatchery Chinook only from February 1 to June 30. From July 1 to November 30 ODFW sets each year how many wild Chinook you may keep and on which days. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. Bait allowed.",
+       "periods": [
+        [
+         "02-01",
+         "06-30",
+         "Hatchery Chinook only. Release wild Chinook."
+        ],
+        [
+         "07-01",
+         "11-30",
+         "Hatchery Chinook, and wild ones where ODFW allows it that year."
+        ]
+       ],
+       "uncertain": "ODFW sets the season and limits for wild Chinook each year, so check its updates before you keep one."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery coho only. Release wild coho. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. Bait allowed. ODFW decides before September each year whether to open a wild coho season, so check its updates."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "Release all rainbow and cutthroat trout. Bait allowed."
+      }
+     }
+    },
+    "nu1": {
+     "name": "North Umpqua River, mouth to Winchester Dam",
+     "zone": "Southwest",
+     "note": "Side streams are open only for trout, May 22 to September 15, catch and release, with artificial flies and lures only.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead only. Release wild steelhead. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. Bait allowed.",
+       "uncertain": "From June 15 ODFW can close this river for the rest of the summer and fall when too few wild summer steelhead pass Winchester Dam. It did in 2021, 2023 and 2026. Check its updates before you go."
+      },
+      "chinook": {
+       "seasons": [
+        [
+         "02-01",
+         "06-30"
+        ]
+       ],
+       "text": "Hatchery or wild Chinook. No more than 1 wild adult a day and 10 for the season. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. Bait allowed.",
+       "uncertain": "ODFW sets the limit for wild Chinook each year, so check its updates before you keep one."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery coho only. Release wild coho. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. Bait allowed.",
+       "uncertain": "From June 15 ODFW can close this river for the rest of the summer and fall when too few wild summer steelhead pass Winchester Dam. It did in 2021, 2023 and 2026. Check its updates before you go."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "Catch and release only. Bait allowed.",
+       "uncertain": "From June 15 ODFW can close this river for the rest of the summer and fall when too few wild summer steelhead pass Winchester Dam. It did in 2021, 2023 and 2026. Check its updates before you go."
+      }
+     }
+    },
+    "nu2": {
+     "name": "North Umpqua River, Winchester Dam to the Lone Rock boat slide",
+     "zone": "Southwest",
+     "note": "Side streams are open only for trout, May 22 to September 15, catch and release, with artificial flies and lures only.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead only. Release wild steelhead. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. Bait allowed.",
+       "uncertain": "From June 15 ODFW can close this river for the rest of the summer and fall when too few wild summer steelhead pass Winchester Dam. It did in 2021, 2023 and 2026. Check its updates before you go."
+      },
+      "chinook": {
+       "seasons": [
+        [
+         "02-01",
+         "06-30"
+        ]
+       ],
+       "text": "Hatchery or wild Chinook. No more than 1 wild adult a day and 10 for the season. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. Bait allowed.",
+       "uncertain": "ODFW sets the limit for wild Chinook each year, so check its updates before you keep one."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery coho only. Release wild coho. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. Bait allowed.",
+       "uncertain": "From June 15 ODFW can close this river for the rest of the summer and fall when too few wild summer steelhead pass Winchester Dam. It did in 2021, 2023 and 2026. Check its updates before you go."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "Catch and release only. Bait allowed.",
+       "uncertain": "From June 15 ODFW can close this river for the rest of the summer and fall when too few wild summer steelhead pass Winchester Dam. It did in 2021, 2023 and 2026. Check its updates before you go."
+      }
+     }
+    },
+    "nu3": {
+     "name": "North Umpqua River, Lone Rock boat slide to Deadline Falls",
+     "zone": "Southwest",
+     "note": "No fishing from a boat or any floating device. From March 1 to July 31 use a leader 18 to 36 inches long and one single-point hook with a gap of 3/4 inch or less, and keep any weight at least 18 inches above the lure or bait. Side streams are closed.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead only. Release wild steelhead. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. Bait allowed.",
+       "uncertain": "From June 15 ODFW can close this river for the rest of the summer and fall when too few wild summer steelhead pass Winchester Dam. It did in 2021, 2023 and 2026. Check its updates before you go."
+      },
+      "chinook": {
+       "seasons": [
+        [
+         "02-01",
+         "06-30"
+        ]
+       ],
+       "text": "Hatchery or wild Chinook. No more than 1 wild adult a day and 10 for the season. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. Bait allowed.",
+       "uncertain": "ODFW sets the limit for wild Chinook each year, so check its updates before you keep one."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery coho only. Release wild coho. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. Bait allowed.",
+       "uncertain": "From June 15 ODFW can close this river for the rest of the summer and fall when too few wild summer steelhead pass Winchester Dam. It did in 2021, 2023 and 2026. Check its updates before you go."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "Catch and release only. Bait allowed.",
+       "uncertain": "From June 15 ODFW can close this river for the rest of the summer and fall when too few wild summer steelhead pass Winchester Dam. It did in 2021, 2023 and 2026. Check its updates before you go."
+      }
+     }
+    },
+    "nu4": {
+     "name": "North Umpqua River, Deadline Falls to Soda Springs Dam",
+     "zone": "Southwest",
+     "note": "No fishing from a boat or any floating device. Side streams are closed.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead only. Release wild steelhead. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. A stricter gear limit holds all year, shown as a warning.",
+       "uncertain": "From June 15 ODFW can close this river for the rest of the summer and fall when too few wild summer steelhead pass Winchester Dam. It did in 2021, 2023 and 2026. Check its updates before you go."
+      },
+      "chinook": {
+       "seasons": [],
+       "text": "Closed all year for Chinook."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery coho only. Release wild coho. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. A stricter gear limit holds all year, shown as a warning.",
+       "uncertain": "From June 15 ODFW can close this river for the rest of the summer and fall when too few wild summer steelhead pass Winchester Dam. It did in 2021, 2023 and 2026. Check its updates before you go."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "Catch and release only. A stricter gear limit holds all year, shown as a warning.",
+       "uncertain": "From June 15 ODFW can close this river for the rest of the summer and fall when too few wild summer steelhead pass Winchester Dam. It did in 2021, 2023 and 2026. Check its updates before you go."
+      }
+     }
+    },
     "c1": {
      "name": "Clackamas River, mouth to River Mill Dam",
      "zone": "Willamette",
@@ -5349,6 +5688,378 @@
      ]
     },
     {
+     "section": "nu1",
+     "name": "Old Highway 99 bridge to above Winchester Dam",
+     "closed": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "species": [
+      "steelhead",
+      "chinook",
+      "coho",
+      "trout"
+     ],
+     "approxRiverMiles": [
+      6.9,
+      7.1
+     ]
+    },
+    {
+     "section": "nu3",
+     "name": "Rock Creek to Deadline Falls",
+     "closed": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "species": [
+      "steelhead",
+      "chinook",
+      "coho",
+      "trout"
+     ],
+     "approxRiverMiles": [
+      35.6,
+      36
+     ]
+    },
+    {
+     "section": "nu4",
+     "name": "Below Soda Springs Dam",
+     "closed": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "species": [
+      "steelhead",
+      "chinook",
+      "coho",
+      "trout"
+     ],
+     "approxRiverMiles": [
+      69.1,
+      69.9
+     ]
+    },
+    {
+     "section": "up2",
+     "name": "Mouth of Wells Creek",
+     "closed": [
+      [
+       "06-01",
+       "09-30"
+      ]
+     ],
+     "species": [
+      "steelhead",
+      "chinook",
+      "coho",
+      "trout"
+     ],
+     "approxRiverMiles": [
+      28.3,
+      28.4
+     ]
+    },
+    {
+     "section": "up2",
+     "name": "Mouth of Weatherly Creek",
+     "closed": [
+      [
+       "06-01",
+       "09-30"
+      ]
+     ],
+     "species": [
+      "steelhead",
+      "chinook",
+      "coho",
+      "trout"
+     ],
+     "approxRiverMiles": [
+      32.1,
+      32.2
+     ]
+    },
+    {
+     "section": "up2",
+     "name": "Mouth of Paradise Creek",
+     "closed": [
+      [
+       "06-01",
+       "09-30"
+      ]
+     ],
+     "species": [
+      "steelhead",
+      "chinook",
+      "coho",
+      "trout"
+     ],
+     "approxRiverMiles": [
+      37.7,
+      37.8
+     ]
+    },
+    {
+     "section": "up2",
+     "name": "Mouth of Sawyer Creek",
+     "closed": [
+      [
+       "06-01",
+       "09-30"
+      ]
+     ],
+     "species": [
+      "steelhead",
+      "chinook",
+      "coho",
+      "trout"
+     ],
+     "approxRiverMiles": [
+      40.7,
+      40.8
+     ]
+    },
+    {
+     "section": "up2",
+     "name": "Mouth of Elk Creek",
+     "closed": [
+      [
+       "06-01",
+       "09-30"
+      ]
+     ],
+     "species": [
+      "steelhead",
+      "chinook",
+      "coho",
+      "trout"
+     ],
+     "approxRiverMiles": [
+      46.6,
+      46.7
+     ]
+    },
+    {
+     "section": "up2",
+     "name": "Mouth of Mehl Creek",
+     "closed": [
+      [
+       "06-01",
+       "09-30"
+      ]
+     ],
+     "species": [
+      "steelhead",
+      "chinook",
+      "coho",
+      "trout"
+     ],
+     "approxRiverMiles": [
+      53.2,
+      53.3
+     ]
+    },
+    {
+     "section": "up2",
+     "name": "Mouth of Yellow Creek",
+     "closed": [
+      [
+       "06-01",
+       "09-30"
+      ]
+     ],
+     "species": [
+      "steelhead",
+      "chinook",
+      "coho",
+      "trout"
+     ],
+     "approxRiverMiles": [
+      76.6,
+      76.7
+     ]
+    },
+    {
+     "section": "up2",
+     "name": "Mouth of Wolf Creek",
+     "closed": [
+      [
+       "06-01",
+       "09-30"
+      ]
+     ],
+     "species": [
+      "steelhead",
+      "chinook",
+      "coho",
+      "trout"
+     ],
+     "approxRiverMiles": [
+      88,
+      88.1
+     ]
+    },
+    {
+     "section": "up2",
+     "name": "Mouth of Cougar Creek",
+     "closed": [
+      [
+       "06-01",
+       "09-30"
+      ]
+     ],
+     "species": [
+      "steelhead",
+      "chinook",
+      "coho",
+      "trout"
+     ],
+     "approxRiverMiles": [
+      91.3,
+      91.4
+     ]
+    },
+    {
+     "section": "up2",
+     "name": "Mouth of Hubbard Creek",
+     "closed": [
+      [
+       "06-01",
+       "09-30"
+      ]
+     ],
+     "species": [
+      "steelhead",
+      "chinook",
+      "coho",
+      "trout"
+     ],
+     "approxRiverMiles": [
+      96.8,
+      96.9
+     ]
+    },
+    {
+     "section": "up2",
+     "name": "Mouth of Mill Creek",
+     "closed": [
+      [
+       "06-01",
+       "09-30"
+      ]
+     ],
+     "species": [
+      "steelhead",
+      "chinook",
+      "coho",
+      "trout"
+     ],
+     "approxRiverMiles": [
+      98.3,
+      98.4
+     ]
+    },
+    {
+     "section": "up2",
+     "name": "Mouth of Calapooya Creek",
+     "closed": [
+      [
+       "06-01",
+       "09-30"
+      ]
+     ],
+     "species": [
+      "steelhead",
+      "chinook",
+      "coho",
+      "trout"
+     ],
+     "approxRiverMiles": [
+      100.9,
+      101
+     ]
+    },
+    {
+     "section": "nu1",
+     "name": "Summer and fall 2026 steelhead",
+     "closed": [
+      [
+       "08-10",
+       "11-30"
+      ]
+     ],
+     "species": [
+      "steelhead"
+     ],
+     "whole": true,
+     "approxRiverMiles": [
+      0,
+      7.2
+     ]
+    },
+    {
+     "section": "nu2",
+     "name": "Summer and fall 2026 steelhead",
+     "closed": [
+      [
+       "08-10",
+       "11-30"
+      ]
+     ],
+     "species": [
+      "steelhead"
+     ],
+     "whole": true,
+     "approxRiverMiles": [
+      7.2,
+      31.8
+     ]
+    },
+    {
+     "section": "nu3",
+     "name": "Summer and fall 2026 steelhead",
+     "closed": [
+      [
+       "08-10",
+       "11-30"
+      ]
+     ],
+     "species": [
+      "steelhead"
+     ],
+     "whole": true,
+     "approxRiverMiles": [
+      31.8,
+      36.1
+     ]
+    },
+    {
+     "section": "nu4",
+     "name": "Summer and fall 2026 steelhead",
+     "closed": [
+      [
+       "08-10",
+       "11-30"
+      ]
+     ],
+     "species": [
+      "steelhead"
+     ],
+     "whole": true,
+     "approxRiverMiles": [
+      36.1,
+      69.9
+     ]
+    },
+    {
      "section": "c2",
      "name": "Faraday Powerhouse",
      "closed": [
@@ -6520,6 +7231,175 @@
      "approxRiverMiles": [
       65.87,
       68.9
+     ]
+    },
+    {
+     "section": "su1",
+     "short": "Class III and IV rapids",
+     "text": "From about milepost 22 on Tiller Trail Highway down to Days Creek the river is rated class III to IV. Do not float it without whitewater skill. Wade well away from the ledges.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      57.9,
+      72.9
+     ]
+    },
+    {
+     "section": "su1",
+     "short": "Class III and IV rapids",
+     "text": "From Three C Rock down past Tiller to about milepost 22 the river is rated class III to IV. The hardest rapid is near the end. Do not float it without whitewater skill. Wade well away from the ledges.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      73,
+      81.2
+     ]
+    },
+    {
+     "section": "su1",
+     "short": "Toxic algae in summer pools",
+     "text": "Pools in the bedrock at the edge of the river can grow algae that are poisonous to people and dogs. The Oregon Health Authority has a permanent advisory from Canyonville to the mouth. Keep dogs and children out of still pools.",
+     "dates": [
+      [
+       "05-22",
+       "09-15"
+      ]
+     ],
+     "approxRiverMiles": [
+      0,
+      51.9
+     ]
+    },
+    {
+     "section": "nu4",
+     "short": "Fly or bobber fishing only, with one barbless fly",
+     "text": "Use one single barbless artificial fly. Any rod or reel is allowed. Add no weight and no strike indicator to the line, leader or fly. Only a line that is plain monofilament, not a fly line, may have a bobber. No bait, lures or beads.",
+     "dates": [
+      [
+       "01-01",
+       "06-30"
+      ],
+      [
+       "10-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      36.1,
+      69.9
+     ]
+    },
+    {
+     "section": "nu4",
+     "short": "Fly or bobber fishing only, with one unweighted barbless fly",
+     "text": "Use one single barbless artificial fly, and it must be unweighted. Any rod or reel is allowed. Add no weight and no strike indicator to the line, leader or fly. Only a line that is plain monofilament, not a fly line, may have a bobber. No bait, lures or beads.",
+     "dates": [
+      [
+       "07-01",
+       "09-30"
+      ]
+     ],
+     "approxRiverMiles": [
+      36.1,
+      69.9
+     ]
+    },
+    {
+     "section": "nu3",
+     "short": "Closed water starts near here",
+     "text": "All fishing is closed from the painted lines just above Rock Creek up to Deadline Falls. The place of the lines is an estimate here, so look for them on the rocks. The app closes this water to be safe.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      35.3,
+      36
+     ]
+    },
+    {
+     "section": "nu4",
+     "short": "Closed water starts near here",
+     "text": "All fishing is closed from a marker below Soda Springs Dam, near the power plant fence, upward. The place of the marker is an estimate here, so look for it. The app closes this water to be safe.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      68.8,
+      69.9
+     ]
+    },
+    {
+     "section": "up2",
+     "short": "Closed near side streams",
+     "text": "From June 1 to September 30 all fishing is closed within 200 ft of the mouth of every side stream, and 200 ft up the side stream. Salmon and steelhead rest in that cool water.",
+     "dates": [
+      [
+       "06-01",
+       "09-30"
+      ]
+     ],
+     "approxRiverMiles": [
+      25.7,
+      109.99
+     ]
+    },
+    {
+     "section": "nu2",
+     "short": "Class III rapids",
+     "text": "Colliding Rivers, Whistlers Bend and Dixon Falls on this stretch are rated class III. Do not float them without whitewater skill.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      14,
+      31.8
+     ]
+    },
+    {
+     "section": "nu4",
+     "short": "Class III to V rapids",
+     "text": "The river here is rated class III and IV, and class V at the Narrows and Deadline Falls. Wade well away from the ledges, and do not float it without whitewater skill.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      36.1,
+      69.9
+     ]
+    },
+    {
+     "section": "up2",
+     "short": "Toxic algae in summer pools",
+     "text": "Pools in the bedrock at the edge of the river can grow algae that are poisonous to people and dogs. The Oregon Health Authority has a permanent advisory from the forks down past Elkton to Sawyers Rapids. Keep dogs and children out of still pools.",
+     "dates": [
+      [
+       "05-22",
+       "09-15"
+      ]
+     ],
+     "approxRiverMiles": [
+      37.2,
+      109.99
      ]
     },
     {
@@ -10136,6 +11016,345 @@
       }
      }
     },
+    "su1": {
+     "name": "South Umpqua River, mouth to the Jackson Creek bridge",
+     "zone": "Southwest",
+     "note": "Closed to all fishing from May 1 to 21 and from September 16 to November 30. Jackson Creek and the river above its bridge are closed all year. Other side streams are open only for trout, May 22 to September 15, catch and release, with artificial flies and lures only. Cow Creek has its own rules.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "04-30"
+        ],
+        [
+         "12-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead only. Release wild steelhead. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. Bait allowed."
+      },
+      "chinook": {
+       "seasons": [],
+       "text": "Closed all year for Chinook."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "01-01",
+         "04-30"
+        ],
+        [
+         "12-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery coho only. Release wild coho. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. Bait allowed."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "09-15"
+        ]
+       ],
+       "text": "Catch and release only. Bait allowed."
+      }
+     }
+    },
+    "up1": {
+     "name": "Umpqua River, mouth to the Scottsburg Bridge",
+     "zone": "Southwest",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead only. Release wild steelhead. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. Bait allowed."
+      },
+      "chinook": {
+       "seasons": [
+        [
+         "02-01",
+         "11-30"
+        ]
+       ],
+       "text": "Hatchery Chinook only from February 1 to June 30. From July 1 to November 30 ODFW sets each year how many wild Chinook you may keep and on which days. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. Bait allowed.",
+       "periods": [
+        [
+         "02-01",
+         "06-30",
+         "Hatchery Chinook only. Release wild Chinook."
+        ],
+        [
+         "07-01",
+         "11-30",
+         "Hatchery Chinook, and wild ones where ODFW allows it that year."
+        ]
+       ],
+       "uncertain": "ODFW sets the season and limits for wild Chinook each year, so check its updates before you keep one."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery coho only. Release wild coho. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. Bait allowed. ODFW decides before September each year whether to open a wild coho season, so check its updates."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "Release all rainbow and cutthroat trout. Bait allowed."
+      }
+     }
+    },
+    "up2": {
+     "name": "Umpqua River, Scottsburg Bridge to the forks",
+     "zone": "Southwest",
+     "note": "From June 1 to September 30 all fishing is closed within 200 ft of the mouth of every side stream, and 200 ft up the side stream.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead only. Release wild steelhead. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. Bait allowed."
+      },
+      "chinook": {
+       "seasons": [
+        [
+         "02-01",
+         "11-30"
+        ]
+       ],
+       "text": "Hatchery Chinook only from February 1 to June 30. From July 1 to November 30 ODFW sets each year how many wild Chinook you may keep and on which days. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. Bait allowed.",
+       "periods": [
+        [
+         "02-01",
+         "06-30",
+         "Hatchery Chinook only. Release wild Chinook."
+        ],
+        [
+         "07-01",
+         "11-30",
+         "Hatchery Chinook, and wild ones where ODFW allows it that year."
+        ]
+       ],
+       "uncertain": "ODFW sets the season and limits for wild Chinook each year, so check its updates before you keep one."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery coho only. Release wild coho. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. Bait allowed. ODFW decides before September each year whether to open a wild coho season, so check its updates."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "Release all rainbow and cutthroat trout. Bait allowed."
+      }
+     }
+    },
+    "nu1": {
+     "name": "North Umpqua River, mouth to Winchester Dam",
+     "zone": "Southwest",
+     "note": "Side streams are open only for trout, May 22 to September 15, catch and release, with artificial flies and lures only.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead only. Release wild steelhead. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. Bait allowed.",
+       "uncertain": "From June 15 ODFW can close this river for the rest of the summer and fall when too few wild summer steelhead pass Winchester Dam. It did in 2021, 2023 and 2026. Check its updates before you go."
+      },
+      "chinook": {
+       "seasons": [
+        [
+         "02-01",
+         "06-30"
+        ]
+       ],
+       "text": "Hatchery or wild Chinook. In 2027 no more than 1 wild adult a day and 10 for the season. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. Bait allowed.",
+       "uncertain": "ODFW sets the limit for wild Chinook each year, so check its updates before you keep one."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery coho only. Release wild coho. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. Bait allowed.",
+       "uncertain": "From June 15 ODFW can close this river for the rest of the summer and fall when too few wild summer steelhead pass Winchester Dam. It did in 2021, 2023 and 2026. Check its updates before you go."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "Catch and release only. Bait allowed.",
+       "uncertain": "From June 15 ODFW can close this river for the rest of the summer and fall when too few wild summer steelhead pass Winchester Dam. It did in 2021, 2023 and 2026. Check its updates before you go."
+      }
+     }
+    },
+    "nu2": {
+     "name": "North Umpqua River, Winchester Dam to the Lone Rock boat slide",
+     "zone": "Southwest",
+     "note": "Side streams are open only for trout, May 22 to September 15, catch and release, with artificial flies and lures only.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead only. Release wild steelhead. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. Bait allowed.",
+       "uncertain": "From June 15 ODFW can close this river for the rest of the summer and fall when too few wild summer steelhead pass Winchester Dam. It did in 2021, 2023 and 2026. Check its updates before you go."
+      },
+      "chinook": {
+       "seasons": [
+        [
+         "02-01",
+         "06-30"
+        ]
+       ],
+       "text": "Hatchery or wild Chinook. In 2027 no more than 1 wild adult a day and 10 for the season. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. Bait allowed.",
+       "uncertain": "ODFW sets the limit for wild Chinook each year, so check its updates before you keep one."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery coho only. Release wild coho. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. Bait allowed.",
+       "uncertain": "From June 15 ODFW can close this river for the rest of the summer and fall when too few wild summer steelhead pass Winchester Dam. It did in 2021, 2023 and 2026. Check its updates before you go."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "Catch and release only. Bait allowed.",
+       "uncertain": "From June 15 ODFW can close this river for the rest of the summer and fall when too few wild summer steelhead pass Winchester Dam. It did in 2021, 2023 and 2026. Check its updates before you go."
+      }
+     }
+    },
+    "nu3": {
+     "name": "North Umpqua River, Lone Rock boat slide to Deadline Falls",
+     "zone": "Southwest",
+     "note": "No fishing from a boat or any floating device. From March 1 to July 31 use a leader 18 to 36 inches long and one single-point hook with a gap of 3/4 inch or less, and keep any weight at least 18 inches above the lure or bait. Side streams are closed.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead only. Release wild steelhead. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. Bait allowed.",
+       "uncertain": "From June 15 ODFW can close this river for the rest of the summer and fall when too few wild summer steelhead pass Winchester Dam. It did in 2021, 2023 and 2026. Check its updates before you go."
+      },
+      "chinook": {
+       "seasons": [
+        [
+         "02-01",
+         "06-30"
+        ]
+       ],
+       "text": "Hatchery or wild Chinook. In 2027 no more than 1 wild adult a day and 10 for the season. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. Bait allowed.",
+       "uncertain": "ODFW sets the limit for wild Chinook each year, so check its updates before you keep one."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery coho only. Release wild coho. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. Bait allowed.",
+       "uncertain": "From June 15 ODFW can close this river for the rest of the summer and fall when too few wild summer steelhead pass Winchester Dam. It did in 2021, 2023 and 2026. Check its updates before you go."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "Catch and release only. Bait allowed.",
+       "uncertain": "From June 15 ODFW can close this river for the rest of the summer and fall when too few wild summer steelhead pass Winchester Dam. It did in 2021, 2023 and 2026. Check its updates before you go."
+      }
+     }
+    },
+    "nu4": {
+     "name": "North Umpqua River, Deadline Falls to Soda Springs Dam",
+     "zone": "Southwest",
+     "note": "No fishing from a boat or any floating device. Side streams are closed.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead only. Release wild steelhead. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. A stricter gear limit holds all year, shown as a warning.",
+       "uncertain": "From June 15 ODFW can close this river for the rest of the summer and fall when too few wild summer steelhead pass Winchester Dam. It did in 2021, 2023 and 2026. Check its updates before you go."
+      },
+      "chinook": {
+       "seasons": [],
+       "text": "Closed all year for Chinook."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery coho only. Release wild coho. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. A stricter gear limit holds all year, shown as a warning.",
+       "uncertain": "From June 15 ODFW can close this river for the rest of the summer and fall when too few wild summer steelhead pass Winchester Dam. It did in 2021, 2023 and 2026. Check its updates before you go."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "Catch and release only. A stricter gear limit holds all year, shown as a warning.",
+       "uncertain": "From June 15 ODFW can close this river for the rest of the summer and fall when too few wild summer steelhead pass Winchester Dam. It did in 2021, 2023 and 2026. Check its updates before you go."
+      }
+     }
+    },
     "c1": {
      "name": "Clackamas River, mouth to River Mill Dam",
      "zone": "Willamette",
@@ -11701,6 +12920,306 @@
      ]
     },
     {
+     "section": "nu1",
+     "name": "Old Highway 99 bridge to above Winchester Dam",
+     "closed": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "species": [
+      "steelhead",
+      "chinook",
+      "coho",
+      "trout"
+     ],
+     "approxRiverMiles": [
+      6.9,
+      7.1
+     ]
+    },
+    {
+     "section": "nu3",
+     "name": "Rock Creek to Deadline Falls",
+     "closed": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "species": [
+      "steelhead",
+      "chinook",
+      "coho",
+      "trout"
+     ],
+     "approxRiverMiles": [
+      35.6,
+      36
+     ]
+    },
+    {
+     "section": "nu4",
+     "name": "Below Soda Springs Dam",
+     "closed": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "species": [
+      "steelhead",
+      "chinook",
+      "coho",
+      "trout"
+     ],
+     "approxRiverMiles": [
+      69.1,
+      69.9
+     ]
+    },
+    {
+     "section": "up2",
+     "name": "Mouth of Wells Creek",
+     "closed": [
+      [
+       "06-01",
+       "09-30"
+      ]
+     ],
+     "species": [
+      "steelhead",
+      "chinook",
+      "coho",
+      "trout"
+     ],
+     "approxRiverMiles": [
+      28.3,
+      28.4
+     ]
+    },
+    {
+     "section": "up2",
+     "name": "Mouth of Weatherly Creek",
+     "closed": [
+      [
+       "06-01",
+       "09-30"
+      ]
+     ],
+     "species": [
+      "steelhead",
+      "chinook",
+      "coho",
+      "trout"
+     ],
+     "approxRiverMiles": [
+      32.1,
+      32.2
+     ]
+    },
+    {
+     "section": "up2",
+     "name": "Mouth of Paradise Creek",
+     "closed": [
+      [
+       "06-01",
+       "09-30"
+      ]
+     ],
+     "species": [
+      "steelhead",
+      "chinook",
+      "coho",
+      "trout"
+     ],
+     "approxRiverMiles": [
+      37.7,
+      37.8
+     ]
+    },
+    {
+     "section": "up2",
+     "name": "Mouth of Sawyer Creek",
+     "closed": [
+      [
+       "06-01",
+       "09-30"
+      ]
+     ],
+     "species": [
+      "steelhead",
+      "chinook",
+      "coho",
+      "trout"
+     ],
+     "approxRiverMiles": [
+      40.7,
+      40.8
+     ]
+    },
+    {
+     "section": "up2",
+     "name": "Mouth of Elk Creek",
+     "closed": [
+      [
+       "06-01",
+       "09-30"
+      ]
+     ],
+     "species": [
+      "steelhead",
+      "chinook",
+      "coho",
+      "trout"
+     ],
+     "approxRiverMiles": [
+      46.6,
+      46.7
+     ]
+    },
+    {
+     "section": "up2",
+     "name": "Mouth of Mehl Creek",
+     "closed": [
+      [
+       "06-01",
+       "09-30"
+      ]
+     ],
+     "species": [
+      "steelhead",
+      "chinook",
+      "coho",
+      "trout"
+     ],
+     "approxRiverMiles": [
+      53.2,
+      53.3
+     ]
+    },
+    {
+     "section": "up2",
+     "name": "Mouth of Yellow Creek",
+     "closed": [
+      [
+       "06-01",
+       "09-30"
+      ]
+     ],
+     "species": [
+      "steelhead",
+      "chinook",
+      "coho",
+      "trout"
+     ],
+     "approxRiverMiles": [
+      76.6,
+      76.7
+     ]
+    },
+    {
+     "section": "up2",
+     "name": "Mouth of Wolf Creek",
+     "closed": [
+      [
+       "06-01",
+       "09-30"
+      ]
+     ],
+     "species": [
+      "steelhead",
+      "chinook",
+      "coho",
+      "trout"
+     ],
+     "approxRiverMiles": [
+      88,
+      88.1
+     ]
+    },
+    {
+     "section": "up2",
+     "name": "Mouth of Cougar Creek",
+     "closed": [
+      [
+       "06-01",
+       "09-30"
+      ]
+     ],
+     "species": [
+      "steelhead",
+      "chinook",
+      "coho",
+      "trout"
+     ],
+     "approxRiverMiles": [
+      91.3,
+      91.4
+     ]
+    },
+    {
+     "section": "up2",
+     "name": "Mouth of Hubbard Creek",
+     "closed": [
+      [
+       "06-01",
+       "09-30"
+      ]
+     ],
+     "species": [
+      "steelhead",
+      "chinook",
+      "coho",
+      "trout"
+     ],
+     "approxRiverMiles": [
+      96.8,
+      96.9
+     ]
+    },
+    {
+     "section": "up2",
+     "name": "Mouth of Mill Creek",
+     "closed": [
+      [
+       "06-01",
+       "09-30"
+      ]
+     ],
+     "species": [
+      "steelhead",
+      "chinook",
+      "coho",
+      "trout"
+     ],
+     "approxRiverMiles": [
+      98.3,
+      98.4
+     ]
+    },
+    {
+     "section": "up2",
+     "name": "Mouth of Calapooya Creek",
+     "closed": [
+      [
+       "06-01",
+       "09-30"
+      ]
+     ],
+     "species": [
+      "steelhead",
+      "chinook",
+      "coho",
+      "trout"
+     ],
+     "approxRiverMiles": [
+      100.9,
+      101
+     ]
+    },
+    {
      "section": "c2",
      "name": "Faraday Powerhouse",
      "closed": [
@@ -12875,6 +14394,175 @@
      ]
     },
     {
+     "section": "su1",
+     "short": "Class III and IV rapids",
+     "text": "From about milepost 22 on Tiller Trail Highway down to Days Creek the river is rated class III to IV. Do not float it without whitewater skill. Wade well away from the ledges.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      57.9,
+      72.9
+     ]
+    },
+    {
+     "section": "su1",
+     "short": "Class III and IV rapids",
+     "text": "From Three C Rock down past Tiller to about milepost 22 the river is rated class III to IV. The hardest rapid is near the end. Do not float it without whitewater skill. Wade well away from the ledges.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      73,
+      81.2
+     ]
+    },
+    {
+     "section": "su1",
+     "short": "Toxic algae in summer pools",
+     "text": "Pools in the bedrock at the edge of the river can grow algae that are poisonous to people and dogs. The Oregon Health Authority has a permanent advisory from Canyonville to the mouth. Keep dogs and children out of still pools.",
+     "dates": [
+      [
+       "05-22",
+       "09-15"
+      ]
+     ],
+     "approxRiverMiles": [
+      0,
+      51.9
+     ]
+    },
+    {
+     "section": "nu4",
+     "short": "Fly or bobber fishing only, with one barbless fly",
+     "text": "Use one single barbless artificial fly. Any rod or reel is allowed. Add no weight and no strike indicator to the line, leader or fly. Only a line that is plain monofilament, not a fly line, may have a bobber. No bait, lures or beads.",
+     "dates": [
+      [
+       "01-01",
+       "06-30"
+      ],
+      [
+       "10-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      36.1,
+      69.9
+     ]
+    },
+    {
+     "section": "nu4",
+     "short": "Fly or bobber fishing only, with one unweighted barbless fly",
+     "text": "Use one single barbless artificial fly, and it must be unweighted. Any rod or reel is allowed. Add no weight and no strike indicator to the line, leader or fly. Only a line that is plain monofilament, not a fly line, may have a bobber. No bait, lures or beads.",
+     "dates": [
+      [
+       "07-01",
+       "09-30"
+      ]
+     ],
+     "approxRiverMiles": [
+      36.1,
+      69.9
+     ]
+    },
+    {
+     "section": "nu3",
+     "short": "Closed water starts near here",
+     "text": "All fishing is closed from the painted lines just above Rock Creek up to Deadline Falls. The place of the lines is an estimate here, so look for them on the rocks. The app closes this water to be safe.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      35.3,
+      36
+     ]
+    },
+    {
+     "section": "nu4",
+     "short": "Closed water starts near here",
+     "text": "All fishing is closed from a marker below Soda Springs Dam, near the power plant fence, upward. The place of the marker is an estimate here, so look for it. The app closes this water to be safe.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      68.8,
+      69.9
+     ]
+    },
+    {
+     "section": "up2",
+     "short": "Closed near side streams",
+     "text": "From June 1 to September 30 all fishing is closed within 200 ft of the mouth of every side stream, and 200 ft up the side stream. Salmon and steelhead rest in that cool water.",
+     "dates": [
+      [
+       "06-01",
+       "09-30"
+      ]
+     ],
+     "approxRiverMiles": [
+      25.7,
+      109.99
+     ]
+    },
+    {
+     "section": "nu2",
+     "short": "Class III rapids",
+     "text": "Colliding Rivers, Whistlers Bend and Dixon Falls on this stretch are rated class III. Do not float them without whitewater skill.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      14,
+      31.8
+     ]
+    },
+    {
+     "section": "nu4",
+     "short": "Class III to V rapids",
+     "text": "The river here is rated class III and IV, and class V at the Narrows and Deadline Falls. Wade well away from the ledges, and do not float it without whitewater skill.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      36.1,
+      69.9
+     ]
+    },
+    {
+     "section": "up2",
+     "short": "Toxic algae in summer pools",
+     "text": "Pools in the bedrock at the edge of the river can grow algae that are poisonous to people and dogs. The Oregon Health Authority has a permanent advisory from the forks down past Elkton to Sawyers Rapids. Keep dogs and children out of still pools.",
+     "dates": [
+      [
+       "05-22",
+       "09-15"
+      ]
+     ],
+     "approxRiverMiles": [
+      37.2,
+      109.99
+     ]
+    },
+    {
      "section": "s1",
      "short": "Posted spawning closures near here",
      "text": "In Oxbow Park, water within 200 ft of posted Chinook spawning areas is closed September 16 to November 15. Look for ODFW's markers.",
@@ -13597,6 +15285,41 @@
    "bigelk",
    5.1,
    22.1
+  ],
+  "su1": [
+   "sumpqua",
+   0,
+   81.2
+  ],
+  "nu1": [
+   "numpqua",
+   0,
+   7.2
+  ],
+  "nu2": [
+   "numpqua",
+   7.2,
+   31.8
+  ],
+  "nu3": [
+   "numpqua",
+   31.8,
+   36.1
+  ],
+  "nu4": [
+   "numpqua",
+   36.1,
+   69.9
+  ],
+  "up1": [
+   "umpqua",
+   0,
+   25.7
+  ],
+  "up2": [
+   "umpqua",
+   25.7,
+   109.99
   ]
  }
 }
