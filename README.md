@@ -52,3 +52,7 @@ Rivers move, so depths change. These maps are not a guide to safe wading or boat
 [`rivers-v1.json`](https://raw.githubusercontent.com/MrAlias/tailout-counts/main/rivers-v1.json) lists the files in `rivers/`, which hold what the app knows about each river: its line, pools, gauges, usual water, catch, ways to reach it, and the land beside it. The app's own repo writes them, so do not edit or delete them here.
 
 They are worked out from public records of the U.S. Geological Survey, the Oregon Department of Fish and Wildlife, the Forest Service, the Bureau of Land Management, NorWeST and Oregon's state and local governments, and from maps © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright). None of them runs or endorses this. Signs and closure orders decide where people may go.
+
+## Fishing reports
+
+[`reports-v1.json`](https://raw.githubusercontent.com/MrAlias/tailout-counts/main/reports-v1.json) holds what the Oregon Department of Fish and Wildlife and fly shops last reported from each river, summed up in the app's own words, with the date and a link to each report. None of them runs or endorses this. `reports-seen.json` remembers which paragraphs of the state's reports were already read, as hashes without their text.

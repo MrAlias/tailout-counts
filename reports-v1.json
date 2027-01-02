@@ -1,0 +1,254 @@
+{
+ "checked": "2027-01-02T17:25:22Z",
+ "reports": [
+  {
+   "by": "odfw",
+   "day": "2026-12-17",
+   "url": "https://myodfw.com/recreation-report",
+   "on": [
+    {
+     "rivers": [
+      "necanicum",
+      "nfnehalem"
+     ],
+     "fish": [
+      "steelhead"
+     ],
+     "says": "Only early winter steelhead so far. January should bring more."
+    },
+    {
+     "rivers": [
+      "bigcreek",
+      "gnatcreek",
+      "klaskanine",
+      "nfklaskanine"
+     ],
+     "fish": [
+      "steelhead"
+     ],
+     "says": "Only early winter steelhead so far in the lower Columbia's tributaries. January should bring more."
+    }
+   ]
+  },
+  {
+   "by": "odfw",
+   "day": "2026-12-16",
+   "url": "https://myodfw.com/recreation-report/fishing-report/southwest-zone",
+   "on": [
+    {
+     "rivers": [
+      "upperrogue"
+     ],
+     "fish": [
+      "steelhead"
+     ],
+     "says": "A few summer steelhead are still arriving, 5 new at Cole Rivers Hatchery. Try the heads and tails of pools after rain."
+    },
+    {
+     "rivers": [
+      "upperrogue"
+     ],
+     "fish": [
+      "coho"
+     ],
+     "says": "Few coho are still arriving: 4 new at Cole Rivers Hatchery, of 542 this season."
+    }
+   ]
+  },
+  {
+   "by": "odfw",
+   "day": "2026-12-15",
+   "url": "https://myodfw.com/recreation-report/fishing-report/southwest-zone",
+   "on": [
+    {
+     "rivers": [
+      "middlerogue"
+     ],
+     "fish": [
+      "coho"
+     ],
+     "says": "Hatchery coho fishing can pick up when rain lifts the river."
+    }
+   ]
+  },
+  {
+   "by": "nwffo",
+   "day": "2026-12-26",
+   "url": "https://www.flyshopnw.com/blogs/nwffo-blog/2026-2027-pacific-northwest-winter-steelhead-forecast-guide",
+   "kind": "Article",
+   "on": [
+    {
+     "rivers": [
+      "sandy",
+      "clackamas"
+     ],
+     "says": "Both hatchery and wild winter steelhead run here."
+    }
+   ]
+  },
+  {
+   "by": "royaltreatment",
+   "day": "2026-10-15",
+   "url": "https://www.royaltreatmentflyfishing.com/blogs/everything-fly-fishing/bryan-stinson-clackamas-and-sandy-fishing-report/",
+   "on": [
+    {
+     "rivers": [
+      "sandy",
+      "clackamas"
+     ],
+     "says": "A very good fall for steelhead. Coho come and go."
+    }
+   ]
+  },
+  {
+   "by": "gorge",
+   "day": "2026-12-17",
+   "url": "https://gorgeflyshop.com/blogs/fishing-reports/winter-fishing-report-december-2026",
+   "on": [
+    {
+     "rivers": [
+      "sandy",
+      "clackamas",
+      "hood"
+     ],
+     "says": "Early for winter steelhead. The first were expected any day, in small numbers."
+    },
+    {
+     "rivers": [
+      "deschutes"
+     ],
+     "says": "Trout take small black stoneflies and zebra midges."
+    }
+   ]
+  },
+  {
+   "by": "deschutesangler",
+   "day": "2026-12-18",
+   "url": "https://deschutesangler.com/blogs/fishing-report/mild-weather-decent-bwos",
+   "on": [
+    {
+     "rivers": [
+      "deschutes"
+     ],
+     "says": "Trout have moved to slower water. Cloudy days are best for blue-winged olives."
+    }
+   ]
+  },
+  {
+   "by": "flyfishersplace",
+   "day": "2026-12-27",
+   "url": "https://flyfishersplace.com/2026/12/27/holiday-week-fishing-report-12-26-26/",
+   "on": [
+    {
+     "rivers": [
+      "metolius"
+     ],
+     "says": "Bull trout take streamers and nymphs. Blue-winged olives may hatch around 1 PM."
+    },
+    {
+     "rivers": [
+      "crooked"
+     ],
+     "says": "Nymphs are the best bet for trout."
+    },
+    {
+     "rivers": [
+      "fallriver"
+     ],
+     "says": "Better lately, mostly on small streamers."
+    }
+   ]
+  },
+  {
+   "by": "flyandfield",
+   "day": "2026-12-18",
+   "url": "https://www.flyandfield.com/blogs/fishing-reports/metolius-report-12-18-26",
+   "on": [
+    {
+     "rivers": [
+      "metolius"
+     ],
+     "says": "Nymphs are the steadiest choice, and midday is best."
+    }
+   ]
+  },
+  {
+   "by": "flyandfield",
+   "day": "2026-12-18",
+   "url": "https://www.flyandfield.com/blogs/fishing-reports/crooked-report-12-18-26",
+   "on": [
+    {
+     "rivers": [
+      "crooked"
+     ],
+     "says": "Mostly midges under the surface, with some blue-winged olives on mild, cloudy afternoons."
+    }
+   ]
+  },
+  {
+   "by": "flyandfield",
+   "day": "2026-12-18",
+   "url": "https://www.flyandfield.com/blogs/fishing-reports/fall-river-report-12-18-26",
+   "on": [
+    {
+     "rivers": [
+      "fallriver"
+     ],
+     "says": "Nymphs and streamers work, and midges or blue-winged olives may hatch."
+    }
+   ]
+  },
+  {
+   "by": "flyandfieldsunriver",
+   "day": "2026-12-18",
+   "url": "https://www.flyandfield.com/blogs/fishing-reports/metolius-report-12-18-26",
+   "on": [
+    {
+     "rivers": [
+      "metolius"
+     ],
+     "says": "Nymphs are the steadiest choice, and midday is best."
+    }
+   ]
+  },
+  {
+   "by": "flyandfieldsunriver",
+   "day": "2026-12-18",
+   "url": "https://www.flyandfield.com/blogs/fishing-reports/crooked-report-12-18-26",
+   "on": [
+    {
+     "rivers": [
+      "crooked"
+     ],
+     "says": "Mostly midges under the surface, with some blue-winged olives on mild, cloudy afternoons."
+    }
+   ]
+  },
+  {
+   "by": "flyandfieldsunriver",
+   "day": "2026-12-18",
+   "url": "https://www.flyandfield.com/blogs/fishing-reports/fall-river-report-12-18-26",
+   "on": [
+    {
+     "rivers": [
+      "fallriver"
+     ],
+     "says": "Nymphs and streamers work, and midges or blue-winged olives may hatch."
+    }
+   ]
+  },
+  {
+   "by": "flyandfield",
+   "day": "2026-12-18",
+   "url": "https://www.flyandfield.com/blogs/fishing-reports/lower-d-report-12-18-26",
+   "on": [
+    {
+     "rivers": [
+      "deschutes"
+     ],
+     "says": "Nymphs and small swung streamers are the steadiest choice for trout."
+    }
+   ]
+  }
+ ]
+}
