@@ -1,11 +1,11 @@
 {
  "format": 1,
- "revision": 33,
- "rules": 22,
+ "revision": 35,
+ "rules": 24,
  "needs": 1,
  "shared": {
-  "path": "rivers/shared-002b159bbdd4.json",
-  "sha256": "002b159bbdd4f3f929031b8a01b76dc3045c94cb1f05437bf3b68d95e7ec1fc4"
+  "path": "rivers/shared-7ad0ca733214.json",
+  "sha256": "7ad0ca733214337a8c121f1b0d9466719041189990637cfd42f07d4524d87c6b"
  },
  "systems": [
   {
@@ -300,12 +300,12 @@
    },
    "needs": 4,
    "data": {
-    "path": "rivers/hood-730c39e75d21.json",
-    "sha256": "730c39e75d21a3c3e89b3560356c22b80124680f7773c1d04aa4292a62fe3b4f"
+    "path": "rivers/hood-5d2ce629174f.json",
+    "sha256": "5d2ce629174f4f7b28764b4b8a6d443f496d2911506f0e1e71e8f3b3b46d03e9"
    },
    "land": {
-    "path": "rivers/hood-land-5a884aa737ac.json",
-    "sha256": "5a884aa737ac7f33908ee31371006d7620113935537e181cb6a60c7b79cb12a9"
+    "path": "rivers/hood-land-ad28dee44b42.json",
+    "sha256": "ad28dee44b4276e930241c9ba57747d7cb25847df67bc6a404e6c8f0b5694d11"
    }
   },
   {
@@ -360,8 +360,8 @@
     "sha256": "aa302f3acf4fcf336b93bbdec54bf93cbad3372e701c442c55e2fc5ad26c8ff7"
    },
    "land": {
-    "path": "rivers/umatilla-land-5bf77e6c1bb0.json",
-    "sha256": "5bf77e6c1bb018939ce67e1d294eeda7d79ee8426073d760cec54d818da2ee21"
+    "path": "rivers/umatilla-land-8c933b209917.json",
+    "sha256": "8c933b20991795c764e1b9567c1528444a83f098873f5326d2f605b77d58f35c"
    }
   },
   {
@@ -423,8 +423,8 @@
    },
    "needs": 4,
    "data": {
-    "path": "rivers/johnday-4fdc9dd7cc7a.json",
-    "sha256": "4fdc9dd7cc7a7584924a2e2f71ec477c802f8c99582298dd4fd2e9ec00f88c98"
+    "path": "rivers/johnday-94c22b1c0e46.json",
+    "sha256": "94c22b1c0e46743e39917d61446f36985eea6752efbd95b510d6f1b896628eef"
    },
    "land": {
     "path": "rivers/johnday-land-6bc657ff3e6a.json",
@@ -579,16 +579,82 @@
   {
    "id": "columbia",
    "rivers": {
-    "columbia": "Columbia River"
+    "columbia": "Columbia, below Bonneville Dam"
    },
    "needs": 5,
    "data": {
-    "path": "rivers/columbia-17bb0f0a2c51.json",
-    "sha256": "17bb0f0a2c5126176df3dc49beeb53eca6d3e721d8cfe8a1d5305c4cf2fe916e"
+    "path": "rivers/columbia-e8f6926b784b.json",
+    "sha256": "e8f6926b784b740b99ff4ad97f6df3340bba4fcc83e82b7b22580cbef70bd23f"
    },
    "land": {
     "path": "rivers/columbia-land-70fb447a4343.json",
     "sha256": "70fb447a4343b41f0b6d8c80c718d05d3706a514e1be04b26bac17a4652896e6"
+   }
+  },
+  {
+   "id": "gorgepools",
+   "rivers": {
+    "bonnevillepool": "Columbia, Bonneville Pool",
+    "dallespool": "Columbia, The Dalles Pool"
+   },
+   "needs": 5,
+   "data": {
+    "path": "rivers/gorgepools-e9eb7f6532f8.json",
+    "sha256": "e9eb7f6532f8183918eefbcf960d3fc2eb2a6fade192f08027c28bcde3a02379"
+   },
+   "land": {
+    "path": "rivers/gorgepools-land-19c24de927be.json",
+    "sha256": "19c24de927be47b534e1574c580edec2e1bc90e9ae68d9f6b97db52544008f24"
+   }
+  },
+  {
+   "id": "upperpools",
+   "rivers": {
+    "johndaypool": "Columbia, John Day Pool",
+    "mcnarypool": "Columbia, McNary Pool"
+   },
+   "needs": 5,
+   "data": {
+    "path": "rivers/upperpools-c2120ab2c931.json",
+    "sha256": "c2120ab2c931d928da74a8b6214560994c8e3908ac875be4c82e2b8608ac2c23"
+   },
+   "land": {
+    "path": "rivers/upperpools-land-3eb84b6de2d7.json",
+    "sha256": "3eb84b6de2d78a49e63df702c9a58272f3eab17be79f65ece69b8351a66c450b"
+   }
+  },
+  {
+   "id": "coos",
+   "rivers": {
+    "coos": "Coos River",
+    "sfcoos": "South Fork Coos River",
+    "millicoma": "Millicoma River",
+    "efmillicoma": "East Fork Millicoma River",
+    "wfmillicoma": "West Fork Millicoma River"
+   },
+   "needs": 3,
+   "data": {
+    "path": "rivers/coos-aa7cc3b61642.json",
+    "sha256": "aa7cc3b616424ad7d51a0cd1f7270b42f7c460ea8f52e3eeb0b1ec8d13d4135b"
+   },
+   "land": {
+    "path": "rivers/coos-land-15e2fe3d005d.json",
+    "sha256": "15e2fe3d005d83172baf3d1becbad9c0acf3efd3854517d7b5897aecd9b61f4f"
+   }
+  },
+  {
+   "id": "chetco",
+   "rivers": {
+    "chetco": "Chetco River"
+   },
+   "needs": 1,
+   "data": {
+    "path": "rivers/chetco-ec11ea850ead.json",
+    "sha256": "ec11ea850eadbfbbf6076f5eca42b4046cfc41f309f53cc62af314fa4a33e08e"
+   },
+   "land": {
+    "path": "rivers/chetco-land-c72f7920cfd1.json",
+    "sha256": "c72f7920cfd1832126b5322bdcbe86606561f6ead757245e9f9c88282776b362"
    }
   }
  ]

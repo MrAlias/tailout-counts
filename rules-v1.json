@@ -1,6 +1,6 @@
 {
  "format": 1,
- "revision": 22,
+ "revision": 24,
  "checked": "2027-01-01",
  "books": [
   {
@@ -432,6 +432,170 @@
         ]
        ],
        "text": "By notice, November 1 to December 31, 2026: hatchery coho, 2 adult salmon and steelhead a day in all. Release every Chinook then. You need a Combined Angling Tag and a Columbia River Basin Endorsement. Barbless hooks only.",
+       "uncertain": "Oregon and Washington open, change and close salmon and steelhead seasons here by notice during the year. Check ODFW’s updates right before you go."
+      },
+      "trout": {
+       "seasons": [],
+       "text": "Closed all year for trout."
+      }
+     }
+    },
+    "bp": {
+     "name": "Columbia River, Bonneville Dam to The Dalles Dam",
+     "zone": "Columbia River",
+     "note": "A license from Oregon or Washington is good in a boat, as long as the season is open in that state. Follow the rules of the state whose water you are in, and keep one daily limit for the whole river. You need an Oregon license to fish from the Oregon bank, and to land fish in Oregon by boat unless you live in Washington. On the Washington bank and in its creeks and sloughs you need a Washington license.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ],
+        [
+         "06-16",
+         "07-31"
+        ],
+        [
+         "11-01",
+         "12-31"
+        ]
+       ],
+       "text": "January 1 to March 31, June 16 to July 31 and November 1 to December 31. Hatchery steelhead only, 2 adult salmon and steelhead a day in all, and from June 16 to July 31, 2026 only 1 of them a steelhead. Release wild steelhead. You need a Combined Angling Tag and a Columbia River Basin Endorsement. Barbless hooks only.",
+       "uncertain": "Oregon and Washington open, change and close salmon and steelhead seasons here by notice during the year. Check ODFW’s updates right before you go."
+      },
+      "chinook": {
+       "seasons": [],
+       "text": "Closed at the end of 2026. Any season is set by notice.",
+       "uncertain": "Oregon and Washington open, change and close salmon and steelhead seasons here by notice during the year. Check ODFW’s updates right before you go."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "11-01",
+         "12-31"
+        ]
+       ],
+       "text": "By notice, November 1 to December 31, 2026: coho, 2 adult salmon and steelhead a day in all. Release wild coho below the Hood River bridge. Release every Chinook then. You need a Combined Angling Tag and a Columbia River Basin Endorsement. Barbless hooks only.",
+       "uncertain": "Oregon and Washington open, change and close salmon and steelhead seasons here by notice during the year. Check ODFW’s updates right before you go."
+      },
+      "trout": {
+       "seasons": [],
+       "text": "Closed all year for trout."
+      }
+     }
+    },
+    "dp": {
+     "name": "Columbia River, The Dalles Dam to John Day Dam",
+     "zone": "Columbia River",
+     "note": "A license from Oregon or Washington is good in a boat, as long as the season is open in that state. Follow the rules of the state whose water you are in, and keep one daily limit for the whole river. You need an Oregon license to fish from the Oregon bank, and to land fish in Oregon by boat unless you live in Washington. On the Washington bank and in its creeks and sloughs you need a Washington license.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ],
+        [
+         "06-16",
+         "07-31"
+        ]
+       ],
+       "text": "January 1 to March 31 and June 16 to July 31. Hatchery steelhead only, 2 adult salmon and steelhead a day in all, and from June 16 to July 31, 2026 only 1 of them a steelhead. Release every steelhead from September 1 to December 31, 2026. You need a Combined Angling Tag and a Columbia River Basin Endorsement. Barbless hooks only.",
+       "uncertain": "Oregon and Washington open, change and close salmon and steelhead seasons here by notice during the year. Check ODFW’s updates right before you go."
+      },
+      "chinook": {
+       "seasons": [],
+       "text": "Closed at the end of 2026. Any season is set by notice.",
+       "uncertain": "Oregon and Washington open, change and close salmon and steelhead seasons here by notice during the year. Check ODFW’s updates right before you go."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "10-01",
+         "12-31"
+        ]
+       ],
+       "text": "By notice, October 1 to December 31, 2026: 2 coho a day. Release every Chinook and steelhead then. You need a Combined Angling Tag and a Columbia River Basin Endorsement. Barbless hooks only.",
+       "uncertain": "Oregon and Washington open, change and close salmon and steelhead seasons here by notice during the year. Check ODFW’s updates right before you go."
+      },
+      "trout": {
+       "seasons": [],
+       "text": "Closed all year for trout."
+      }
+     }
+    },
+    "jp": {
+     "name": "Columbia River, John Day Dam to McNary Dam",
+     "zone": "Columbia River",
+     "note": "A license from Oregon or Washington is good in a boat, as long as the season is open in that state. Follow the rules of the state whose water you are in, and keep one daily limit for the whole river. You need an Oregon license to fish from the Oregon bank, and to land fish in Oregon by boat unless you live in Washington. On the Washington bank and in its creeks and sloughs you need a Washington license.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ],
+        [
+         "06-16",
+         "07-31"
+        ]
+       ],
+       "text": "January 1 to March 31 and June 16 to July 31. Hatchery steelhead only, 2 adult salmon and steelhead a day in all, and from June 16 to July 31, 2026 only 1 of them a steelhead. Release every steelhead from September 1 to December 31, 2026. You need a Combined Angling Tag and a Columbia River Basin Endorsement. Barbless hooks only.",
+       "uncertain": "Oregon and Washington open, change and close salmon and steelhead seasons here by notice during the year. Check ODFW’s updates right before you go."
+      },
+      "chinook": {
+       "seasons": [],
+       "text": "Closed at the end of 2026. Any season is set by notice.",
+       "uncertain": "Oregon and Washington open, change and close salmon and steelhead seasons here by notice during the year. Check ODFW’s updates right before you go."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "10-01",
+         "12-31"
+        ]
+       ],
+       "text": "By notice, October 1 to December 31, 2026: 2 coho a day. Release every Chinook and steelhead then. You need a Combined Angling Tag and a Columbia River Basin Endorsement. Barbless hooks only.",
+       "uncertain": "Oregon and Washington open, change and close salmon and steelhead seasons here by notice during the year. Check ODFW’s updates right before you go."
+      },
+      "trout": {
+       "seasons": [],
+       "text": "Closed all year for trout."
+      }
+     }
+    },
+    "mp": {
+     "name": "Columbia River, McNary Dam to the Washington state line",
+     "zone": "Columbia River",
+     "note": "A license from Oregon or Washington is good in a boat, as long as the season is open in that state. Follow the rules of the state whose water you are in, and keep one daily limit for the whole river. You need an Oregon license to fish from the Oregon bank, and to land fish in Oregon by boat unless you live in Washington. On the Washington bank and in its creeks and sloughs you need a Washington license.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ],
+        [
+         "06-16",
+         "07-31"
+        ]
+       ],
+       "text": "January 1 to March 31 and June 16 to July 31. Hatchery steelhead only, 2 adult salmon and steelhead a day in all, and from June 16 to July 31, 2026 only 1 of them a steelhead. Release every steelhead from September 1 to December 31, 2026. You need a Combined Angling Tag and a Columbia River Basin Endorsement. Barbless hooks only.",
+       "uncertain": "Oregon and Washington open, change and close salmon and steelhead seasons here by notice during the year. Check ODFW’s updates right before you go."
+      },
+      "chinook": {
+       "seasons": [],
+       "text": "Closed at the end of 2026. Any season is set by notice.",
+       "uncertain": "Oregon and Washington open, change and close salmon and steelhead seasons here by notice during the year. Check ODFW’s updates right before you go."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "10-01",
+         "12-31"
+        ]
+       ],
+       "text": "By notice, October 1 to December 31, 2026: 2 coho a day. Release every Chinook and steelhead then. You need a Combined Angling Tag and a Columbia River Basin Endorsement. Barbless hooks only.",
        "uncertain": "Oregon and Washington open, change and close salmon and steelhead seasons here by notice during the year. Check ODFW’s updates right before you go."
       },
       "trout": {
@@ -4956,6 +5120,384 @@
       }
      }
     },
+    "cb1": {
+     "name": "Coos Bay and Coos River, jetties to the forks",
+     "zone": "Southwest",
+     "note": "Creeks that run in and are not named in the book are closed for salmon and steelhead. They are open for trout May 22 to October 31, and above tidewater only artificial flies and lures are allowed in them until August 31. The sloughs on the bay are open as far up as the book names. In Isthmus Slough above milepost 3 on Highway 42 only anglers 17 and under and holders of a disability permit may fish, with a leader of 18 to 36 inches.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead only. Release wild steelhead. 2 adult salmon and steelhead a day combined, or 3 from December 1 to April 30 if at least one is a hatchery steelhead. You need a Combined Angling Tag. Bait allowed."
+      },
+      "chinook": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Open all year. ODFW sets how many wild Chinook you may keep each year. In 2026 that was 2 wild Chinook a day and 10 in all from July 1 to December 31, counted over Coos Bay, the Coos, the Millicoma and the South Fork up to Dellwood together. 2 adult salmon and steelhead a day combined, or 3 from December 1 to April 30 if at least one is a hatchery steelhead. From July 1 to December 31 you may keep 3 adult salmon a day, no more than 2 of them wild Chinook. You need a Combined Angling Tag. Bait allowed.",
+       "uncertain": "ODFW sets the limit for wild Chinook each year, so check its updates before you keep one."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery coho only, and only while Chinook or steelhead are open here. Release wild coho. 2 adult salmon and steelhead a day combined, or 3 from December 1 to April 30 if at least one is a hatchery steelhead. From July 1 to December 31 you may keep 3 adult salmon a day, no more than 2 of them wild Chinook. You need a Combined Angling Tag. Bait allowed. ODFW decides before September each year whether to open a wild coho season. In 2026 it was open here from September 19 to October 18, for 1 a day and 3 in all.",
+       "uncertain": "ODFW decides each year whether and where wild coho may be kept in fall, so check its updates."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "2 trout a day, each at least 8 inches long, and only 1 over 20 inches. A rainbow over 16 inches counts as a steelhead. Bait allowed."
+      }
+     }
+    },
+    "sc1": {
+     "name": "South Fork Coos River, mouth to Dellwood",
+     "zone": "Southwest",
+     "note": "Creeks that run in and are not named in the book are closed for salmon and steelhead. They are open for trout May 22 to October 31, and above tidewater only artificial flies and lures are allowed in them until August 31. The book ends this part at the head of tide at Dellwood. This map ends it at the Dellwood yard, the lowest place that can be.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead only. Release wild steelhead. 2 adult salmon and steelhead a day combined, or 3 from December 1 to April 30 if at least one is a hatchery steelhead. You need a Combined Angling Tag. Bait allowed."
+      },
+      "chinook": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Open all year. ODFW sets how many wild Chinook you may keep each year. In 2026 that was 2 wild Chinook a day and 10 in all from July 1 to December 31, counted over Coos Bay, the Coos, the Millicoma and the South Fork up to Dellwood together. 2 adult salmon and steelhead a day combined, or 3 from December 1 to April 30 if at least one is a hatchery steelhead. From July 1 to December 31 you may keep 3 adult salmon a day, no more than 2 of them wild Chinook. You need a Combined Angling Tag. Bait allowed.",
+       "uncertain": "ODFW sets the limit for wild Chinook each year, so check its updates before you keep one."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery coho only, and only while Chinook or steelhead are open here. Release wild coho. 2 adult salmon and steelhead a day combined, or 3 from December 1 to April 30 if at least one is a hatchery steelhead. From July 1 to December 31 you may keep 3 adult salmon a day, no more than 2 of them wild Chinook. You need a Combined Angling Tag. Bait allowed. ODFW decides before September each year whether to open a wild coho season. In 2026 it was open here from September 19 to October 18, for 1 a day and 3 in all.",
+       "uncertain": "ODFW decides each year whether and where wild coho may be kept in fall, so check its updates."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "2 trout a day, each at least 8 inches long, and only 1 over 20 inches. A rainbow over 16 inches counts as a steelhead. Bait allowed."
+      }
+     }
+    },
+    "sc2": {
+     "name": "South Fork Coos River, Dellwood to the concrete bridge near Tioga Creek",
+     "zone": "Southwest",
+     "note": "Creeks that run in and are not named in the book are closed for salmon and steelhead. They are open for trout May 22 to October 31, and above tidewater only artificial flies and lures are allowed in them until August 31. Above the concrete bridge, where this map ends, salmon and steelhead are closed.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead only. Release wild steelhead. 2 adult salmon and steelhead a day combined, or 3 from December 1 to April 30 if at least one is a hatchery steelhead. You need a Combined Angling Tag. Artificial flies and lures only from May 22 to August 31, and bait the rest of the year."
+      },
+      "chinook": {
+       "seasons": [],
+       "text": "Closed all year for Chinook."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery coho only, and only while steelhead are open here. Release wild coho. 2 adult salmon and steelhead a day combined, or 3 from December 1 to April 30 if at least one is a hatchery steelhead. You need a Combined Angling Tag. Artificial flies and lures only from May 22 to August 31, and bait the rest of the year. ODFW decides before September each year whether to open a wild coho season. The one in 2026 did not reach this water.",
+       "uncertain": "ODFW decides each year whether and where wild coho may be kept in fall, so check its updates."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "2 trout a day, each at least 8 inches long, and only 1 over 20 inches. A rainbow over 16 inches counts as a steelhead. Artificial flies and lures only until August 31."
+      }
+     }
+    },
+    "ml1": {
+     "name": "Millicoma River, mouth to the forks at Allegany",
+     "zone": "Southwest",
+     "note": "Creeks that run in and are not named in the book are closed for salmon and steelhead. They are open for trout May 22 to October 31, and above tidewater only artificial flies and lures are allowed in them until August 31.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead only. Release wild steelhead. 2 adult salmon and steelhead a day combined, or 3 from December 1 to April 30 if at least one is a hatchery steelhead. You need a Combined Angling Tag. Bait allowed."
+      },
+      "chinook": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Open all year. ODFW sets how many wild Chinook you may keep each year. In 2026 that was 2 wild Chinook a day and 10 in all from July 1 to December 31, counted over Coos Bay, the Coos, the Millicoma and the South Fork up to Dellwood together. 2 adult salmon and steelhead a day combined, or 3 from December 1 to April 30 if at least one is a hatchery steelhead. From July 1 to December 31 you may keep 3 adult salmon a day, no more than 2 of them wild Chinook. You need a Combined Angling Tag. Bait allowed.",
+       "uncertain": "ODFW sets the limit for wild Chinook each year, so check its updates before you keep one."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery coho only, and only while Chinook or steelhead are open here. Release wild coho. 2 adult salmon and steelhead a day combined, or 3 from December 1 to April 30 if at least one is a hatchery steelhead. From July 1 to December 31 you may keep 3 adult salmon a day, no more than 2 of them wild Chinook. You need a Combined Angling Tag. Bait allowed. ODFW decides before September each year whether to open a wild coho season. In 2026 it was open here from September 19 to October 18, for 1 a day and 3 in all.",
+       "uncertain": "ODFW decides each year whether and where wild coho may be kept in fall, so check its updates."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "2 trout a day, each at least 8 inches long, and only 1 over 20 inches. A rainbow over 16 inches counts as a steelhead. Bait allowed."
+      }
+     }
+    },
+    "em1": {
+     "name": "East Fork Millicoma River, mouth to Matson Creek",
+     "zone": "Southwest",
+     "note": "Creeks that run in and are not named in the book are closed for salmon and steelhead. They are open for trout May 22 to October 31, and above tidewater only artificial flies and lures are allowed in them until August 31. The river stays open for hatchery steelhead above this map.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead only. Release wild steelhead. 2 adult salmon and steelhead a day combined, or 3 from December 1 to April 30 if at least one is a hatchery steelhead. You need a Combined Angling Tag. Artificial flies and lures only from May 22 to August 31, and bait the rest of the year."
+      },
+      "chinook": {
+       "seasons": [],
+       "text": "Closed all year for Chinook."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery coho only, and only while steelhead are open here. Release wild coho. 2 adult salmon and steelhead a day combined, or 3 from December 1 to April 30 if at least one is a hatchery steelhead. You need a Combined Angling Tag. Artificial flies and lures only from May 22 to August 31, and bait the rest of the year. ODFW decides before September each year whether to open a wild coho season. The one in 2026 did not reach this water.",
+       "uncertain": "ODFW decides each year whether and where wild coho may be kept in fall, so check its updates."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "2 trout a day, each at least 8 inches long, and only 1 over 20 inches. A rainbow over 16 inches counts as a steelhead. Artificial flies and lures only until August 31."
+      }
+     }
+    },
+    "wm1": {
+     "name": "West Fork Millicoma River, mouth to Elk Creek",
+     "zone": "Southwest",
+     "note": "Creeks that run in and are not named in the book are closed for salmon and steelhead. They are open for trout May 22 to October 31, and above tidewater only artificial flies and lures are allowed in them until August 31. The river stays open for hatchery steelhead above this map.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead only. Release wild steelhead. 2 adult salmon and steelhead a day combined, or 3 from December 1 to April 30 if at least one is a hatchery steelhead. You need a Combined Angling Tag. Artificial flies and lures only from May 22 to August 31, and bait the rest of the year."
+      },
+      "chinook": {
+       "seasons": [],
+       "text": "Closed all year for Chinook."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery coho only, and only while steelhead are open here. Release wild coho. 2 adult salmon and steelhead a day combined, or 3 from December 1 to April 30 if at least one is a hatchery steelhead. You need a Combined Angling Tag. Artificial flies and lures only from May 22 to August 31, and bait the rest of the year. ODFW decides before September each year whether to open a wild coho season. The one in 2026 did not reach this water.",
+       "uncertain": "ODFW decides each year whether and where wild coho may be kept in fall, so check its updates."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "2 trout a day, each at least 8 inches long, and only 1 over 20 inches. A rainbow over 16 inches counts as a steelhead. Artificial flies and lures only until August 31."
+      }
+     }
+    },
+    "ct1": {
+     "name": "Chetco River, mouth to Nook Creek",
+     "zone": "Southwest",
+     "note": "Creeks that run in and are not named in the book are closed for salmon and steelhead. They are open for trout May 22 to October 31, and above tidewater only artificial flies and lures are allowed in them until August 31.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ],
+        [
+         "12-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead. You may also keep 1 wild steelhead a day, 3 from December 1 to April 30, with a Rogue-South Coast Wild Steelhead Harvest Tag. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag and a Rogue-South Coast Steelhead Validation. Bait allowed.",
+       "periods": [
+        [
+         "01-01",
+         "03-31",
+         "Hatchery steelhead, and 1 wild steelhead a day, 3 a season. You need a Rogue-South Coast Steelhead Validation, and a wild steelhead harvest tag to keep a wild one."
+        ],
+        [
+         "12-01",
+         "12-31",
+         "Hatchery steelhead, and 1 wild steelhead a day, 3 a season. You need a Rogue-South Coast Steelhead Validation, and a wild steelhead harvest tag to keep a wild one."
+        ]
+       ]
+      },
+      "chinook": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ],
+        [
+         "05-22",
+         "12-31"
+        ]
+       ],
+       "text": "January 1 to March 31, and May 22 to December 31. ODFW sets how many wild Chinook you may keep each year. In 2026 that was 1 a day and 5 in all from September 1 to December 31. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. Bait allowed in tidewater. Above it, artificial flies and lures only from May 22 to August 31. A stricter gear limit holds from September 1 to November 13, shown as a warning on those dates.",
+       "uncertain": "ODFW sets the limit for wild Chinook each year, so check its updates before you keep one. In the fall of 2026 it also kept the stricter gear limit to November 13."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ],
+        [
+         "05-22",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery coho only, and only while Chinook or steelhead are open here. Release wild coho. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. Bait allowed in tidewater. Above it, artificial flies and lures only from May 22 to August 31. A stricter gear limit holds from September 1 to November 13, shown as a warning on those dates."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "2 trout a day, each at least 8 inches long, and only 1 over 20 inches. A rainbow over 16 inches counts as a steelhead. In tidewater bait is allowed. Above it, artificial flies and lures only until August 31."
+      }
+     }
+    },
+    "ct2": {
+     "name": "Chetco River, Nook Creek to Mislatnah Creek",
+     "zone": "Southwest",
+     "note": "Creeks that run in and are not named in the book are closed for salmon and steelhead. They are open for trout May 22 to October 31, and above tidewater only artificial flies and lures are allowed in them until August 31. The same rules hold above this map.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ],
+        [
+         "12-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead. You may also keep 1 wild steelhead a day, 3 from December 1 to April 30, with a Rogue-South Coast Wild Steelhead Harvest Tag. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag and a Rogue-South Coast Steelhead Validation. Bait allowed.",
+       "periods": [
+        [
+         "01-01",
+         "03-31",
+         "Hatchery steelhead, and 1 wild steelhead a day, 3 a season. You need a Rogue-South Coast Steelhead Validation, and a wild steelhead harvest tag to keep a wild one."
+        ],
+        [
+         "12-01",
+         "12-31",
+         "Hatchery steelhead, and 1 wild steelhead a day, 3 a season. You need a Rogue-South Coast Steelhead Validation, and a wild steelhead harvest tag to keep a wild one."
+        ]
+       ]
+      },
+      "chinook": {
+       "seasons": [],
+       "text": "Closed all year for Chinook."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ],
+        [
+         "12-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery coho only, and only while steelhead are open here. Release wild coho. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. Bait allowed."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "2 trout a day, each at least 8 inches long, and only 1 over 20 inches. A rainbow over 16 inches counts as a steelhead. Artificial flies and lures only until August 31."
+      }
+     }
+    },
     "c1": {
      "name": "Clackamas River, mouth to River Mill Dam",
      "zone": "Willamette",
@@ -6307,6 +6849,165 @@
      ]
     },
     {
+     "section": "bp",
+     "name": "Bonneville Dam up to the signs 1,000 ft above it",
+     "closed": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "species": [
+      "steelhead",
+      "chinook",
+      "coho",
+      "trout"
+     ],
+     "approxRiverMiles": [
+      0,
+      0.3
+     ]
+    },
+    {
+     "section": "bp",
+     "name": "Water below The Dalles Dam",
+     "closed": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "species": [
+      "steelhead",
+      "chinook",
+      "coho",
+      "trout"
+     ],
+     "approxRiverMiles": [
+      46.1,
+      46.3
+     ]
+    },
+    {
+     "section": "dp",
+     "name": "The Dalles Dam and its powerhouse",
+     "closed": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "species": [
+      "steelhead",
+      "chinook",
+      "coho",
+      "trout"
+     ],
+     "approxRiverMiles": [
+      0,
+      0.7
+     ]
+    },
+    {
+     "section": "dp",
+     "name": "Water below John Day Dam",
+     "closed": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "species": [
+      "steelhead",
+      "chinook",
+      "coho",
+      "trout"
+     ],
+     "approxRiverMiles": [
+      24.2,
+      24.5
+     ]
+    },
+    {
+     "section": "bp",
+     "name": "Cool water at the mouth of Eagle Creek",
+     "closed": [
+      [
+       "07-15",
+       "09-15"
+      ]
+     ],
+     "species": [
+      "steelhead",
+      "chinook",
+      "coho",
+      "trout"
+     ],
+     "approxRiverMiles": [
+      0.2,
+      0.8
+     ]
+    },
+    {
+     "section": "bp",
+     "name": "Cool water at the mouth of Herman Creek",
+     "closed": [
+      [
+       "07-15",
+       "09-15"
+      ]
+     ],
+     "species": [
+      "steelhead",
+      "chinook",
+      "coho",
+      "trout"
+     ],
+     "approxRiverMiles": [
+      4.4,
+      5.2
+     ]
+    },
+    {
+     "section": "bp",
+     "name": "Herman Creek's mouth in fall",
+     "closed": [
+      [
+       "09-16",
+       "11-30"
+      ]
+     ],
+     "species": [
+      "steelhead",
+      "chinook",
+      "coho"
+     ],
+     "approxRiverMiles": [
+      4.4,
+      5.2
+     ]
+    },
+    {
+     "section": "dp",
+     "name": "Cool water at the mouth of the Deschutes",
+     "closed": [
+      [
+       "07-15",
+       "09-15"
+      ]
+     ],
+     "species": [
+      "steelhead",
+      "chinook",
+      "coho",
+      "trout"
+     ],
+     "approxRiverMiles": [
+      10.6,
+      13.1
+     ]
+    },
+    {
      "section": "um1",
      "name": "Spring Chinook closed from May 30, 2026",
      "closed": [
@@ -7388,6 +8089,66 @@
      ]
     },
     {
+     "section": "sc2",
+     "name": "Fish trap at Dellwood",
+     "closed": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "species": [
+      "steelhead",
+      "chinook",
+      "coho",
+      "trout"
+     ],
+     "approxRiverMiles": [
+      10.2,
+      10.4
+     ]
+    },
+    {
+     "section": "wm1",
+     "name": "Fish trap near mile 4",
+     "closed": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "species": [
+      "steelhead",
+      "chinook",
+      "coho",
+      "trout"
+     ],
+     "approxRiverMiles": [
+      3.9,
+      4.1
+     ]
+    },
+    {
+     "section": "wm1",
+     "name": "Fish trap at the Millicoma Interpretive Center",
+     "closed": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "species": [
+      "steelhead",
+      "chinook",
+      "coho",
+      "trout"
+     ],
+     "approxRiverMiles": [
+      11.4,
+      11.6
+     ]
+    },
+    {
      "section": "c2",
      "name": "Faraday Powerhouse",
      "closed": [
@@ -7760,6 +8521,246 @@
      "approxRiverMiles": [
       140.4,
       141.7
+     ]
+    },
+    {
+     "section": "bp",
+     "short": "Keep fish you must release in the water",
+     "text": "February 15 to June 15, in a boat under 30 ft, do not lift a salmon or steelhead out of the water if you must release it.",
+     "dates": [
+      [
+       "02-15",
+       "06-15"
+      ]
+     ],
+     "approxRiverMiles": [
+      0,
+      46.3
+     ]
+    },
+    {
+     "section": "bp",
+     "short": "Small single hooks from August",
+     "text": "August 1 to December 31, a lure for salmon or steelhead that sinks needs one single-point hook with a gap of 3/4 inch or less. Trolling from a boat is exempt.",
+     "dates": [
+      [
+       "08-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      0,
+      46.3
+     ]
+    },
+    {
+     "section": "dp",
+     "short": "Keep fish you must release in the water",
+     "text": "February 15 to June 15, in a boat under 30 ft, do not lift a salmon or steelhead out of the water if you must release it.",
+     "dates": [
+      [
+       "02-15",
+       "06-15"
+      ]
+     ],
+     "approxRiverMiles": [
+      0,
+      24.5
+     ]
+    },
+    {
+     "section": "dp",
+     "short": "Small single hooks from August",
+     "text": "August 1 to December 31, a lure for salmon or steelhead that sinks needs one single-point hook with a gap of 3/4 inch or less. Trolling from a boat is exempt.",
+     "dates": [
+      [
+       "08-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      0,
+      24.5
+     ]
+    },
+    {
+     "section": "jp",
+     "short": "Keep fish you must release in the water",
+     "text": "February 15 to June 15, in a boat under 30 ft, do not lift a salmon or steelhead out of the water if you must release it.",
+     "dates": [
+      [
+       "02-15",
+       "06-15"
+      ]
+     ],
+     "approxRiverMiles": [
+      0,
+      76.1
+     ]
+    },
+    {
+     "section": "jp",
+     "short": "Small single hooks from August",
+     "text": "August 1 to December 31, a lure for salmon or steelhead that sinks needs one single-point hook with a gap of 3/4 inch or less. Trolling from a boat is exempt.",
+     "dates": [
+      [
+       "08-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      0,
+      76.1
+     ]
+    },
+    {
+     "section": "mp",
+     "short": "Keep fish you must release in the water",
+     "text": "February 15 to June 15, in a boat under 30 ft, do not lift a salmon or steelhead out of the water if you must release it.",
+     "dates": [
+      [
+       "02-15",
+       "06-15"
+      ]
+     ],
+     "approxRiverMiles": [
+      0,
+      17.2
+     ]
+    },
+    {
+     "section": "mp",
+     "short": "Small single hooks from August",
+     "text": "August 1 to December 31, a lure for salmon or steelhead that sinks needs one single-point hook with a gap of 3/4 inch or less. Trolling from a boat is exempt.",
+     "dates": [
+      [
+       "08-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      0,
+      17.2
+     ]
+    },
+    {
+     "section": "bp",
+     "short": "Single hooks at Cascade Locks",
+     "text": "Only single-point hooks at Cascade Locks, from the boat ramp at the lower end of the locks to the upper end of the lock wall.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      1.9,
+      2.9
+     ]
+    },
+    {
+     "section": "bp",
+     "short": "Bank only above the Highway 197 bridge",
+     "text": "No fishing from a boat above the Highway 197 bridge. From the bank you may fish up to the fence 1,100 ft above it. Boats may not go there at all.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      45.7,
+      46.1
+     ]
+    },
+    {
+     "section": "dp",
+     "short": "Bank only below John Day Dam",
+     "text": "No fishing from a boat within about 3,000 ft below John Day Dam. From the bank you may fish up to 600 ft below the fishway entrance.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      23.9,
+      24.2
+     ]
+    },
+    {
+     "section": "jp",
+     "short": "Boats stay away from John Day Dam",
+     "text": "No fishing from a boat within about 1,000 yards above John Day Dam. Boats may not go there at all, except in the lock channel.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      0,
+      0.7
+     ]
+    },
+    {
+     "section": "jp",
+     "short": "No fishing from a boat near McNary Dam",
+     "text": "No fishing from a boat or anything else that floats in the hazard zone below McNary Dam. Boats may not go in there at all without leave. Signs mark the real edge.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      75.5,
+      76.1
+     ]
+    },
+    {
+     "section": "mp",
+     "short": "No fishing from a boat near McNary Dam",
+     "text": "No fishing from a boat or anything else that floats in the hazard zone above McNary Dam. Boats may not go in there at all without leave. Signs mark the real edge.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      0,
+      0.9
+     ]
+    },
+    {
+     "section": "bp",
+     "short": "No boats near Bonneville Dam",
+     "text": "Boats may not go near Bonneville Dam at all. Signs and buoys mark the edge.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      0,
+      0.3
+     ]
+    },
+    {
+     "section": "dp",
+     "short": "No boats near The Dalles Dam",
+     "text": "Boats may not go near The Dalles Dam at all. Signs and buoys mark the edge.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      0,
+      0.7
      ]
     },
     {
@@ -8896,6 +9897,81 @@
      ]
     },
     {
+     "section": "ct1",
+     "short": "Fly or bobber fishing only, and flies need an indicator",
+     "text": "Only fly fishing or bobber fishing is allowed, from September 1 to November 13, from about river mile 2.2 to Nook Creek. A fly must be fished under a strike indicator, so you may not swing one. For bobber fishing, use one single-point hook, a leader no longer than 36 inches, any weight within 36 inches of the hook, and a bobber that holds it all off the bottom.",
+     "dates": [
+      [
+       "09-01",
+       "11-13"
+      ]
+     ],
+     "approxRiverMiles": [
+      2,
+      13.8
+     ]
+    },
+    {
+     "section": "sc2",
+     "short": "You need a Weyerhaeuser permit to get to the water",
+     "text": "The land along nearly all of this water belongs to the timber company Weyerhaeuser. Get its recreation permit for the Millicoma tree farm before you go in, on foot or by car, and check its gates and dates at recreation.weyerhaeuser.com.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      9.7,
+      32.01
+     ]
+    },
+    {
+     "section": "ct1",
+     "short": "You need a free permit to float here",
+     "text": "The Forest Service requires a free permit to float the Chetco, all year. Fill it in at the boat registration station on North Bank Chetco River Road. Its page does not say whether that also holds below the national forest, so get one for any float. Motors are not allowed in the national forest.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      3.1,
+      13.8
+     ]
+    },
+    {
+     "section": "ct2",
+     "short": "You need a free permit to float here",
+     "text": "The Forest Service requires a free permit to float the Chetco, all year. Fill it in at the boat registration station on North Bank Chetco River Road. Its page does not say whether that also holds below the national forest, so get one for any float. Motors are not allowed in the national forest.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      13.8,
+      28.4
+     ]
+    },
+    {
+     "section": "wm1",
+     "short": "Look for a fish trap and stay 200 ft away",
+     "text": "ODFW has a fish trap on this water, and its papers disagree on the place. No fishing is allowed within 200 ft above or below it. The app closes the likeliest place, near mile 4. Look for the trap, and stay 200 ft away wherever it is.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      2,
+      4.3
+     ]
+    },
+    {
      "section": "s1",
      "short": "Posted spawning closures near here",
      "text": "In Oxbow Park, water within 200 ft of posted Chinook spawning areas is closed September 16 to November 15. Look for ODFW's markers.",
@@ -9469,6 +10545,138 @@
         ]
        ],
        "text": "June 16 to July 31: hatchery jacks only, 5 a day, so release every adult. A jack is 12 to 24 inches. Once you have kept 2 adult salmon or steelhead, stop fishing for jacks. Any other season is set by notice. You need a Combined Angling Tag and a Columbia River Basin Endorsement. Barbless hooks only.",
+       "uncertain": "Oregon and Washington open, change and close salmon and steelhead seasons here by notice during the year. Check ODFW’s updates right before you go."
+      },
+      "coho": {
+       "seasons": [],
+       "text": "Closed unless a notice opens it, which usually happens in late summer and fall.",
+       "uncertain": "Oregon and Washington open, change and close salmon and steelhead seasons here by notice during the year. Check ODFW’s updates right before you go."
+      },
+      "trout": {
+       "seasons": [],
+       "text": "Closed all year for trout."
+      }
+     }
+    },
+    "bp": {
+     "name": "Columbia River, Bonneville Dam to The Dalles Dam",
+     "zone": "Columbia River",
+     "note": "A license from Oregon or Washington is good in a boat, as long as the season is open in that state. Follow the rules of the state whose water you are in, and keep one daily limit for the whole river. You need an Oregon license to fish from the Oregon bank, and to land fish in Oregon by boat unless you live in Washington. On the Washington bank and in its creeks and sloughs you need a Washington license.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ],
+        [
+         "06-16",
+         "07-31"
+        ],
+        [
+         "11-01",
+         "12-31"
+        ]
+       ],
+       "text": "January 1 to March 31, June 16 to July 31 and November 1 to December 31. Hatchery steelhead only, 2 adult salmon and steelhead a day in all. Release wild steelhead. You need a Combined Angling Tag and a Columbia River Basin Endorsement. Barbless hooks only.",
+       "uncertain": "Oregon and Washington open, change and close salmon and steelhead seasons here by notice during the year. Check ODFW’s updates right before you go."
+      },
+      "chinook": {
+       "seasons": [],
+       "text": "Closed unless a notice opens it, which usually happens in spring and from late summer.",
+       "uncertain": "Oregon and Washington open, change and close salmon and steelhead seasons here by notice during the year. Check ODFW’s updates right before you go."
+      },
+      "coho": {
+       "seasons": [],
+       "text": "Closed unless a notice opens it, which usually happens in late summer and fall.",
+       "uncertain": "Oregon and Washington open, change and close salmon and steelhead seasons here by notice during the year. Check ODFW’s updates right before you go."
+      },
+      "trout": {
+       "seasons": [],
+       "text": "Closed all year for trout."
+      }
+     }
+    },
+    "dp": {
+     "name": "Columbia River, The Dalles Dam to John Day Dam",
+     "zone": "Columbia River",
+     "note": "A license from Oregon or Washington is good in a boat, as long as the season is open in that state. Follow the rules of the state whose water you are in, and keep one daily limit for the whole river. You need an Oregon license to fish from the Oregon bank, and to land fish in Oregon by boat unless you live in Washington. On the Washington bank and in its creeks and sloughs you need a Washington license.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "06-16",
+         "07-31"
+        ]
+       ],
+       "text": "June 16 to July 31. Hatchery steelhead only, 2 adult salmon and steelhead a day in all. Release wild steelhead. ODFW closed January 1 to March 31, 2027, when the book has it open. You need a Combined Angling Tag and a Columbia River Basin Endorsement. Barbless hooks only.",
+       "uncertain": "Oregon and Washington open, change and close salmon and steelhead seasons here by notice during the year. Check ODFW’s updates right before you go."
+      },
+      "chinook": {
+       "seasons": [],
+       "text": "Closed unless a notice opens it, which usually happens in spring and from late summer.",
+       "uncertain": "Oregon and Washington open, change and close salmon and steelhead seasons here by notice during the year. Check ODFW’s updates right before you go."
+      },
+      "coho": {
+       "seasons": [],
+       "text": "Closed unless a notice opens it, which usually happens in late summer and fall.",
+       "uncertain": "Oregon and Washington open, change and close salmon and steelhead seasons here by notice during the year. Check ODFW’s updates right before you go."
+      },
+      "trout": {
+       "seasons": [],
+       "text": "Closed all year for trout."
+      }
+     }
+    },
+    "jp": {
+     "name": "Columbia River, John Day Dam to McNary Dam",
+     "zone": "Columbia River",
+     "note": "A license from Oregon or Washington is good in a boat, as long as the season is open in that state. Follow the rules of the state whose water you are in, and keep one daily limit for the whole river. You need an Oregon license to fish from the Oregon bank, and to land fish in Oregon by boat unless you live in Washington. On the Washington bank and in its creeks and sloughs you need a Washington license.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "06-16",
+         "07-31"
+        ]
+       ],
+       "text": "June 16 to July 31. Hatchery steelhead only, 2 adult salmon and steelhead a day in all. Release wild steelhead. ODFW closed January 1 to March 31, 2027, when the book has it open. You need a Combined Angling Tag and a Columbia River Basin Endorsement. Barbless hooks only.",
+       "uncertain": "Oregon and Washington open, change and close salmon and steelhead seasons here by notice during the year. Check ODFW’s updates right before you go."
+      },
+      "chinook": {
+       "seasons": [],
+       "text": "Closed unless a notice opens it, which usually happens in spring and from late summer.",
+       "uncertain": "Oregon and Washington open, change and close salmon and steelhead seasons here by notice during the year. Check ODFW’s updates right before you go."
+      },
+      "coho": {
+       "seasons": [],
+       "text": "Closed unless a notice opens it, which usually happens in late summer and fall.",
+       "uncertain": "Oregon and Washington open, change and close salmon and steelhead seasons here by notice during the year. Check ODFW’s updates right before you go."
+      },
+      "trout": {
+       "seasons": [],
+       "text": "Closed all year for trout."
+      }
+     }
+    },
+    "mp": {
+     "name": "Columbia River, McNary Dam to the Washington state line",
+     "zone": "Columbia River",
+     "note": "A license from Oregon or Washington is good in a boat, as long as the season is open in that state. Follow the rules of the state whose water you are in, and keep one daily limit for the whole river. You need an Oregon license to fish from the Oregon bank, and to land fish in Oregon by boat unless you live in Washington. On the Washington bank and in its creeks and sloughs you need a Washington license.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "06-16",
+         "07-31"
+        ]
+       ],
+       "text": "June 16 to July 31. Hatchery steelhead only, 2 adult salmon and steelhead a day in all. Release wild steelhead. ODFW closed January 1 to March 31, 2027, when the book has it open. You need a Combined Angling Tag and a Columbia River Basin Endorsement. Barbless hooks only.",
+       "uncertain": "Oregon and Washington open, change and close salmon and steelhead seasons here by notice during the year. Check ODFW’s updates right before you go."
+      },
+      "chinook": {
+       "seasons": [],
+       "text": "Closed unless a notice opens it, which usually happens in spring and from late summer.",
        "uncertain": "Oregon and Washington open, change and close salmon and steelhead seasons here by notice during the year. Check ODFW’s updates right before you go."
       },
       "coho": {
@@ -13981,6 +15189,384 @@
       }
      }
     },
+    "cb1": {
+     "name": "Coos Bay and Coos River, jetties to the forks",
+     "zone": "Southwest",
+     "note": "Creeks that run in and are not named in the book are closed for salmon and steelhead. They are open for trout May 22 to October 31, and above tidewater only artificial flies and lures are allowed in them until August 31. The sloughs on the bay are open as far up as the book names. In Isthmus Slough above milepost 3 on Highway 42 only anglers 17 and under and holders of a disability permit may fish, with a leader of 18 to 36 inches.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead only. Release wild steelhead. 2 adult salmon and steelhead a day combined, or 3 from December 1 to April 30 if at least one is a hatchery steelhead. You need a Combined Angling Tag. Bait allowed."
+      },
+      "chinook": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Open all year. ODFW sets how many wild Chinook you may keep each year. In 2026 that was 2 wild Chinook a day and 10 in all from July 1 to December 31, counted over Coos Bay, the Coos, the Millicoma and the South Fork up to Dellwood together. 2 adult salmon and steelhead a day combined, or 3 from December 1 to April 30 if at least one is a hatchery steelhead. You need a Combined Angling Tag. Bait allowed.",
+       "uncertain": "ODFW sets the limit for wild Chinook each year, so check its updates before you keep one."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery coho only, and only while Chinook or steelhead are open here. Release wild coho. 2 adult salmon and steelhead a day combined, or 3 from December 1 to April 30 if at least one is a hatchery steelhead. You need a Combined Angling Tag. Bait allowed. ODFW decides before September each year whether to open a wild coho season. In 2026 it was open here from September 19 to October 18, for 1 a day and 3 in all.",
+       "uncertain": "ODFW decides each year whether and where wild coho may be kept in fall, so check its updates."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "2 trout a day, each at least 8 inches long, and only 1 over 20 inches. A rainbow over 16 inches counts as a steelhead. Bait allowed."
+      }
+     }
+    },
+    "sc1": {
+     "name": "South Fork Coos River, mouth to Dellwood",
+     "zone": "Southwest",
+     "note": "Creeks that run in and are not named in the book are closed for salmon and steelhead. They are open for trout May 22 to October 31, and above tidewater only artificial flies and lures are allowed in them until August 31. The book ends this part at the head of tide at Dellwood. This map ends it at the Dellwood yard, the lowest place that can be.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead only. Release wild steelhead. 2 adult salmon and steelhead a day combined, or 3 from December 1 to April 30 if at least one is a hatchery steelhead. You need a Combined Angling Tag. Bait allowed."
+      },
+      "chinook": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Open all year. ODFW sets how many wild Chinook you may keep each year. In 2026 that was 2 wild Chinook a day and 10 in all from July 1 to December 31, counted over Coos Bay, the Coos, the Millicoma and the South Fork up to Dellwood together. 2 adult salmon and steelhead a day combined, or 3 from December 1 to April 30 if at least one is a hatchery steelhead. You need a Combined Angling Tag. Bait allowed.",
+       "uncertain": "ODFW sets the limit for wild Chinook each year, so check its updates before you keep one."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery coho only, and only while Chinook or steelhead are open here. Release wild coho. 2 adult salmon and steelhead a day combined, or 3 from December 1 to April 30 if at least one is a hatchery steelhead. You need a Combined Angling Tag. Bait allowed. ODFW decides before September each year whether to open a wild coho season. In 2026 it was open here from September 19 to October 18, for 1 a day and 3 in all.",
+       "uncertain": "ODFW decides each year whether and where wild coho may be kept in fall, so check its updates."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "2 trout a day, each at least 8 inches long, and only 1 over 20 inches. A rainbow over 16 inches counts as a steelhead. Bait allowed."
+      }
+     }
+    },
+    "sc2": {
+     "name": "South Fork Coos River, Dellwood to the concrete bridge near Tioga Creek",
+     "zone": "Southwest",
+     "note": "Creeks that run in and are not named in the book are closed for salmon and steelhead. They are open for trout May 22 to October 31, and above tidewater only artificial flies and lures are allowed in them until August 31. Above the concrete bridge, where this map ends, salmon and steelhead are closed.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead only. Release wild steelhead. 2 adult salmon and steelhead a day combined, or 3 from December 1 to April 30 if at least one is a hatchery steelhead. You need a Combined Angling Tag. Artificial flies and lures only from May 22 to August 31, and bait the rest of the year."
+      },
+      "chinook": {
+       "seasons": [],
+       "text": "Closed all year for Chinook."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery coho only, and only while steelhead are open here. Release wild coho. 2 adult salmon and steelhead a day combined, or 3 from December 1 to April 30 if at least one is a hatchery steelhead. You need a Combined Angling Tag. Artificial flies and lures only from May 22 to August 31, and bait the rest of the year. ODFW decides before September each year whether to open a wild coho season. The one in 2026 did not reach this water.",
+       "uncertain": "ODFW decides each year whether and where wild coho may be kept in fall, so check its updates."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "2 trout a day, each at least 8 inches long, and only 1 over 20 inches. A rainbow over 16 inches counts as a steelhead. Artificial flies and lures only until August 31."
+      }
+     }
+    },
+    "ml1": {
+     "name": "Millicoma River, mouth to the forks at Allegany",
+     "zone": "Southwest",
+     "note": "Creeks that run in and are not named in the book are closed for salmon and steelhead. They are open for trout May 22 to October 31, and above tidewater only artificial flies and lures are allowed in them until August 31.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead only. Release wild steelhead. 2 adult salmon and steelhead a day combined, or 3 from December 1 to April 30 if at least one is a hatchery steelhead. You need a Combined Angling Tag. Bait allowed."
+      },
+      "chinook": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Open all year. ODFW sets how many wild Chinook you may keep each year. In 2026 that was 2 wild Chinook a day and 10 in all from July 1 to December 31, counted over Coos Bay, the Coos, the Millicoma and the South Fork up to Dellwood together. 2 adult salmon and steelhead a day combined, or 3 from December 1 to April 30 if at least one is a hatchery steelhead. You need a Combined Angling Tag. Bait allowed.",
+       "uncertain": "ODFW sets the limit for wild Chinook each year, so check its updates before you keep one."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery coho only, and only while Chinook or steelhead are open here. Release wild coho. 2 adult salmon and steelhead a day combined, or 3 from December 1 to April 30 if at least one is a hatchery steelhead. You need a Combined Angling Tag. Bait allowed. ODFW decides before September each year whether to open a wild coho season. In 2026 it was open here from September 19 to October 18, for 1 a day and 3 in all.",
+       "uncertain": "ODFW decides each year whether and where wild coho may be kept in fall, so check its updates."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "2 trout a day, each at least 8 inches long, and only 1 over 20 inches. A rainbow over 16 inches counts as a steelhead. Bait allowed."
+      }
+     }
+    },
+    "em1": {
+     "name": "East Fork Millicoma River, mouth to Matson Creek",
+     "zone": "Southwest",
+     "note": "Creeks that run in and are not named in the book are closed for salmon and steelhead. They are open for trout May 22 to October 31, and above tidewater only artificial flies and lures are allowed in them until August 31. The river stays open for hatchery steelhead above this map.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead only. Release wild steelhead. 2 adult salmon and steelhead a day combined, or 3 from December 1 to April 30 if at least one is a hatchery steelhead. You need a Combined Angling Tag. Artificial flies and lures only from May 22 to August 31, and bait the rest of the year."
+      },
+      "chinook": {
+       "seasons": [],
+       "text": "Closed all year for Chinook."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery coho only, and only while steelhead are open here. Release wild coho. 2 adult salmon and steelhead a day combined, or 3 from December 1 to April 30 if at least one is a hatchery steelhead. You need a Combined Angling Tag. Artificial flies and lures only from May 22 to August 31, and bait the rest of the year. ODFW decides before September each year whether to open a wild coho season. The one in 2026 did not reach this water.",
+       "uncertain": "ODFW decides each year whether and where wild coho may be kept in fall, so check its updates."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "2 trout a day, each at least 8 inches long, and only 1 over 20 inches. A rainbow over 16 inches counts as a steelhead. Artificial flies and lures only until August 31."
+      }
+     }
+    },
+    "wm1": {
+     "name": "West Fork Millicoma River, mouth to Elk Creek",
+     "zone": "Southwest",
+     "note": "Creeks that run in and are not named in the book are closed for salmon and steelhead. They are open for trout May 22 to October 31, and above tidewater only artificial flies and lures are allowed in them until August 31. The river stays open for hatchery steelhead above this map.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead only. Release wild steelhead. 2 adult salmon and steelhead a day combined, or 3 from December 1 to April 30 if at least one is a hatchery steelhead. You need a Combined Angling Tag. Artificial flies and lures only from May 22 to August 31, and bait the rest of the year."
+      },
+      "chinook": {
+       "seasons": [],
+       "text": "Closed all year for Chinook."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery coho only, and only while steelhead are open here. Release wild coho. 2 adult salmon and steelhead a day combined, or 3 from December 1 to April 30 if at least one is a hatchery steelhead. You need a Combined Angling Tag. Artificial flies and lures only from May 22 to August 31, and bait the rest of the year. ODFW decides before September each year whether to open a wild coho season. The one in 2026 did not reach this water.",
+       "uncertain": "ODFW decides each year whether and where wild coho may be kept in fall, so check its updates."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "2 trout a day, each at least 8 inches long, and only 1 over 20 inches. A rainbow over 16 inches counts as a steelhead. Artificial flies and lures only until August 31."
+      }
+     }
+    },
+    "ct1": {
+     "name": "Chetco River, mouth to Nook Creek",
+     "zone": "Southwest",
+     "note": "Creeks that run in and are not named in the book are closed for salmon and steelhead. They are open for trout May 22 to October 31, and above tidewater only artificial flies and lures are allowed in them until August 31.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ],
+        [
+         "12-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead. You may also keep 1 wild steelhead a day, 3 from December 1 to April 30, with a Rogue-South Coast Wild Steelhead Harvest Tag. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag and a Rogue-South Coast Steelhead Validation. Bait allowed.",
+       "periods": [
+        [
+         "01-01",
+         "03-31",
+         "Hatchery steelhead, and 1 wild steelhead a day, 3 a season. You need a Rogue-South Coast Steelhead Validation, and a wild steelhead harvest tag to keep a wild one."
+        ],
+        [
+         "12-01",
+         "12-31",
+         "Hatchery steelhead, and 1 wild steelhead a day, 3 a season. You need a Rogue-South Coast Steelhead Validation, and a wild steelhead harvest tag to keep a wild one."
+        ]
+       ]
+      },
+      "chinook": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ],
+        [
+         "05-22",
+         "12-31"
+        ]
+       ],
+       "text": "January 1 to March 31, and May 22 to December 31. ODFW sets how many wild Chinook you may keep each year. In 2026 that was 1 a day and 5 in all from September 1 to December 31. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. Bait allowed in tidewater. Above it, artificial flies and lures only from May 22 to August 31. A stricter gear limit holds from September 1 to November 3, shown as a warning on those dates.",
+       "uncertain": "ODFW sets the limit for wild Chinook each year, so check its updates before you keep one. In the fall of 2026 it also kept the stricter gear limit past November 3."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ],
+        [
+         "05-22",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery coho only, and only while Chinook or steelhead are open here. Release wild coho. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. Bait allowed in tidewater. Above it, artificial flies and lures only from May 22 to August 31. A stricter gear limit holds from September 1 to November 3, shown as a warning on those dates."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "2 trout a day, each at least 8 inches long, and only 1 over 20 inches. A rainbow over 16 inches counts as a steelhead. In tidewater bait is allowed. Above it, artificial flies and lures only until August 31."
+      }
+     }
+    },
+    "ct2": {
+     "name": "Chetco River, Nook Creek to Mislatnah Creek",
+     "zone": "Southwest",
+     "note": "Creeks that run in and are not named in the book are closed for salmon and steelhead. They are open for trout May 22 to October 31, and above tidewater only artificial flies and lures are allowed in them until August 31. The same rules hold above this map.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ],
+        [
+         "12-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead. You may also keep 1 wild steelhead a day, 3 from December 1 to April 30, with a Rogue-South Coast Wild Steelhead Harvest Tag. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag and a Rogue-South Coast Steelhead Validation. Bait allowed.",
+       "periods": [
+        [
+         "01-01",
+         "03-31",
+         "Hatchery steelhead, and 1 wild steelhead a day, 3 a season. You need a Rogue-South Coast Steelhead Validation, and a wild steelhead harvest tag to keep a wild one."
+        ],
+        [
+         "12-01",
+         "12-31",
+         "Hatchery steelhead, and 1 wild steelhead a day, 3 a season. You need a Rogue-South Coast Steelhead Validation, and a wild steelhead harvest tag to keep a wild one."
+        ]
+       ]
+      },
+      "chinook": {
+       "seasons": [],
+       "text": "Closed all year for Chinook."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ],
+        [
+         "12-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery coho only, and only while steelhead are open here. Release wild coho. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. Bait allowed."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "2 trout a day, each at least 8 inches long, and only 1 over 20 inches. A rainbow over 16 inches counts as a steelhead. Artificial flies and lures only until August 31."
+      }
+     }
+    },
     "c1": {
      "name": "Clackamas River, mouth to River Mill Dam",
      "zone": "Willamette",
@@ -15279,6 +16865,165 @@
      ]
     },
     {
+     "section": "bp",
+     "name": "Bonneville Dam up to the signs 1,000 ft above it",
+     "closed": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "species": [
+      "steelhead",
+      "chinook",
+      "coho",
+      "trout"
+     ],
+     "approxRiverMiles": [
+      0,
+      0.3
+     ]
+    },
+    {
+     "section": "bp",
+     "name": "Water below The Dalles Dam",
+     "closed": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "species": [
+      "steelhead",
+      "chinook",
+      "coho",
+      "trout"
+     ],
+     "approxRiverMiles": [
+      46.1,
+      46.3
+     ]
+    },
+    {
+     "section": "dp",
+     "name": "The Dalles Dam and its powerhouse",
+     "closed": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "species": [
+      "steelhead",
+      "chinook",
+      "coho",
+      "trout"
+     ],
+     "approxRiverMiles": [
+      0,
+      0.7
+     ]
+    },
+    {
+     "section": "dp",
+     "name": "Water below John Day Dam",
+     "closed": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "species": [
+      "steelhead",
+      "chinook",
+      "coho",
+      "trout"
+     ],
+     "approxRiverMiles": [
+      24.2,
+      24.5
+     ]
+    },
+    {
+     "section": "bp",
+     "name": "Cool water at the mouth of Eagle Creek",
+     "closed": [
+      [
+       "07-15",
+       "09-15"
+      ]
+     ],
+     "species": [
+      "steelhead",
+      "chinook",
+      "coho",
+      "trout"
+     ],
+     "approxRiverMiles": [
+      0.2,
+      0.8
+     ]
+    },
+    {
+     "section": "bp",
+     "name": "Cool water at the mouth of Herman Creek",
+     "closed": [
+      [
+       "07-15",
+       "09-15"
+      ]
+     ],
+     "species": [
+      "steelhead",
+      "chinook",
+      "coho",
+      "trout"
+     ],
+     "approxRiverMiles": [
+      4.4,
+      5.2
+     ]
+    },
+    {
+     "section": "bp",
+     "name": "Herman Creek's mouth in fall",
+     "closed": [
+      [
+       "09-16",
+       "11-30"
+      ]
+     ],
+     "species": [
+      "steelhead",
+      "chinook",
+      "coho"
+     ],
+     "approxRiverMiles": [
+      4.4,
+      5.2
+     ]
+    },
+    {
+     "section": "dp",
+     "name": "Cool water at the mouth of the Deschutes",
+     "closed": [
+      [
+       "07-15",
+       "09-15"
+      ]
+     ],
+     "species": [
+      "steelhead",
+      "chinook",
+      "coho",
+      "trout"
+     ],
+     "approxRiverMiles": [
+      10.6,
+      13.1
+     ]
+    },
+    {
      "section": "jd2",
      "name": "Tumwater Falls, from a quarter mile below to 200 ft above",
      "closed": [
@@ -15946,6 +17691,66 @@
      ]
     },
     {
+     "section": "sc2",
+     "name": "Fish trap at Dellwood",
+     "closed": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "species": [
+      "steelhead",
+      "chinook",
+      "coho",
+      "trout"
+     ],
+     "approxRiverMiles": [
+      10.2,
+      10.4
+     ]
+    },
+    {
+     "section": "wm1",
+     "name": "Fish trap near mile 4",
+     "closed": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "species": [
+      "steelhead",
+      "chinook",
+      "coho",
+      "trout"
+     ],
+     "approxRiverMiles": [
+      3.9,
+      4.1
+     ]
+    },
+    {
+     "section": "wm1",
+     "name": "Fish trap at the Millicoma Interpretive Center",
+     "closed": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "species": [
+      "steelhead",
+      "chinook",
+      "coho",
+      "trout"
+     ],
+     "approxRiverMiles": [
+      11.4,
+      11.6
+     ]
+    },
+    {
      "section": "c2",
      "name": "Faraday Powerhouse",
      "closed": [
@@ -16318,6 +18123,246 @@
      "approxRiverMiles": [
       140.4,
       141.7
+     ]
+    },
+    {
+     "section": "bp",
+     "short": "Keep fish you must release in the water",
+     "text": "February 15 to June 15, in a boat under 30 ft, do not lift a salmon or steelhead out of the water if you must release it.",
+     "dates": [
+      [
+       "02-15",
+       "06-15"
+      ]
+     ],
+     "approxRiverMiles": [
+      0,
+      46.3
+     ]
+    },
+    {
+     "section": "bp",
+     "short": "Small single hooks from August",
+     "text": "August 1 to December 31, a lure for salmon or steelhead that sinks needs one single-point hook with a gap of 3/4 inch or less. Trolling from a boat is exempt.",
+     "dates": [
+      [
+       "08-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      0,
+      46.3
+     ]
+    },
+    {
+     "section": "dp",
+     "short": "Keep fish you must release in the water",
+     "text": "February 15 to June 15, in a boat under 30 ft, do not lift a salmon or steelhead out of the water if you must release it.",
+     "dates": [
+      [
+       "02-15",
+       "06-15"
+      ]
+     ],
+     "approxRiverMiles": [
+      0,
+      24.5
+     ]
+    },
+    {
+     "section": "dp",
+     "short": "Small single hooks from August",
+     "text": "August 1 to December 31, a lure for salmon or steelhead that sinks needs one single-point hook with a gap of 3/4 inch or less. Trolling from a boat is exempt.",
+     "dates": [
+      [
+       "08-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      0,
+      24.5
+     ]
+    },
+    {
+     "section": "jp",
+     "short": "Keep fish you must release in the water",
+     "text": "February 15 to June 15, in a boat under 30 ft, do not lift a salmon or steelhead out of the water if you must release it.",
+     "dates": [
+      [
+       "02-15",
+       "06-15"
+      ]
+     ],
+     "approxRiverMiles": [
+      0,
+      76.1
+     ]
+    },
+    {
+     "section": "jp",
+     "short": "Small single hooks from August",
+     "text": "August 1 to December 31, a lure for salmon or steelhead that sinks needs one single-point hook with a gap of 3/4 inch or less. Trolling from a boat is exempt.",
+     "dates": [
+      [
+       "08-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      0,
+      76.1
+     ]
+    },
+    {
+     "section": "mp",
+     "short": "Keep fish you must release in the water",
+     "text": "February 15 to June 15, in a boat under 30 ft, do not lift a salmon or steelhead out of the water if you must release it.",
+     "dates": [
+      [
+       "02-15",
+       "06-15"
+      ]
+     ],
+     "approxRiverMiles": [
+      0,
+      17.2
+     ]
+    },
+    {
+     "section": "mp",
+     "short": "Small single hooks from August",
+     "text": "August 1 to December 31, a lure for salmon or steelhead that sinks needs one single-point hook with a gap of 3/4 inch or less. Trolling from a boat is exempt.",
+     "dates": [
+      [
+       "08-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      0,
+      17.2
+     ]
+    },
+    {
+     "section": "bp",
+     "short": "Single hooks at Cascade Locks",
+     "text": "Only single-point hooks at Cascade Locks, from the boat ramp at the lower end of the locks to the upper end of the lock wall.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      1.9,
+      2.9
+     ]
+    },
+    {
+     "section": "bp",
+     "short": "Bank only above the Highway 197 bridge",
+     "text": "No fishing from a boat above the Highway 197 bridge. From the bank you may fish up to the fence 1,100 ft above it. Boats may not go there at all.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      45.7,
+      46.1
+     ]
+    },
+    {
+     "section": "dp",
+     "short": "Bank only below John Day Dam",
+     "text": "No fishing from a boat within about 3,000 ft below John Day Dam. From the bank you may fish up to 600 ft below the fishway entrance.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      23.9,
+      24.2
+     ]
+    },
+    {
+     "section": "jp",
+     "short": "Boats stay away from John Day Dam",
+     "text": "No fishing from a boat within about 1,000 yards above John Day Dam. Boats may not go there at all, except in the lock channel.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      0,
+      0.7
+     ]
+    },
+    {
+     "section": "jp",
+     "short": "No fishing from a boat near McNary Dam",
+     "text": "No fishing from a boat or anything else that floats in the hazard zone below McNary Dam. Boats may not go in there at all without leave. Signs mark the real edge.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      75.5,
+      76.1
+     ]
+    },
+    {
+     "section": "mp",
+     "short": "No fishing from a boat near McNary Dam",
+     "text": "No fishing from a boat or anything else that floats in the hazard zone above McNary Dam. Boats may not go in there at all without leave. Signs mark the real edge.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      0,
+      0.9
+     ]
+    },
+    {
+     "section": "bp",
+     "short": "No boats near Bonneville Dam",
+     "text": "Boats may not go near Bonneville Dam at all. Signs and buoys mark the edge.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      0,
+      0.3
+     ]
+    },
+    {
+     "section": "dp",
+     "short": "No boats near The Dalles Dam",
+     "text": "Boats may not go near The Dalles Dam at all. Signs and buoys mark the edge.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      0,
+      0.7
      ]
     },
     {
@@ -17454,6 +19499,81 @@
      ]
     },
     {
+     "section": "ct1",
+     "short": "Fly or bobber fishing only, and flies need an indicator",
+     "text": "Only fly fishing or bobber fishing is allowed, from September 1 to November 3, from about river mile 2.2 to Nook Creek. A fly must be fished under a strike indicator, so you may not swing one. For bobber fishing, use one single-point hook, a leader no longer than 36 inches, any weight within 36 inches of the hook, and a bobber that holds it all off the bottom.",
+     "dates": [
+      [
+       "09-01",
+       "11-03"
+      ]
+     ],
+     "approxRiverMiles": [
+      2,
+      13.8
+     ]
+    },
+    {
+     "section": "sc2",
+     "short": "You need a Weyerhaeuser permit to get to the water",
+     "text": "The land along nearly all of this water belongs to the timber company Weyerhaeuser. Get its recreation permit for the Millicoma tree farm before you go in, on foot or by car, and check its gates and dates at recreation.weyerhaeuser.com.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      9.7,
+      32.01
+     ]
+    },
+    {
+     "section": "ct1",
+     "short": "You need a free permit to float here",
+     "text": "The Forest Service requires a free permit to float the Chetco, all year. Fill it in at the boat registration station on North Bank Chetco River Road. Its page does not say whether that also holds below the national forest, so get one for any float. Motors are not allowed in the national forest.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      3.1,
+      13.8
+     ]
+    },
+    {
+     "section": "ct2",
+     "short": "You need a free permit to float here",
+     "text": "The Forest Service requires a free permit to float the Chetco, all year. Fill it in at the boat registration station on North Bank Chetco River Road. Its page does not say whether that also holds below the national forest, so get one for any float. Motors are not allowed in the national forest.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      13.8,
+      28.4
+     ]
+    },
+    {
+     "section": "wm1",
+     "short": "Look for a fish trap and stay 200 ft away",
+     "text": "ODFW has a fish trap on this water, and its papers disagree on the place. No fishing is allowed within 200 ft above or below it. The app closes the likeliest place, near mile 4. Look for the trap, and stay 200 ft away wherever it is.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      2,
+      4.3
+     ]
+    },
+    {
      "section": "s1",
      "short": "Posted spawning closures near here",
      "text": "In Oxbow Park, water within 200 ft of posted Chinook spawning areas is closed September 16 to November 15. Look for ODFW's markers.",
@@ -18334,6 +20454,66 @@
    "columbia",
    102.5,
    141.7
+  ],
+  "bp": [
+   "bonnevillepool",
+   0,
+   46.3
+  ],
+  "dp": [
+   "dallespool",
+   0,
+   24.5
+  ],
+  "jp": [
+   "johndaypool",
+   0,
+   76.1
+  ],
+  "mp": [
+   "mcnarypool",
+   0,
+   17.2
+  ],
+  "cb1": [
+   "coos",
+   0,
+   20.05
+  ],
+  "sc1": [
+   "sfcoos",
+   0,
+   9.7
+  ],
+  "sc2": [
+   "sfcoos",
+   9.7,
+   32.01
+  ],
+  "ml1": [
+   "millicoma",
+   0,
+   8.98
+  ],
+  "em1": [
+   "efmillicoma",
+   0,
+   12.4
+  ],
+  "wm1": [
+   "wfmillicoma",
+   0,
+   30.3
+  ],
+  "ct1": [
+   "chetco",
+   0,
+   13.8
+  ],
+  "ct2": [
+   "chetco",
+   13.8,
+   28.4
   ]
  }
 }
