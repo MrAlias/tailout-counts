@@ -1,11 +1,11 @@
 {
  "format": 1,
- "revision": 26,
+ "revision": 31,
  "checked": "2027-01-01",
  "books": [
   {
    "year": 2026,
-   "zone": "Central, Columbia River, Northeast, Northwest, Snake River, Southwest and Willamette",
+   "zone": "Central, Columbia River, Northeast, Northwest, Snake River, Southeast, Southwest and Willamette",
    "checked": "2026-12-29",
    "sources": [
     {
@@ -35,6 +35,10 @@
     {
      "title": "Oregon Sport Fishing Regulations, Snake River Zone",
      "url": "https://www.eregulations.com/oregon/fishing/snake-river-zone"
+    },
+    {
+     "title": "Oregon Sport Fishing Regulations, Southeast Zone",
+     "url": "https://www.eregulations.com/oregon/fishing/southeast-zone"
     },
     {
      "title": "Oregon Sport Fishing Regulations, Southwest Zone",
@@ -269,6 +273,319 @@
         ]
        ],
        "text": "Catch and release only. Artificial flies and lures only."
+      }
+     }
+    },
+    "me1": {
+     "name": "Metolius River, cable car crossing to Bridge 99",
+     "zone": "Central",
+     "note": "Side streams are closed, except Lake Creek.",
+     "species": {
+      "steelhead": {
+       "seasons": [],
+       "text": "Closed all year for steelhead."
+      },
+      "chinook": {
+       "seasons": [],
+       "text": "Closed all year for Chinook."
+      },
+      "coho": {
+       "seasons": [],
+       "text": "Closed all year for coho."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Catch and release only, bull trout too. Artificial flies and lures only."
+      }
+     }
+    },
+    "me2": {
+     "name": "Metolius River, Bridge 99 to Allingham Bridge",
+     "zone": "Central",
+     "note": "Fly fishing only, with barbless hooks. Side streams are closed, except Lake Creek.",
+     "species": {
+      "steelhead": {
+       "seasons": [],
+       "text": "Closed all year for steelhead."
+      },
+      "chinook": {
+       "seasons": [],
+       "text": "Closed all year for Chinook."
+      },
+      "coho": {
+       "seasons": [],
+       "text": "Closed all year for coho."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Catch and release only, bull trout too."
+      }
+     }
+    },
+    "me3": {
+     "name": "Metolius River, above Allingham Bridge",
+     "zone": "Central",
+     "note": "Fly fishing only, with barbless hooks. Side streams are closed, except Lake Creek.",
+     "species": {
+      "steelhead": {
+       "seasons": [],
+       "text": "Closed all year for steelhead."
+      },
+      "chinook": {
+       "seasons": [],
+       "text": "Closed all year for Chinook."
+      },
+      "coho": {
+       "seasons": [],
+       "text": "Closed all year for coho."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "May 22 to October 31. Catch and release only, bull trout too."
+      }
+     }
+    },
+    "fr1": {
+     "name": "Fall River, below the falls",
+     "zone": "Central",
+     "note": "Fly fishing only, with barbless hooks.",
+     "species": {
+      "steelhead": {
+       "seasons": [],
+       "text": "Closed all year for steelhead."
+      },
+      "chinook": {
+       "seasons": [],
+       "text": "Closed all year for Chinook."
+      },
+      "coho": {
+       "seasons": [],
+       "text": "Closed all year for coho."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "09-30"
+        ]
+       ],
+       "text": "May 22 to September 30. 2 trout a day, each at least 8 inches long. Release wild rainbow trout, and any rainbow over 20 inches, because it counts as a steelhead. There is no limit on brown or brook trout. Bull trout are closed, so release any you catch."
+      }
+     }
+    },
+    "fr2": {
+     "name": "Fall River, above the falls",
+     "zone": "Central",
+     "note": "Fly fishing only, with barbless hooks.",
+     "species": {
+      "steelhead": {
+       "seasons": [],
+       "text": "Closed all year for steelhead."
+      },
+      "chinook": {
+       "seasons": [],
+       "text": "Closed all year for Chinook."
+      },
+      "coho": {
+       "seasons": [],
+       "text": "Closed all year for coho."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "2 trout a day, each at least 8 inches long. Release wild rainbow trout, and any rainbow over 20 inches, because it counts as a steelhead. There is no limit on brown or brook trout. Bull trout are closed, so release any you catch."
+      }
+     }
+    },
+    "cr1": {
+     "name": "Crooked River, Lake Billy Chinook to the canyon",
+     "zone": "Central",
+     "species": {
+      "steelhead": {
+       "seasons": [],
+       "text": "Closed all year for steelhead."
+      },
+      "chinook": {
+       "seasons": [],
+       "text": "Closed all year for Chinook."
+      },
+      "coho": {
+       "seasons": [],
+       "text": "Closed all year for coho."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "2 trout a day, each at least 8 inches long. Release any rainbow over 20 inches. There is no limit on brown or brook trout. Artificial flies and lures only. Bull trout are closed, so release any you catch."
+      }
+     }
+    },
+    "md1": {
+     "name": "Deschutes River, Lake Billy Chinook to Benham Falls",
+     "zone": "Central",
+     "species": {
+      "steelhead": {
+       "seasons": [],
+       "text": "Closed all year for steelhead."
+      },
+      "chinook": {
+       "seasons": [],
+       "text": "Closed all year for Chinook."
+      },
+      "coho": {
+       "seasons": [],
+       "text": "Closed all year for coho."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "2 trout a day, each at least 8 inches long. Release any rainbow over 20 inches. There is no limit on brown or brook trout. Artificial flies and lures only. Bull trout are closed, so release any you catch."
+      }
+     }
+    },
+    "ud1": {
+     "name": "Deschutes River, Benham Falls to Wickiup Dam",
+     "zone": "Central",
+     "species": {
+      "steelhead": {
+       "seasons": [],
+       "text": "Closed all year for steelhead."
+      },
+      "chinook": {
+       "seasons": [],
+       "text": "Closed all year for Chinook."
+      },
+      "coho": {
+       "seasons": [],
+       "text": "Closed all year for coho."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "09-30"
+        ]
+       ],
+       "text": "May 22 to September 30. 2 trout a day, each at least 8 inches long. Release wild rainbow trout, and any rainbow over 20 inches, because it counts as a steelhead. Artificial flies and lures only. Bull trout are closed, so release any you catch."
+      }
+     }
+    },
+    "cr2": {
+     "name": "Crooked River, canyon below Bowman Dam",
+     "zone": "Central",
+     "species": {
+      "steelhead": {
+       "seasons": [],
+       "text": "Closed all year for steelhead."
+      },
+      "chinook": {
+       "seasons": [],
+       "text": "Closed all year for Chinook."
+      },
+      "coho": {
+       "seasons": [],
+       "text": "Closed all year for coho."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "2 trout a day, each at least 8 inches long. Release any rainbow over 20 inches. There is no limit on brown or brook trout. Artificial flies and lures only. Bull trout are closed, so release any you catch."
+      }
+     }
+    },
+    "wv1": {
+     "name": "White River, mouth to White River Falls",
+     "zone": "Central",
+     "note": "No fishing from a boat or any floating device. Get out and stand to fish. The same rules hold as on the Deschutes River it runs into.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead only. Release wild steelhead. 2 adult salmon and steelhead a day combined, plus one more hatchery steelhead. You need a Combined Angling Tag and a Columbia River Basin Endorsement. Artificial flies and lures only. ODFW closed steelhead from August 15, 2026 to May 31, 2027. Check its updates before you go."
+      },
+      "chinook": {
+       "seasons": [],
+       "text": "Closed all year for Chinook."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "08-01",
+         "12-31"
+        ]
+       ],
+       "text": "August 1 to December 31. 2 adult salmon and steelhead a day combined, plus one more hatchery steelhead. You need a Combined Angling Tag and a Columbia River Basin Endorsement. Artificial flies and lures only."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "2 rainbow trout a day, each 10 to 13 inches long. Artificial flies and lures only. A rainbow over 20 inches counts as a steelhead, so release it. Bull trout are closed, so release any you catch."
+      }
+     }
+    },
+    "wv2": {
+     "name": "White River, above White River Falls",
+     "zone": "Central",
+     "species": {
+      "steelhead": {
+       "seasons": [],
+       "text": "Closed all year for steelhead. The falls stop them anyway."
+      },
+      "chinook": {
+       "seasons": [],
+       "text": "Closed all year for Chinook. The falls stop them anyway."
+      },
+      "coho": {
+       "seasons": [],
+       "text": "Closed all year for coho. The falls stop them anyway."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "2 trout a day, each at least 8 inches long. A rainbow over 20 inches counts as a steelhead, so release it. There is no limit on brown or brook trout. Artificial flies and lures only. Bull trout are closed, so release any you catch."
       }
      }
     },
@@ -3760,6 +4077,388 @@
         ]
        ],
        "text": "Up to 6 hatchery trout a day, with no minimum length. Release wild trout. A rainbow over 20 inches counts as a steelhead. Fishing for bull trout is closed, so release any you hook."
+      }
+     }
+    },
+    "wl1": {
+     "name": "Williamson River, mouth to Chiloquin Bridge",
+     "zone": "Southeast",
+     "note": "Single point hooks only, so no treble hooks. Release every sucker too.",
+     "species": {
+      "steelhead": {
+       "seasons": [],
+       "text": "Closed all year for steelhead."
+      },
+      "chinook": {
+       "seasons": [],
+       "text": "Closed all year for Chinook."
+      },
+      "coho": {
+       "seasons": [],
+       "text": "Closed all year for coho."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "May 22 to October 31. Release every rainbow trout. The book sets no limit on brown or brook trout in streams. Artificial flies and lures only. Bull trout are closed, so release any you catch."
+      }
+     }
+    },
+    "wl2": {
+     "name": "Williamson River, Chiloquin Bridge to the canyon",
+     "zone": "Southeast",
+     "note": "No fishing from a boat or any floating device. Get out and stand to fish. Single point hooks only, so no treble hooks. Release every sucker too.",
+     "species": {
+      "steelhead": {
+       "seasons": [],
+       "text": "Closed all year for steelhead."
+      },
+      "chinook": {
+       "seasons": [],
+       "text": "Closed all year for Chinook."
+      },
+      "coho": {
+       "seasons": [],
+       "text": "Closed all year for coho."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "May 22 to October 31. Release every rainbow trout. The book sets no limit on brown or brook trout in streams. Artificial flies and lures only. Bull trout are closed, so release any you catch. No fishing from a boat or any floating device."
+      }
+     }
+    },
+    "ow1": {
+     "name": "Owyhee River, mouth to the canyon",
+     "zone": "Southeast",
+     "species": {
+      "steelhead": {
+       "seasons": [],
+       "text": "The book lists no season for steelhead here, and dams on the Snake keep them out."
+      },
+      "chinook": {
+       "seasons": [],
+       "text": "The book lists no season for Chinook here, and dams on the Snake keep them out."
+      },
+      "coho": {
+       "seasons": [],
+       "text": "The book lists no season for coho here, and dams on the Snake keep them out."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "5 rainbow trout a day, each at least 8 inches long. Keep only 1 over 20 inches a day. Release every brown trout. Bait allowed. Bull trout are closed, so release any you catch."
+      }
+     }
+    },
+    "wl3": {
+     "name": "Williamson River, canyon below Kirk Road Bridge",
+     "zone": "Southeast",
+     "note": "No fishing from a boat or any floating device. Get out and stand to fish. Single point hooks only, so no treble hooks. Release every sucker too.",
+     "species": {
+      "steelhead": {
+       "seasons": [],
+       "text": "Closed all year for steelhead."
+      },
+      "chinook": {
+       "seasons": [],
+       "text": "Closed all year for Chinook."
+      },
+      "coho": {
+       "seasons": [],
+       "text": "Closed all year for coho."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "May 22 to October 31. Release every rainbow trout. The book sets no limit on brown or brook trout in streams. Artificial flies and lures only. Bull trout are closed, so release any you catch. No fishing from a boat or any floating device."
+      }
+     }
+    },
+    "ow2": {
+     "name": "Owyhee River, 12 miles below Owyhee Dam",
+     "zone": "Southeast",
+     "species": {
+      "steelhead": {
+       "seasons": [],
+       "text": "The book lists no season for steelhead here, and dams on the Snake keep them out."
+      },
+      "chinook": {
+       "seasons": [],
+       "text": "The book lists no season for Chinook here, and dams on the Snake keep them out."
+      },
+      "coho": {
+       "seasons": [],
+       "text": "The book lists no season for coho here, and dams on the Snake keep them out."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "5 rainbow trout a day, each at least 8 inches long. Keep only 1 over 20 inches a day. Release every brown trout. Bait allowed. Bull trout are closed, so release any you catch."
+      }
+     }
+    },
+    "wd1": {
+     "name": "Wood River",
+     "zone": "Southeast",
+     "note": "The same rules hold in Petric Canal. Release every sucker too.",
+     "species": {
+      "steelhead": {
+       "seasons": [],
+       "text": "Closed all year for steelhead."
+      },
+      "chinook": {
+       "seasons": [],
+       "text": "Closed all year for Chinook."
+      },
+      "coho": {
+       "seasons": [],
+       "text": "Closed all year for coho."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "04-22",
+         "10-31"
+        ]
+       ],
+       "text": "April 22 to October 31. Release every rainbow trout. 2 brown trout a day. The book sets no limit on brook trout in streams. Artificial flies and lures only. Bull trout are closed, so release any you catch."
+      }
+     }
+    },
+    "sp1": {
+     "name": "Sprague River, mouth to Saddle Mountain Pit Road",
+     "zone": "Southeast",
+     "note": "Release every sucker.",
+     "species": {
+      "steelhead": {
+       "seasons": [],
+       "text": "Closed all year for steelhead."
+      },
+      "chinook": {
+       "seasons": [],
+       "text": "Closed all year for Chinook."
+      },
+      "coho": {
+       "seasons": [],
+       "text": "Closed all year for coho."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "04-22",
+         "10-31"
+        ]
+       ],
+       "text": "April 22 to October 31. 1 rainbow trout a day, at least 15 inches long. The book sets no limit on brown or brook trout in streams. Artificial flies and lures only. Bull trout are closed, so release any you catch."
+      }
+     }
+    },
+    "sp2": {
+     "name": "Sprague River, Saddle Mountain Pit Road to Godowa Springs Road",
+     "zone": "Southeast",
+     "note": "Release every sucker.",
+     "species": {
+      "steelhead": {
+       "seasons": [],
+       "text": "Closed all year for steelhead."
+      },
+      "chinook": {
+       "seasons": [],
+       "text": "Closed all year for Chinook."
+      },
+      "coho": {
+       "seasons": [],
+       "text": "Closed all year for coho."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "04-22",
+         "10-31"
+        ]
+       ],
+       "text": "April 22 to October 31. 1 rainbow trout a day, at least 15 inches long. The book sets no limit on brown or brook trout in streams. Bait allowed. Bull trout are closed, so release any you catch."
+      }
+     }
+    },
+    "sp3": {
+     "name": "Sprague River, above Godowa Springs Road",
+     "zone": "Southeast",
+     "note": "Release every sucker.",
+     "species": {
+      "steelhead": {
+       "seasons": [],
+       "text": "Closed all year for steelhead."
+      },
+      "chinook": {
+       "seasons": [],
+       "text": "Closed all year for Chinook."
+      },
+      "coho": {
+       "seasons": [],
+       "text": "Closed all year for coho."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "04-22",
+         "10-31"
+        ]
+       ],
+       "text": "April 22 to October 31. 1 rainbow trout a day, at least 15 inches long. The book sets no limit on brown or brook trout in streams. Artificial flies and lures only. Bull trout are closed, so release any you catch."
+      }
+     }
+    },
+    "bz1": {
+     "name": "Donner und Blitzen River, Bridge Creek to Page Springs Dam",
+     "zone": "Southeast",
+     "note": "This is the Malheur National Wildlife Refuge. It is open only from sunrise to sunset, so do not use the hour before or after that other rivers allow. Boats and swimming are not allowed, and the river below Bridge Creek is closed.",
+     "species": {
+      "steelhead": {
+       "seasons": [],
+       "text": "The book lists no season for steelhead here. This river ends in a desert lake, so they cannot get here from the sea."
+      },
+      "chinook": {
+       "seasons": [],
+       "text": "The book lists no season for Chinook here. This river ends in a desert lake, so they cannot get here from the sea."
+      },
+      "coho": {
+       "seasons": [],
+       "text": "The book lists no season for coho here. This river ends in a desert lake, so they cannot get here from the sea."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "2 trout a day, each at least 8 inches long. Keep only 1 over 20 inches a day. The book sets no limit on brown or brook trout in streams. Artificial flies and lures only. Bull trout are closed, so release any you catch."
+      }
+     }
+    },
+    "bz2": {
+     "name": "Donner und Blitzen River, above Page Springs Dam",
+     "zone": "Southeast",
+     "species": {
+      "steelhead": {
+       "seasons": [],
+       "text": "The book lists no season for steelhead here. This river ends in a desert lake, so they cannot get here from the sea."
+      },
+      "chinook": {
+       "seasons": [],
+       "text": "The book lists no season for Chinook here. This river ends in a desert lake, so they cannot get here from the sea."
+      },
+      "coho": {
+       "seasons": [],
+       "text": "The book lists no season for coho here. This river ends in a desert lake, so they cannot get here from the sea."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "2 trout a day, each at least 8 inches long. Keep only 1 over 20 inches a day. The book sets no limit on brown or brook trout in streams. Artificial flies and lures only. Bull trout are closed, so release any you catch."
+      }
+     }
+    },
+    "ka1": {
+     "name": "Klamath River, California line to the Highway 66 bridge",
+     "zone": "Southeast",
+     "note": "Release every sucker. You need an Oregon license here, and California rules start at the state line.",
+     "species": {
+      "steelhead": {
+       "seasons": [],
+       "text": "Closed all year for steelhead."
+      },
+      "chinook": {
+       "seasons": [],
+       "text": "Closed all year for Chinook."
+      },
+      "coho": {
+       "seasons": [],
+       "text": "Closed all year for coho."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "1 rainbow trout a day, from 12 to 15 inches long. Release any that is shorter or longer. The book sets no limit on brown or brook trout in streams. Artificial flies and lures only. Bull trout are closed, so release any you catch."
+      }
+     }
+    },
+    "ka2": {
+     "name": "Klamath River, Highway 66 bridge to Keno Dam",
+     "zone": "Southeast",
+     "note": "Release every sucker.",
+     "species": {
+      "steelhead": {
+       "seasons": [],
+       "text": "Closed all year for steelhead."
+      },
+      "chinook": {
+       "seasons": [],
+       "text": "Closed all year for Chinook."
+      },
+      "coho": {
+       "seasons": [],
+       "text": "Closed all year for coho."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "01-01",
+         "06-15"
+        ],
+        [
+         "10-01",
+         "12-31"
+        ]
+       ],
+       "text": "Closed to all fishing from June 16 to September 30. The rest of the year, 1 rainbow trout a day, from 12 to 15 inches long. Release any that is shorter or longer. The book sets no limit on brown or brook trout in streams. Artificial flies and lures only. Bull trout are closed, so release any you catch.",
+       "periods": [
+        [
+         "01-01",
+         "06-15",
+         "1 rainbow trout a day, from 12 to 15 inches long. Bull trout are closed, so release any you catch."
+        ],
+        [
+         "06-16",
+         "09-30",
+         "Closed to all fishing from June 16 to September 30."
+        ],
+        [
+         "10-01",
+         "12-31",
+         "1 rainbow trout a day, from 12 to 15 inches long. Bull trout are closed, so release any you catch."
+        ]
+       ]
       }
      }
     },
@@ -7486,6 +8185,138 @@
        "text": "Closed all year for salmon and steelhead."
       }
      }
+    },
+    "og1": {
+     "name": "Oak Grove Fork, Lake Harriet to Timothy Lake Dam",
+     "zone": "Willamette",
+     "note": "The rule starts at the marker at the upper end of Lake Harriet. Look for it, because other limits apply on the lake and below it.",
+     "species": {
+      "steelhead": {
+       "seasons": [],
+       "text": "Closed all year for salmon and steelhead."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "2 trout a day, 8 inch minimum, artificial flies and lures only. Keep only 1 over 20 inches a day. A rainbow over 20 inches counts as a steelhead, so release it. The book sets no limit on brook or brown trout in streams. Do not fish for bull trout, and release any you hook."
+      }
+     }
+    },
+    "cw1": {
+     "name": "Collawash River",
+     "zone": "Willamette",
+     "note": "The book lists the Collawash as a tributary of the Clackamas above Faraday Diversion Dam, so the rules there apply.",
+     "species": {
+      "steelhead": {
+       "seasons": [],
+       "text": "Closed all year for salmon and steelhead."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "Catch and release, artificial flies and lures only. The book sets no limit on brook or brown trout in streams. Do not fish for bull trout, and release any you hook."
+      }
+     }
+    },
+    "tl1": {
+     "name": "Timothy Lake",
+     "zone": "Willamette",
+     "note": "The whole lake. You may keep 25 kokanee a day of any size. With a Two-Rod Validation you may use two rods.",
+     "species": {
+      "trout": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "5 trout a day. Wild trout must be 8 inches or longer, and hatchery trout can be any size. No limit on the size or number of brook trout. Keep only 1 trout over 20 inches a day. Bait allowed. Do not fish for bull trout, and release any you hook."
+      },
+      "steelhead": {
+       "seasons": [],
+       "text": "Closed all year for salmon and steelhead."
+      }
+     }
+    },
+    "tr1": {
+     "name": "Trillium Lake",
+     "zone": "Willamette",
+     "note": "The whole lake. With a Two-Rod Validation you may use two rods.",
+     "species": {
+      "trout": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "5 trout a day, 8 inch minimum. Keep only 1 over 20 inches a day. Bait allowed. Do not fish for bull trout, and release any you hook."
+      },
+      "steelhead": {
+       "seasons": [],
+       "text": "Closed all year for salmon and steelhead."
+      }
+     }
+    },
+    "sk1": {
+     "name": "South Fork McKenzie River, below Cougar Dam",
+     "zone": "Willamette",
+     "note": "Closed to all fishing from Cougar Dam down to the concrete supports of the old fish trap, about 700 ft below it.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead, and wild steelhead over 24 inches long. 3 adult steelhead a day, and at most 2 of them wild. Release smaller wild steelhead. Artificial flies and lures only. You need a Combined Angling Tag and a Columbia River Basin Endorsement."
+      },
+      "salmon": {
+       "seasons": [],
+       "text": "Closed all year. The book does not open this stretch for salmon."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "5 hatchery trout a day, no minimum length. Release wild trout, brook trout too. A rainbow over 20 inches counts as a steelhead. Do not fish for bull trout, and release any you hook. Artificial flies and lures only."
+      }
+     }
+    },
+    "us1": {
+     "name": "South Fork McKenzie River, above Cougar Reservoir",
+     "zone": "Willamette",
+     "species": {
+      "steelhead": {
+       "seasons": [],
+       "text": "The app treats this as closed, because Cougar Dam stops steelhead. Release any rainbow over 20 inches, because it counts as a steelhead."
+      },
+      "salmon": {
+       "seasons": [],
+       "text": "Closed all year. The book does not open this stretch for salmon."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "5 hatchery trout a day, no minimum length. Release wild trout, brook trout too. A rainbow over 20 inches counts as a steelhead. Do not fish for bull trout, and release any you hook. Artificial flies and lures only."
+      }
+     }
     }
    },
    "closures": [
@@ -7673,6 +8504,42 @@
      "approxRiverMiles": [
       101.4,
       101.6
+     ]
+    },
+    {
+     "section": "wv1",
+     "name": "Steelhead closed from August 15, 2026 to May 31, 2027",
+     "closed": [
+      [
+       "08-15",
+       "12-31"
+      ]
+     ],
+     "species": [
+      "steelhead"
+     ],
+     "whole": true,
+     "approxRiverMiles": [
+      0,
+      2.3
+     ]
+    },
+    {
+     "section": "wv1",
+     "name": "Coho closed for the rest of 2026",
+     "closed": [
+      [
+       "08-15",
+       "12-31"
+      ]
+     ],
+     "species": [
+      "coho"
+     ],
+     "whole": true,
+     "approxRiverMiles": [
+      0,
+      2.3
      ]
     },
     {
@@ -8501,6 +9368,26 @@
      "approxRiverMiles": [
       4.5,
       9.7
+     ]
+    },
+    {
+     "section": "ka2",
+     "name": "Highway 66 bridge to Keno Dam",
+     "closed": [
+      [
+       "06-16",
+       "09-30"
+      ]
+     ],
+     "species": [
+      "steelhead",
+      "salmon",
+      "trout"
+     ],
+     "whole": true,
+     "approxRiverMiles": [
+      17.1,
+      24.4
      ]
     },
     {
@@ -9354,6 +10241,25 @@
       41.2,
       41.5
      ]
+    },
+    {
+     "section": "sk1",
+     "name": "Below Cougar Dam",
+     "closed": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "species": [
+      "steelhead",
+      "salmon",
+      "trout"
+     ],
+     "approxRiverMiles": [
+      4.1,
+      4.5
+     ]
     }
    ],
    "cautions": [
@@ -9460,6 +10366,381 @@
      "approxRiverMiles": [
       69.7,
       101.6
+     ]
+    },
+    {
+     "section": "me1",
+     "short": "All fishing is closed just below the cable crossing",
+     "text": "All fishing is closed from the cable car crossing down to markers in the lake. Stay upstream of the cable. The app starts the river there, and the crossing may be a little off on the map, so look for the cable before you fish.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      0,
+      0.5
+     ]
+    },
+    {
+     "section": "cr1",
+     "short": "Ground beside the river closed February to August",
+     "text": "The river is open. The Bureau of Land Management closes the Horny Hollow area on the southwest bank to everyone, on foot too, from February 1 to August 31, for nesting golden eagles. It calls this a yearly closure. The order we found ran to fall 2025, so read the signs and the latest notice.",
+     "dates": [
+      [
+       "02-01",
+       "08-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      0.6,
+      3
+     ]
+    },
+    {
+     "section": "md1",
+     "short": "Ground beside the river closed February to August",
+     "text": "The river is open. The Bureau of Land Management closes parts of the Maston area and the ground by Jaguar Road to everyone, on foot too, from February 1 to August 31, for nesting eagles and falcons. It calls this a yearly closure. The order we found ran to fall 2025, so read the signs and the latest notice.",
+     "dates": [
+      [
+       "02-01",
+       "08-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      26.9,
+      30.6
+     ]
+    },
+    {
+     "section": "md1",
+     "short": "Waterfall: Odin Falls",
+     "text": "Odin Falls is rated class IV+. It is for expert boaters only. The way around is on the right, inside the high water mark, past barbed wire and a No Trespassing sign. Stay back from the edge.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      19.5,
+      20.4
+     ]
+    },
+    {
+     "section": "md1",
+     "short": "Waterfall: Awbrey Falls",
+     "text": "Boats must get out above Awbrey Falls and carry around it. Stay back from the edge.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      32.3,
+      33.2
+     ]
+    },
+    {
+     "section": "md1",
+     "short": "Whitewater park in Bend",
+     "text": "The river drops over built weirs beside the Colorado Avenue bridge. Do not wade or float into the whitewater channel from above.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      47,
+      47.7
+     ]
+    },
+    {
+     "section": "md1",
+     "short": "Rapids, a log jam and a canal intake above Bend",
+     "text": "This stretch has class IV rapids and a big log jam. A diversion dam sends water into a canal, and its intake is a major hazard. It is for expert boaters. Do not wade in the fast water.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      49,
+      51.6
+     ]
+    },
+    {
+     "section": "me1",
+     "short": "The far bank is Warm Springs Reservation land",
+     "text": "The river is the edge of the Warm Springs Reservation from the lake up to Jefferson Creek. Stay on the forest side, which is east and south, and do not land or fish on the other bank.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      0,
+      15.4
+     ]
+    },
+    {
+     "section": "me1",
+     "short": "Cold, fast water with log jams",
+     "text": "Trees block parts of this river, and the jams move. Boaters have reported jams they had to carry around below Candle Creek. Look ahead from the bank before you float or wade.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      0,
+      16.9
+     ]
+    },
+    {
+     "section": "me2",
+     "short": "Cold, fast water with log jams",
+     "text": "Trees fall into this river and the jams move. The hatchery bridge at Wizard Falls is low for a boat. Look ahead from the bank before you float or wade.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      16.9,
+      24.6
+     ]
+    },
+    {
+     "section": "md1",
+     "short": "Waterfall: Steelhead Falls",
+     "text": "Steelhead Falls is rated class V. Boats must get out well above it. Stay back from the edge.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      7.5,
+      8.1
+     ]
+    },
+    {
+     "section": "md1",
+     "short": "Waterfall: Big Falls",
+     "text": "Boats must get out above Big Falls and carry around it. Stay back from the edge.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      11.9,
+      12.5
+     ]
+    },
+    {
+     "section": "md1",
+     "short": "Waterfalls and big rapids",
+     "text": "The river drops over Lava Island Falls, Upper Falls at Big Eddy and Dillon Falls in this stretch. Below Lava Island Falls come two big class V rapids, Lava 1 and Lava 2, with a class IV between them. They are for expert boaters, and nobody should wade near them.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      53.1,
+      57.8
+     ]
+    },
+    {
+     "section": "md1",
+     "short": "Waterfall: Benham Falls",
+     "text": "Benham Falls is rated class IV to V. Do not wade or float here.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      59.8,
+      60.6
+     ]
+    },
+    {
+     "section": "ud1",
+     "short": "Waterfall just downstream: Benham Falls",
+     "text": "Benham Falls starts close below here. Boats must get out above it, and it is no place to wade.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      0,
+      1
+     ]
+    },
+    {
+     "section": "ud1",
+     "short": "Pringle Falls",
+     "text": "Pringle Falls is rated class IV. Boats must get out at Wyeth Campground above it. The land around the falls is private.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      34.3,
+      35.3
+     ]
+    },
+    {
+     "section": "ud1",
+     "short": "Log jam across the river: Tetherow",
+     "text": "Logs block the whole river here, about 3.4 miles below Pringle Falls Campground. Boats must get out above it and carry around on the left bank. Do not wade near it.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      30.1,
+      30.8
+     ]
+    },
+    {
+     "section": "md1",
+     "short": "Dams in Bend",
+     "text": "Three dams cross the river in this stretch: Newport Avenue, Steidl and North Canal. Nobody can float past them. Stay well back from the water just above and below each one.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      44.5,
+      46.2
+     ]
+    },
+    {
+     "section": "md1",
+     "short": "Waterfall: Cline Falls",
+     "text": "The river drops over Cline Falls and again half a mile above it. They are not for boats without an expert crew. Stay back from the edge.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      24.4,
+      25.2
+     ]
+    },
+    {
+     "section": "cr1",
+     "short": "Big rapids and a dam in the canyon",
+     "text": "From Lone Pine Bridge down, the canyon has class IV and V rapids, and Opal Springs Dam crosses the river near its lower end. It is for expert boaters. Take care wading, because the current is strong in the drops.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      0,
+      24
+     ]
+    },
+    {
+     "section": "wv1",
+     "short": "Waterfalls and deadly currents",
+     "text": "Falls drop about 90 feet near the top of this stretch, with more falls just below. The state park says the currents are deadly and hard to predict. Do not swim or wade near them. Boats are not allowed on the river in the park. Stay back from the cliffs and off the old power house.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      1.6,
+      2.3
+     ]
+    },
+    {
+     "section": "wv2",
+     "short": "Waterfall just downstream",
+     "text": "White River Falls is close below here. Do not wade or float toward it.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      2.3,
+      3.3
+     ]
+    },
+    {
+     "section": "wv2",
+     "short": "Log jams and hard rapids",
+     "text": "Logs block the whole river in places, and the biggest rapids, class IV, collect wood. This canyon is for expert boaters. Look ahead before you wade in fast water.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      7.5,
+      17.5
+     ]
+    },
+    {
+     "section": "wv2",
+     "short": "Log jams and hard rapids",
+     "text": "The river is one long rapid here, with a few class IV drops that collect wood. It is for expert boaters. Look ahead before you wade in fast water.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      17.5,
+      30.2
+     ]
+    },
+    {
+     "section": "wv2",
+     "short": "Glacier melt turns the water milky",
+     "text": "The river starts at a glacier on Mount Hood. On warm days in late summer the melt can turn it white and too cloudy to fish. Cool weather clears it.",
+     "dates": [
+      [
+       "07-15",
+       "09-30"
+      ]
+     ],
+     "approxRiverMiles": [
+      2.3,
+      44
      ]
     },
     {
@@ -10244,6 +11525,618 @@
      "approxRiverMiles": [
       21.2,
       72.9
+     ]
+    },
+    {
+     "section": "wl1",
+     "short": "Chinook salmon are back, and closed",
+     "text": "Since the Klamath dams came out, Chinook salmon swim up this river in fall. All salmon fishing is closed in the Oregon part of the Klamath basin. If you see salmon, leave them alone, and do not wade where they have dug up the gravel.",
+     "dates": [
+      [
+       "09-15",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      0,
+      11.7
+     ]
+    },
+    {
+     "section": "wl2",
+     "short": "Chinook salmon are back, and closed",
+     "text": "Since the Klamath dams came out, Chinook salmon swim up this river in fall. All salmon fishing is closed in the Oregon part of the Klamath basin. If you see salmon, leave them alone, and do not wade where they have dug up the gravel.",
+     "dates": [
+      [
+       "09-15",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      11.7,
+      22
+     ]
+    },
+    {
+     "section": "wl3",
+     "short": "Chinook salmon are back, and closed",
+     "text": "Since the Klamath dams came out, Chinook salmon swim up this river in fall. All salmon fishing is closed in the Oregon part of the Klamath basin. If you see salmon, leave them alone, and do not wade where they have dug up the gravel.",
+     "dates": [
+      [
+       "09-15",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      22,
+      27.6
+     ]
+    },
+    {
+     "section": "wl1",
+     "short": "Closed preserve near the lake",
+     "text": "The Nature Conservancy owns the marsh and banks near the lake, the Williamson River Delta preserve, and keeps them closed to the public. Do not land there.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      0,
+      3.9
+     ]
+    },
+    {
+     "section": "wl1",
+     "short": "Mostly private banks",
+     "text": "Most of the land along the lower river is private. Stay in your boat or on public ground.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      0,
+      11.7
+     ]
+    },
+    {
+     "section": "wl2",
+     "short": "Steep canyon with big rapids",
+     "text": "Class IV and V rapids drop through a roadless canyon here. Nobody should float it without an expert crew. The ways down are rough, and there is no easy way out.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      20.9,
+      22
+     ]
+    },
+    {
+     "section": "wl3",
+     "short": "Steep canyon with big rapids",
+     "text": "Class IV and V rapids drop through a roadless canyon here. Nobody should float it without an expert crew. The ways down are rough, and there is no easy way out.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      22,
+      27.5
+     ]
+    },
+    {
+     "section": "wl3",
+     "short": "The river often stops flowing here",
+     "text": "From July to November the gauge at Kirk usually reads no flow at all. Springs farther down fill the river again. Look for pools, or fish below the campground.",
+     "dates": [
+      [
+       "07-01",
+       "11-30"
+      ]
+     ],
+     "approxRiverMiles": [
+      22,
+      27.6
+     ]
+    },
+    {
+     "section": "ow2",
+     "short": "Brown trout nests in the gravel",
+     "text": "Brown trout spawn here through fall and winter. Stay off clean patches of gravel, and leave spawning fish alone.",
+     "dates": [
+      [
+       "10-01",
+       "12-31"
+      ],
+      [
+       "01-01",
+       "01-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      17.2,
+      29.4
+     ]
+    },
+    {
+     "section": "ow1",
+     "short": "Brown trout nests in the gravel",
+     "text": "Brown trout spawn here through fall and winter. Stay off clean patches of gravel, and leave spawning fish alone.",
+     "dates": [
+      [
+       "10-01",
+       "12-31"
+      ],
+      [
+       "01-01",
+       "01-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      14,
+      17.2
+     ]
+    },
+    {
+     "section": "ow1",
+     "short": "The river can rise fast",
+     "text": "Owyhee Dam lets out more water from spring to fall for farms. The river can come up while you are wading, so keep a way back to your bank. The rocks are slick.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      0,
+      17.2
+     ]
+    },
+    {
+     "section": "ow2",
+     "short": "The river can rise fast",
+     "text": "Owyhee Dam lets out more water from spring to fall for farms. The river can come up while you are wading, so keep a way back to your bank. The rocks are slick.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      17.2,
+      29.4
+     ]
+    },
+    {
+     "section": "ow1",
+     "short": "Mountain Time",
+     "text": "The Owyhee is on Mountain Time, an hour ahead of most of Oregon. You may fish from an hour before sunrise to an hour after sunset, so go by the sun here and not by a time for western Oregon.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      0,
+      17.2
+     ]
+    },
+    {
+     "section": "ow2",
+     "short": "Mountain Time",
+     "text": "The Owyhee is on Mountain Time, an hour ahead of most of Oregon. You may fish from an hour before sunrise to an hour after sunset, so go by the sun here and not by a time for western Oregon.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      17.2,
+      29.4
+     ]
+    },
+    {
+     "section": "wd1",
+     "short": "Chinook salmon are back, and closed",
+     "text": "Since the Klamath dams came out, Chinook salmon swim up this river in fall. All salmon fishing is closed in the Oregon part of the Klamath basin. If you see salmon, leave them alone, and do not wade where they have dug up the gravel.",
+     "dates": [
+      [
+       "09-15",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      0,
+      20.8
+     ]
+    },
+    {
+     "section": "sp1",
+     "short": "Chinook salmon are back, and closed",
+     "text": "Since the Klamath dams came out, Chinook salmon swim up this river in fall. All salmon fishing is closed in the Oregon part of the Klamath basin. If you see salmon, leave them alone, and do not wade where they have dug up the gravel.",
+     "dates": [
+      [
+       "09-15",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      0,
+      33.5
+     ]
+    },
+    {
+     "section": "sp2",
+     "short": "Chinook salmon are back, and closed",
+     "text": "Since the Klamath dams came out, Chinook salmon swim up this river in fall. All salmon fishing is closed in the Oregon part of the Klamath basin. If you see salmon, leave them alone, and do not wade where they have dug up the gravel.",
+     "dates": [
+      [
+       "09-15",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      33.5,
+      72.5
+     ]
+    },
+    {
+     "section": "sp3",
+     "short": "Chinook salmon are back, and closed",
+     "text": "Since the Klamath dams came out, Chinook salmon swim up this river in fall. All salmon fishing is closed in the Oregon part of the Klamath basin. If you see salmon, leave them alone, and do not wade where they have dug up the gravel.",
+     "dates": [
+      [
+       "09-15",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      72.5,
+      85.6
+     ]
+    },
+    {
+     "section": "wd1",
+     "short": "Low bridges and barriers",
+     "text": "Above Weed Road you have to carry a boat around several barriers and bridges, and the bridges are too low for a drift boat.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      7.2,
+      20.8
+     ]
+    },
+    {
+     "section": "wd1",
+     "short": "Mostly private banks",
+     "text": "Most of the land along the river is private. Stay in a boat, or on the public ground at the wetland, Weed Road and the day use area.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      0,
+      20.8
+     ]
+    },
+    {
+     "section": "wd1",
+     "short": "Duck hunters on the wetland",
+     "text": "Hunters use the Wood River Wetland in waterfowl season, and start well before dawn.",
+     "dates": [
+      [
+       "10-01",
+       "10-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      0,
+      3.4
+     ]
+    },
+    {
+     "section": "sp1",
+     "short": "Private land along the river",
+     "text": "Ranches own much of the bank. Stay on public ground or in your boat, and ask before you cross a field.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      0,
+      33.5
+     ]
+    },
+    {
+     "section": "sp2",
+     "short": "Private land along the river",
+     "text": "Ranches own much of the bank. Stay on public ground or in your boat, and ask before you cross a field.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      33.5,
+      72.5
+     ]
+    },
+    {
+     "section": "sp3",
+     "short": "Private land along the river",
+     "text": "Ranches own much of the bank. Stay on public ground or in your boat, and ask before you cross a field.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      72.5,
+      85.6
+     ]
+    },
+    {
+     "section": "ka1",
+     "short": "Class IV rapids, for expert crews only",
+     "text": "Moonshine Falls, about mile 15.6, is class IV, in a narrow channel full of rocks and brush. The canyon from there to the state line has class IV and harder rapids. Everyone but expert crews should get out at Pioneer Park West.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      0,
+      17.1
+     ]
+    },
+    {
+     "section": "ka1",
+     "short": "Rough roads to the river",
+     "text": "The roads down to the river are rock and dirt. The Bureau of Land Management says you need four-wheel drive, high clearance and good tires. Snow and mud can block them in winter.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      0,
+      14.5
+     ]
+    },
+    {
+     "section": "ka1",
+     "short": "Hard wading",
+     "text": "The rocks are slick and the water is fast. Wear studded boots and a wading belt, and carry a staff.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      0,
+      15.6
+     ]
+    },
+    {
+     "section": "ka2",
+     "short": "Hard wading",
+     "text": "The rocks are slick and the water is fast. Wear studded boots and a wading belt, and carry a staff. Stay near the bank.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      17.1,
+      24.4
+     ]
+    },
+    {
+     "section": "ka2",
+     "short": "Class III rapids, and a chute at the end",
+     "text": "The float from Keno Dam is class III, with a drop of 5 to 10 feet just above where the old lake began. Only skilled crews should run it.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      19,
+      24.4
+     ]
+    },
+    {
+     "section": "ka1",
+     "short": "The old lake bed is closed",
+     "text": "J.C. Boyle Dam came out in 2024, and the river runs through what used to be the lake. The land around it is closed except at Pioneer Park West and Moonshine Falls. The map still draws the river where it ran under the lake, so do not trust the line here.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      15.4,
+      17.1
+     ]
+    },
+    {
+     "section": "ka2",
+     "short": "The old lake bed is closed",
+     "text": "J.C. Boyle Dam came out in 2024, and the river runs through what used to be the lake. The land around it is closed except at Pioneer Park West and Moonshine Falls. The map still draws the river where it ran under the lake, so do not trust the line here.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      17.1,
+      19.2
+     ]
+    },
+    {
+     "section": "ka1",
+     "short": "Chinook salmon are back, and closed",
+     "text": "Since the Klamath dams came out, Chinook salmon swim up this river in fall. All salmon fishing is closed in the Oregon part of the Klamath basin. If you see salmon, leave them alone, and do not wade where they have dug up the gravel.",
+     "dates": [
+      [
+       "09-15",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      0,
+      17.1
+     ]
+    },
+    {
+     "section": "ka2",
+     "short": "Chinook salmon are back, and closed",
+     "text": "Since the Klamath dams came out, Chinook salmon swim up this river in fall. All salmon fishing is closed in the Oregon part of the Klamath basin. If you see salmon, leave them alone, and do not wade where they have dug up the gravel.",
+     "dates": [
+      [
+       "09-15",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      17.1,
+      24.4
+     ]
+    },
+    {
+     "section": "bz1",
+     "short": "Closed below Bridge Creek",
+     "text": "The refuge is closed to fishing below Bridge Creek. Stay upstream of here. A short piece far down the valley opens from August 1 to September 15.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      0,
+      0.5
+     ]
+    },
+    {
+     "section": "bz1",
+     "short": "Open only from sunrise to sunset",
+     "text": "The refuge is open only from sunrise to sunset. Be off it by sunset. You may not camp or leave a car overnight.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      0,
+      4.6
+     ]
+    },
+    {
+     "section": "bz2",
+     "short": "Open only from sunrise to sunset",
+     "text": "The refuge is open only from sunrise to sunset. Be off it by sunset. You may not camp or leave a car overnight.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      4.6,
+      4.7
+     ]
+    },
+    {
+     "section": "bz1",
+     "short": "No boats on the refuge",
+     "text": "Boats are not allowed on this part of the river. Walk in and fish from the bank or wade.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      0,
+      4.6
+     ]
+    },
+    {
+     "section": "bz2",
+     "short": "No boats on the refuge",
+     "text": "Boats are not allowed on this part of the river. Walk in and fish from the bank or wade.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      4.6,
+      4.7
+     ]
+    },
+    {
+     "section": "bz2",
+     "short": "Roadless canyon",
+     "text": "A trail follows the river for the first 4 miles above the campground. Above it there is no trail and no road for about 13 miles. Rocks, brush and high spring water make it slow going.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      8.5,
+      22
+     ]
+    },
+    {
+     "section": "bz2",
+     "short": "Snow closes the loop road",
+     "text": "The south part of the Steens Mountain Loop Road is usually open from mid-May to early November. Gates close it when it snows.",
+     "dates": [
+      [
+       "01-01",
+       "05-15"
+      ],
+      [
+       "11-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      18,
+      22.8
      ]
     },
     {
@@ -11423,12 +13316,204 @@
       0.5,
       0.8
      ]
+    },
+    {
+     "section": "og1",
+     "short": "Lake rules start near here",
+     "text": "Below the markers at the upper end of Lake Harriet the lake's rules hold. The app's place for the markers is an estimate, so look for them.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      0,
+      0.2
+     ]
+    },
+    {
+     "section": "tl1",
+     "short": "Stream closed above the lake",
+     "text": "The Oak Grove Fork above the lake is closed until May 22. Fish only the lake here.",
+     "dates": [
+      [
+       "01-01",
+       "05-21"
+      ],
+      [
+       "11-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      8.5,
+      8.8
+     ]
+    },
+    {
+     "section": "tl1",
+     "short": "Stream rules start near here",
+     "text": "In the Oak Grove Fork above the lake, use artificial flies and lures only, and release all trout except brook and brown trout.",
+     "dates": [
+      [
+       "05-22",
+       "10-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      8.5,
+      8.8
+     ]
+    },
+    {
+     "section": "tl1",
+     "short": "Stream closed above the lake",
+     "text": "Dinger Creek is closed until May 22. Fish only the lake here.",
+     "dates": [
+      [
+       "01-01",
+       "05-21"
+      ],
+      [
+       "11-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      0.6,
+      0.9
+     ]
+    },
+    {
+     "section": "tl1",
+     "short": "Stream rules start near here",
+     "text": "In Dinger Creek, use artificial flies and lures only, and release all trout except brook and brown trout.",
+     "dates": [
+      [
+       "05-22",
+       "10-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      0.6,
+      0.9
+     ]
+    },
+    {
+     "section": "tl1",
+     "short": "Stream closed above the lake",
+     "text": "Cooper Creek is closed until May 22. Fish only the lake here.",
+     "dates": [
+      [
+       "01-01",
+       "05-21"
+      ],
+      [
+       "11-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      4.2,
+      4.6
+     ]
+    },
+    {
+     "section": "tl1",
+     "short": "Stream rules start near here",
+     "text": "In Cooper Creek, use artificial flies and lures only, and release all trout except brook and brown trout.",
+     "dates": [
+      [
+       "05-22",
+       "10-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      4.2,
+      4.6
+     ]
+    },
+    {
+     "section": "sk1",
+     "short": "Closed water below Cougar Dam",
+     "text": "All fishing is closed from Cougar Dam down to the concrete supports of the old fish trap, about 700 ft. The app closes a little more than that, so look for the supports and the signs.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      4.1,
+      4.5
+     ]
+    },
+    {
+     "section": "sk1",
+     "short": "Many channels full of logs",
+     "text": "The Forest Service filled this valley with logs, and the river runs through them in many small channels that move. Do not float it. The line on the map is only one of the channels. Chinook spawn here in fall, so stay off clean gravel.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      0,
+      1.4
+     ]
+    },
+    {
+     "section": "sk1",
+     "short": "Water from the dam",
+     "text": "Cougar Dam sets the flow. The river can rise while you are wading, so keep a way back to your bank.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      0,
+      4.5
+     ]
+    },
+    {
+     "section": "us1",
+     "short": "Logs and hard rapids",
+     "text": "The river is rated class III to IV, and logs lie across it, most of all above French Pete Campground. It is for expert boaters. Look ahead before you wade in fast water.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      0,
+      16.1
+     ]
+    },
+    {
+     "section": "us1",
+     "short": "Bull trout live here",
+     "text": "This is one of the few rivers in the area with bull trout. They are protected. If you hook one, keep it in the water and let it go at once.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      0,
+      16.1
+     ]
     }
    ]
   },
   {
    "year": 2027,
-   "zone": "Central, Columbia River, Northeast, Northwest, Snake River, Southwest and Willamette",
+   "zone": "Central, Columbia River, Northeast, Northwest, Snake River, Southeast, Southwest and Willamette",
    "checked": "2026-12-29",
    "sources": [
     {
@@ -11660,6 +13745,319 @@
         ]
        ],
        "text": "Catch and release only. Artificial flies and lures only."
+      }
+     }
+    },
+    "me1": {
+     "name": "Metolius River, cable car crossing to Bridge 99",
+     "zone": "Central",
+     "note": "Side streams are closed, except Lake Creek.",
+     "species": {
+      "steelhead": {
+       "seasons": [],
+       "text": "Closed all year for steelhead."
+      },
+      "chinook": {
+       "seasons": [],
+       "text": "Closed all year for Chinook."
+      },
+      "coho": {
+       "seasons": [],
+       "text": "Closed all year for coho."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Catch and release only, bull trout too. Artificial flies and lures only."
+      }
+     }
+    },
+    "me2": {
+     "name": "Metolius River, Bridge 99 to Allingham Bridge",
+     "zone": "Central",
+     "note": "Fly fishing only, with barbless hooks. Side streams are closed, except Lake Creek.",
+     "species": {
+      "steelhead": {
+       "seasons": [],
+       "text": "Closed all year for steelhead."
+      },
+      "chinook": {
+       "seasons": [],
+       "text": "Closed all year for Chinook."
+      },
+      "coho": {
+       "seasons": [],
+       "text": "Closed all year for coho."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Catch and release only, bull trout too."
+      }
+     }
+    },
+    "me3": {
+     "name": "Metolius River, above Allingham Bridge",
+     "zone": "Central",
+     "note": "Fly fishing only, with barbless hooks. Side streams are closed, except Lake Creek.",
+     "species": {
+      "steelhead": {
+       "seasons": [],
+       "text": "Closed all year for steelhead."
+      },
+      "chinook": {
+       "seasons": [],
+       "text": "Closed all year for Chinook."
+      },
+      "coho": {
+       "seasons": [],
+       "text": "Closed all year for coho."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "May 22 to October 31. Catch and release only, bull trout too."
+      }
+     }
+    },
+    "fr1": {
+     "name": "Fall River, below the falls",
+     "zone": "Central",
+     "note": "Fly fishing only, with barbless hooks.",
+     "species": {
+      "steelhead": {
+       "seasons": [],
+       "text": "Closed all year for steelhead."
+      },
+      "chinook": {
+       "seasons": [],
+       "text": "Closed all year for Chinook."
+      },
+      "coho": {
+       "seasons": [],
+       "text": "Closed all year for coho."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "09-30"
+        ]
+       ],
+       "text": "May 22 to September 30. 2 trout a day, each at least 8 inches long. Release wild rainbow trout, and any rainbow over 20 inches, because it counts as a steelhead. There is no limit on brown or brook trout. Bull trout are closed, so release any you catch."
+      }
+     }
+    },
+    "fr2": {
+     "name": "Fall River, above the falls",
+     "zone": "Central",
+     "note": "Fly fishing only, with barbless hooks.",
+     "species": {
+      "steelhead": {
+       "seasons": [],
+       "text": "Closed all year for steelhead."
+      },
+      "chinook": {
+       "seasons": [],
+       "text": "Closed all year for Chinook."
+      },
+      "coho": {
+       "seasons": [],
+       "text": "Closed all year for coho."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "2 trout a day, each at least 8 inches long. Release wild rainbow trout, and any rainbow over 20 inches, because it counts as a steelhead. There is no limit on brown or brook trout. Bull trout are closed, so release any you catch."
+      }
+     }
+    },
+    "cr1": {
+     "name": "Crooked River, Lake Billy Chinook to the canyon",
+     "zone": "Central",
+     "species": {
+      "steelhead": {
+       "seasons": [],
+       "text": "Closed all year for steelhead."
+      },
+      "chinook": {
+       "seasons": [],
+       "text": "Closed all year for Chinook."
+      },
+      "coho": {
+       "seasons": [],
+       "text": "Closed all year for coho."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "2 trout a day, each at least 8 inches long. Release any rainbow over 20 inches. There is no limit on brown or brook trout. Artificial flies and lures only. Bull trout are closed, so release any you catch."
+      }
+     }
+    },
+    "md1": {
+     "name": "Deschutes River, Lake Billy Chinook to Benham Falls",
+     "zone": "Central",
+     "species": {
+      "steelhead": {
+       "seasons": [],
+       "text": "Closed all year for steelhead."
+      },
+      "chinook": {
+       "seasons": [],
+       "text": "Closed all year for Chinook."
+      },
+      "coho": {
+       "seasons": [],
+       "text": "Closed all year for coho."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "2 trout a day, each at least 8 inches long. Release any rainbow over 20 inches. There is no limit on brown or brook trout. Artificial flies and lures only. Bull trout are closed, so release any you catch."
+      }
+     }
+    },
+    "ud1": {
+     "name": "Deschutes River, Benham Falls to Wickiup Dam",
+     "zone": "Central",
+     "species": {
+      "steelhead": {
+       "seasons": [],
+       "text": "Closed all year for steelhead."
+      },
+      "chinook": {
+       "seasons": [],
+       "text": "Closed all year for Chinook."
+      },
+      "coho": {
+       "seasons": [],
+       "text": "Closed all year for coho."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "09-30"
+        ]
+       ],
+       "text": "May 22 to September 30. 2 trout a day, each at least 8 inches long. Release wild rainbow trout, and any rainbow over 20 inches, because it counts as a steelhead. Artificial flies and lures only. Bull trout are closed, so release any you catch."
+      }
+     }
+    },
+    "cr2": {
+     "name": "Crooked River, canyon below Bowman Dam",
+     "zone": "Central",
+     "species": {
+      "steelhead": {
+       "seasons": [],
+       "text": "Closed all year for steelhead."
+      },
+      "chinook": {
+       "seasons": [],
+       "text": "Closed all year for Chinook."
+      },
+      "coho": {
+       "seasons": [],
+       "text": "Closed all year for coho."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "2 trout a day, each at least 8 inches long. Release any rainbow over 20 inches. There is no limit on brown or brook trout. Artificial flies and lures only. Bull trout are closed, so release any you catch."
+      }
+     }
+    },
+    "wv1": {
+     "name": "White River, mouth to White River Falls",
+     "zone": "Central",
+     "note": "No fishing from a boat or any floating device. Get out and stand to fish. The same rules hold as on the Deschutes River it runs into.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead only. Release wild steelhead. 2 adult salmon and steelhead a day combined, plus one more hatchery steelhead. You need a Combined Angling Tag and a Columbia River Basin Endorsement. Artificial flies and lures only. ODFW closed steelhead from August 15, 2026 to May 31, 2027. Check its updates before you go."
+      },
+      "chinook": {
+       "seasons": [],
+       "text": "Closed all year for Chinook."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "08-01",
+         "12-31"
+        ]
+       ],
+       "text": "August 1 to December 31. 2 adult salmon and steelhead a day combined, plus one more hatchery steelhead. You need a Combined Angling Tag and a Columbia River Basin Endorsement. Artificial flies and lures only."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "2 rainbow trout a day, each 10 to 13 inches long. Artificial flies and lures only. A rainbow over 20 inches counts as a steelhead, so release it. Bull trout are closed, so release any you catch."
+      }
+     }
+    },
+    "wv2": {
+     "name": "White River, above White River Falls",
+     "zone": "Central",
+     "species": {
+      "steelhead": {
+       "seasons": [],
+       "text": "Closed all year for steelhead. The falls stop them anyway."
+      },
+      "chinook": {
+       "seasons": [],
+       "text": "Closed all year for Chinook. The falls stop them anyway."
+      },
+      "coho": {
+       "seasons": [],
+       "text": "Closed all year for coho. The falls stop them anyway."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "2 trout a day, each at least 8 inches long. A rainbow over 20 inches counts as a steelhead, so release it. There is no limit on brown or brook trout. Artificial flies and lures only. Bull trout are closed, so release any you catch."
       }
      }
     },
@@ -15087,6 +17485,388 @@
         ]
        ],
        "text": "Up to 6 hatchery trout a day, with no minimum length. Release wild trout. A rainbow over 20 inches counts as a steelhead. Fishing for bull trout is closed, so release any you hook."
+      }
+     }
+    },
+    "wl1": {
+     "name": "Williamson River, mouth to Chiloquin Bridge",
+     "zone": "Southeast",
+     "note": "Single point hooks only, so no treble hooks. Release every sucker too.",
+     "species": {
+      "steelhead": {
+       "seasons": [],
+       "text": "Closed all year for steelhead."
+      },
+      "chinook": {
+       "seasons": [],
+       "text": "Closed all year for Chinook."
+      },
+      "coho": {
+       "seasons": [],
+       "text": "Closed all year for coho."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "May 22 to October 31. Release every rainbow trout. The book sets no limit on brown or brook trout in streams. Artificial flies and lures only. Bull trout are closed, so release any you catch."
+      }
+     }
+    },
+    "wl2": {
+     "name": "Williamson River, Chiloquin Bridge to the canyon",
+     "zone": "Southeast",
+     "note": "No fishing from a boat or any floating device. Get out and stand to fish. Single point hooks only, so no treble hooks. Release every sucker too.",
+     "species": {
+      "steelhead": {
+       "seasons": [],
+       "text": "Closed all year for steelhead."
+      },
+      "chinook": {
+       "seasons": [],
+       "text": "Closed all year for Chinook."
+      },
+      "coho": {
+       "seasons": [],
+       "text": "Closed all year for coho."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "May 22 to October 31. Release every rainbow trout. The book sets no limit on brown or brook trout in streams. Artificial flies and lures only. Bull trout are closed, so release any you catch. No fishing from a boat or any floating device."
+      }
+     }
+    },
+    "ow1": {
+     "name": "Owyhee River, mouth to the canyon",
+     "zone": "Southeast",
+     "species": {
+      "steelhead": {
+       "seasons": [],
+       "text": "The book lists no season for steelhead here, and dams on the Snake keep them out."
+      },
+      "chinook": {
+       "seasons": [],
+       "text": "The book lists no season for Chinook here, and dams on the Snake keep them out."
+      },
+      "coho": {
+       "seasons": [],
+       "text": "The book lists no season for coho here, and dams on the Snake keep them out."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "5 rainbow trout a day, each at least 8 inches long. Keep only 1 over 20 inches a day. Release every brown trout. Bait allowed. Bull trout are closed, so release any you catch."
+      }
+     }
+    },
+    "wl3": {
+     "name": "Williamson River, canyon below Kirk Road Bridge",
+     "zone": "Southeast",
+     "note": "No fishing from a boat or any floating device. Get out and stand to fish. Single point hooks only, so no treble hooks. Release every sucker too.",
+     "species": {
+      "steelhead": {
+       "seasons": [],
+       "text": "Closed all year for steelhead."
+      },
+      "chinook": {
+       "seasons": [],
+       "text": "Closed all year for Chinook."
+      },
+      "coho": {
+       "seasons": [],
+       "text": "Closed all year for coho."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "May 22 to October 31. Release every rainbow trout. The book sets no limit on brown or brook trout in streams. Artificial flies and lures only. Bull trout are closed, so release any you catch. No fishing from a boat or any floating device."
+      }
+     }
+    },
+    "ow2": {
+     "name": "Owyhee River, 12 miles below Owyhee Dam",
+     "zone": "Southeast",
+     "species": {
+      "steelhead": {
+       "seasons": [],
+       "text": "The book lists no season for steelhead here, and dams on the Snake keep them out."
+      },
+      "chinook": {
+       "seasons": [],
+       "text": "The book lists no season for Chinook here, and dams on the Snake keep them out."
+      },
+      "coho": {
+       "seasons": [],
+       "text": "The book lists no season for coho here, and dams on the Snake keep them out."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "5 rainbow trout a day, each at least 8 inches long. Keep only 1 over 20 inches a day. Release every brown trout. Bait allowed. Bull trout are closed, so release any you catch."
+      }
+     }
+    },
+    "wd1": {
+     "name": "Wood River",
+     "zone": "Southeast",
+     "note": "The same rules hold in Petric Canal. Release every sucker too.",
+     "species": {
+      "steelhead": {
+       "seasons": [],
+       "text": "Closed all year for steelhead."
+      },
+      "chinook": {
+       "seasons": [],
+       "text": "Closed all year for Chinook."
+      },
+      "coho": {
+       "seasons": [],
+       "text": "Closed all year for coho."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "04-22",
+         "10-31"
+        ]
+       ],
+       "text": "April 22 to October 31. Release every rainbow trout. 2 brown trout a day. The book sets no limit on brook trout in streams. Artificial flies and lures only. Bull trout are closed, so release any you catch."
+      }
+     }
+    },
+    "sp1": {
+     "name": "Sprague River, mouth to Saddle Mountain Pit Road",
+     "zone": "Southeast",
+     "note": "Release every sucker.",
+     "species": {
+      "steelhead": {
+       "seasons": [],
+       "text": "Closed all year for steelhead."
+      },
+      "chinook": {
+       "seasons": [],
+       "text": "Closed all year for Chinook."
+      },
+      "coho": {
+       "seasons": [],
+       "text": "Closed all year for coho."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "04-22",
+         "10-31"
+        ]
+       ],
+       "text": "April 22 to October 31. 1 rainbow trout a day, at least 15 inches long. The book sets no limit on brown or brook trout in streams. Artificial flies and lures only. Bull trout are closed, so release any you catch."
+      }
+     }
+    },
+    "sp2": {
+     "name": "Sprague River, Saddle Mountain Pit Road to Godowa Springs Road",
+     "zone": "Southeast",
+     "note": "Release every sucker.",
+     "species": {
+      "steelhead": {
+       "seasons": [],
+       "text": "Closed all year for steelhead."
+      },
+      "chinook": {
+       "seasons": [],
+       "text": "Closed all year for Chinook."
+      },
+      "coho": {
+       "seasons": [],
+       "text": "Closed all year for coho."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "04-22",
+         "10-31"
+        ]
+       ],
+       "text": "April 22 to October 31. 1 rainbow trout a day, at least 15 inches long. The book sets no limit on brown or brook trout in streams. Bait allowed. Bull trout are closed, so release any you catch."
+      }
+     }
+    },
+    "sp3": {
+     "name": "Sprague River, above Godowa Springs Road",
+     "zone": "Southeast",
+     "note": "Release every sucker.",
+     "species": {
+      "steelhead": {
+       "seasons": [],
+       "text": "Closed all year for steelhead."
+      },
+      "chinook": {
+       "seasons": [],
+       "text": "Closed all year for Chinook."
+      },
+      "coho": {
+       "seasons": [],
+       "text": "Closed all year for coho."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "04-22",
+         "10-31"
+        ]
+       ],
+       "text": "April 22 to October 31. 1 rainbow trout a day, at least 15 inches long. The book sets no limit on brown or brook trout in streams. Artificial flies and lures only. Bull trout are closed, so release any you catch."
+      }
+     }
+    },
+    "bz1": {
+     "name": "Donner und Blitzen River, Bridge Creek to Page Springs Dam",
+     "zone": "Southeast",
+     "note": "This is the Malheur National Wildlife Refuge. It is open only from sunrise to sunset, so do not use the hour before or after that other rivers allow. Boats and swimming are not allowed, and the river below Bridge Creek is closed.",
+     "species": {
+      "steelhead": {
+       "seasons": [],
+       "text": "The book lists no season for steelhead here. This river ends in a desert lake, so they cannot get here from the sea."
+      },
+      "chinook": {
+       "seasons": [],
+       "text": "The book lists no season for Chinook here. This river ends in a desert lake, so they cannot get here from the sea."
+      },
+      "coho": {
+       "seasons": [],
+       "text": "The book lists no season for coho here. This river ends in a desert lake, so they cannot get here from the sea."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "2 trout a day, each at least 8 inches long. Keep only 1 over 20 inches a day. The book sets no limit on brown or brook trout in streams. Artificial flies and lures only. Bull trout are closed, so release any you catch."
+      }
+     }
+    },
+    "bz2": {
+     "name": "Donner und Blitzen River, above Page Springs Dam",
+     "zone": "Southeast",
+     "species": {
+      "steelhead": {
+       "seasons": [],
+       "text": "The book lists no season for steelhead here. This river ends in a desert lake, so they cannot get here from the sea."
+      },
+      "chinook": {
+       "seasons": [],
+       "text": "The book lists no season for Chinook here. This river ends in a desert lake, so they cannot get here from the sea."
+      },
+      "coho": {
+       "seasons": [],
+       "text": "The book lists no season for coho here. This river ends in a desert lake, so they cannot get here from the sea."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "2 trout a day, each at least 8 inches long. Keep only 1 over 20 inches a day. The book sets no limit on brown or brook trout in streams. Artificial flies and lures only. Bull trout are closed, so release any you catch."
+      }
+     }
+    },
+    "ka1": {
+     "name": "Klamath River, California line to the Highway 66 bridge",
+     "zone": "Southeast",
+     "note": "Release every sucker. You need an Oregon license here, and California rules start at the state line.",
+     "species": {
+      "steelhead": {
+       "seasons": [],
+       "text": "Closed all year for steelhead."
+      },
+      "chinook": {
+       "seasons": [],
+       "text": "Closed all year for Chinook."
+      },
+      "coho": {
+       "seasons": [],
+       "text": "Closed all year for coho."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "1 rainbow trout a day, from 12 to 15 inches long. Release any that is shorter or longer. The book sets no limit on brown or brook trout in streams. Artificial flies and lures only. Bull trout are closed, so release any you catch."
+      }
+     }
+    },
+    "ka2": {
+     "name": "Klamath River, Highway 66 bridge to Keno Dam",
+     "zone": "Southeast",
+     "note": "Release every sucker.",
+     "species": {
+      "steelhead": {
+       "seasons": [],
+       "text": "Closed all year for steelhead."
+      },
+      "chinook": {
+       "seasons": [],
+       "text": "Closed all year for Chinook."
+      },
+      "coho": {
+       "seasons": [],
+       "text": "Closed all year for coho."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "01-01",
+         "06-15"
+        ],
+        [
+         "10-01",
+         "12-31"
+        ]
+       ],
+       "text": "Closed to all fishing from June 16 to September 30. The rest of the year, 1 rainbow trout a day, from 12 to 15 inches long. Release any that is shorter or longer. The book sets no limit on brown or brook trout in streams. Artificial flies and lures only. Bull trout are closed, so release any you catch.",
+       "periods": [
+        [
+         "01-01",
+         "06-15",
+         "1 rainbow trout a day, from 12 to 15 inches long. Bull trout are closed, so release any you catch."
+        ],
+        [
+         "06-16",
+         "09-30",
+         "Closed to all fishing from June 16 to September 30."
+        ],
+        [
+         "10-01",
+         "12-31",
+         "1 rainbow trout a day, from 12 to 15 inches long. Bull trout are closed, so release any you catch."
+        ]
+       ]
       }
      }
     },
@@ -18813,6 +21593,138 @@
        "text": "Closed all year for salmon and steelhead."
       }
      }
+    },
+    "og1": {
+     "name": "Oak Grove Fork, Lake Harriet to Timothy Lake Dam",
+     "zone": "Willamette",
+     "note": "The rule starts at the marker at the upper end of Lake Harriet. Look for it, because other limits apply on the lake and below it.",
+     "species": {
+      "steelhead": {
+       "seasons": [],
+       "text": "Closed all year for salmon and steelhead."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "2 trout a day, 8 inch minimum, artificial flies and lures only. Keep only 1 over 20 inches a day. A rainbow over 20 inches counts as a steelhead, so release it. The book sets no limit on brook or brown trout in streams. Do not fish for bull trout, and release any you hook."
+      }
+     }
+    },
+    "cw1": {
+     "name": "Collawash River",
+     "zone": "Willamette",
+     "note": "The book lists the Collawash as a tributary of the Clackamas above Faraday Diversion Dam, so the rules there apply.",
+     "species": {
+      "steelhead": {
+       "seasons": [],
+       "text": "Closed all year for salmon and steelhead."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "Catch and release, artificial flies and lures only. The book sets no limit on brook or brown trout in streams. Do not fish for bull trout, and release any you hook."
+      }
+     }
+    },
+    "tl1": {
+     "name": "Timothy Lake",
+     "zone": "Willamette",
+     "note": "The whole lake. You may keep 25 kokanee a day of any size. With a Two-Rod Validation you may use two rods.",
+     "species": {
+      "trout": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "5 trout a day. Wild trout must be 8 inches or longer, and hatchery trout can be any size. No limit on the size or number of brook trout. Keep only 1 trout over 20 inches a day. Bait allowed. Do not fish for bull trout, and release any you hook."
+      },
+      "steelhead": {
+       "seasons": [],
+       "text": "Closed all year for salmon and steelhead."
+      }
+     }
+    },
+    "tr1": {
+     "name": "Trillium Lake",
+     "zone": "Willamette",
+     "note": "The whole lake. With a Two-Rod Validation you may use two rods.",
+     "species": {
+      "trout": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "5 trout a day, 8 inch minimum. Keep only 1 over 20 inches a day. Bait allowed. Do not fish for bull trout, and release any you hook."
+      },
+      "steelhead": {
+       "seasons": [],
+       "text": "Closed all year for salmon and steelhead."
+      }
+     }
+    },
+    "sk1": {
+     "name": "South Fork McKenzie River, below Cougar Dam",
+     "zone": "Willamette",
+     "note": "Closed to all fishing from Cougar Dam down to the concrete supports of the old fish trap, about 700 ft below it.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead, and wild steelhead over 24 inches long. 3 adult steelhead a day, and at most 2 of them wild. Release smaller wild steelhead. Artificial flies and lures only. You need a Combined Angling Tag and a Columbia River Basin Endorsement."
+      },
+      "salmon": {
+       "seasons": [],
+       "text": "Closed all year. The book does not open this stretch for salmon."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "5 hatchery trout a day, no minimum length. Release wild trout, brook trout too. A rainbow over 20 inches counts as a steelhead. Do not fish for bull trout, and release any you hook. Artificial flies and lures only."
+      }
+     }
+    },
+    "us1": {
+     "name": "South Fork McKenzie River, above Cougar Reservoir",
+     "zone": "Willamette",
+     "species": {
+      "steelhead": {
+       "seasons": [],
+       "text": "The app treats this as closed, because Cougar Dam stops steelhead. Release any rainbow over 20 inches, because it counts as a steelhead."
+      },
+      "salmon": {
+       "seasons": [],
+       "text": "Closed all year. The book does not open this stretch for salmon."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "5 hatchery trout a day, no minimum length. Release wild trout, brook trout too. A rainbow over 20 inches counts as a steelhead. Do not fish for bull trout, and release any you hook. Artificial flies and lures only."
+      }
+     }
     }
    },
    "closures": [
@@ -18947,6 +21859,24 @@
      "approxRiverMiles": [
       101.4,
       101.6
+     ]
+    },
+    {
+     "section": "wv1",
+     "name": "Steelhead closed from August 15, 2026 to May 31, 2027",
+     "closed": [
+      [
+       "01-01",
+       "05-31"
+      ]
+     ],
+     "species": [
+      "steelhead"
+     ],
+     "whole": true,
+     "approxRiverMiles": [
+      0,
+      2.3
      ]
     },
     {
@@ -19433,6 +22363,26 @@
      "approxRiverMiles": [
       32.8,
       33
+     ]
+    },
+    {
+     "section": "ka2",
+     "name": "Highway 66 bridge to Keno Dam",
+     "closed": [
+      [
+       "06-16",
+       "09-30"
+      ]
+     ],
+     "species": [
+      "steelhead",
+      "salmon",
+      "trout"
+     ],
+     "whole": true,
+     "approxRiverMiles": [
+      17.1,
+      24.4
      ]
     },
     {
@@ -20214,6 +23164,25 @@
       41.2,
       41.5
      ]
+    },
+    {
+     "section": "sk1",
+     "name": "Below Cougar Dam",
+     "closed": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "species": [
+      "steelhead",
+      "salmon",
+      "trout"
+     ],
+     "approxRiverMiles": [
+      4.1,
+      4.5
+     ]
     }
    ],
    "cautions": [
@@ -20320,6 +23289,381 @@
      "approxRiverMiles": [
       69.7,
       101.6
+     ]
+    },
+    {
+     "section": "me1",
+     "short": "All fishing is closed just below the cable crossing",
+     "text": "All fishing is closed from the cable car crossing down to markers in the lake. Stay upstream of the cable. The app starts the river there, and the crossing may be a little off on the map, so look for the cable before you fish.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      0,
+      0.5
+     ]
+    },
+    {
+     "section": "cr1",
+     "short": "Ground beside the river closed February to August",
+     "text": "The river is open. The Bureau of Land Management closes the Horny Hollow area on the southwest bank to everyone, on foot too, from February 1 to August 31, for nesting golden eagles. It calls this a yearly closure. The order we found ran to fall 2025, so read the signs and the latest notice.",
+     "dates": [
+      [
+       "02-01",
+       "08-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      0.6,
+      3
+     ]
+    },
+    {
+     "section": "md1",
+     "short": "Ground beside the river closed February to August",
+     "text": "The river is open. The Bureau of Land Management closes parts of the Maston area and the ground by Jaguar Road to everyone, on foot too, from February 1 to August 31, for nesting eagles and falcons. It calls this a yearly closure. The order we found ran to fall 2025, so read the signs and the latest notice.",
+     "dates": [
+      [
+       "02-01",
+       "08-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      26.9,
+      30.6
+     ]
+    },
+    {
+     "section": "md1",
+     "short": "Waterfall: Odin Falls",
+     "text": "Odin Falls is rated class IV+. It is for expert boaters only. The way around is on the right, inside the high water mark, past barbed wire and a No Trespassing sign. Stay back from the edge.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      19.5,
+      20.4
+     ]
+    },
+    {
+     "section": "md1",
+     "short": "Waterfall: Awbrey Falls",
+     "text": "Boats must get out above Awbrey Falls and carry around it. Stay back from the edge.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      32.3,
+      33.2
+     ]
+    },
+    {
+     "section": "md1",
+     "short": "Whitewater park in Bend",
+     "text": "The river drops over built weirs beside the Colorado Avenue bridge. Do not wade or float into the whitewater channel from above.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      47,
+      47.7
+     ]
+    },
+    {
+     "section": "md1",
+     "short": "Rapids, a log jam and a canal intake above Bend",
+     "text": "This stretch has class IV rapids and a big log jam. A diversion dam sends water into a canal, and its intake is a major hazard. It is for expert boaters. Do not wade in the fast water.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      49,
+      51.6
+     ]
+    },
+    {
+     "section": "me1",
+     "short": "The far bank is Warm Springs Reservation land",
+     "text": "The river is the edge of the Warm Springs Reservation from the lake up to Jefferson Creek. Stay on the forest side, which is east and south, and do not land or fish on the other bank.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      0,
+      15.4
+     ]
+    },
+    {
+     "section": "me1",
+     "short": "Cold, fast water with log jams",
+     "text": "Trees block parts of this river, and the jams move. Boaters have reported jams they had to carry around below Candle Creek. Look ahead from the bank before you float or wade.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      0,
+      16.9
+     ]
+    },
+    {
+     "section": "me2",
+     "short": "Cold, fast water with log jams",
+     "text": "Trees fall into this river and the jams move. The hatchery bridge at Wizard Falls is low for a boat. Look ahead from the bank before you float or wade.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      16.9,
+      24.6
+     ]
+    },
+    {
+     "section": "md1",
+     "short": "Waterfall: Steelhead Falls",
+     "text": "Steelhead Falls is rated class V. Boats must get out well above it. Stay back from the edge.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      7.5,
+      8.1
+     ]
+    },
+    {
+     "section": "md1",
+     "short": "Waterfall: Big Falls",
+     "text": "Boats must get out above Big Falls and carry around it. Stay back from the edge.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      11.9,
+      12.5
+     ]
+    },
+    {
+     "section": "md1",
+     "short": "Waterfalls and big rapids",
+     "text": "The river drops over Lava Island Falls, Upper Falls at Big Eddy and Dillon Falls in this stretch. Below Lava Island Falls come two big class V rapids, Lava 1 and Lava 2, with a class IV between them. They are for expert boaters, and nobody should wade near them.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      53.1,
+      57.8
+     ]
+    },
+    {
+     "section": "md1",
+     "short": "Waterfall: Benham Falls",
+     "text": "Benham Falls is rated class IV to V. Do not wade or float here.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      59.8,
+      60.6
+     ]
+    },
+    {
+     "section": "ud1",
+     "short": "Waterfall just downstream: Benham Falls",
+     "text": "Benham Falls starts close below here. Boats must get out above it, and it is no place to wade.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      0,
+      1
+     ]
+    },
+    {
+     "section": "ud1",
+     "short": "Pringle Falls",
+     "text": "Pringle Falls is rated class IV. Boats must get out at Wyeth Campground above it. The land around the falls is private.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      34.3,
+      35.3
+     ]
+    },
+    {
+     "section": "ud1",
+     "short": "Log jam across the river: Tetherow",
+     "text": "Logs block the whole river here, about 3.4 miles below Pringle Falls Campground. Boats must get out above it and carry around on the left bank. Do not wade near it.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      30.1,
+      30.8
+     ]
+    },
+    {
+     "section": "md1",
+     "short": "Dams in Bend",
+     "text": "Three dams cross the river in this stretch: Newport Avenue, Steidl and North Canal. Nobody can float past them. Stay well back from the water just above and below each one.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      44.5,
+      46.2
+     ]
+    },
+    {
+     "section": "md1",
+     "short": "Waterfall: Cline Falls",
+     "text": "The river drops over Cline Falls and again half a mile above it. They are not for boats without an expert crew. Stay back from the edge.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      24.4,
+      25.2
+     ]
+    },
+    {
+     "section": "cr1",
+     "short": "Big rapids and a dam in the canyon",
+     "text": "From Lone Pine Bridge down, the canyon has class IV and V rapids, and Opal Springs Dam crosses the river near its lower end. It is for expert boaters. Take care wading, because the current is strong in the drops.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      0,
+      24
+     ]
+    },
+    {
+     "section": "wv1",
+     "short": "Waterfalls and deadly currents",
+     "text": "Falls drop about 90 feet near the top of this stretch, with more falls just below. The state park says the currents are deadly and hard to predict. Do not swim or wade near them. Boats are not allowed on the river in the park. Stay back from the cliffs and off the old power house.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      1.6,
+      2.3
+     ]
+    },
+    {
+     "section": "wv2",
+     "short": "Waterfall just downstream",
+     "text": "White River Falls is close below here. Do not wade or float toward it.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      2.3,
+      3.3
+     ]
+    },
+    {
+     "section": "wv2",
+     "short": "Log jams and hard rapids",
+     "text": "Logs block the whole river in places, and the biggest rapids, class IV, collect wood. This canyon is for expert boaters. Look ahead before you wade in fast water.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      7.5,
+      17.5
+     ]
+    },
+    {
+     "section": "wv2",
+     "short": "Log jams and hard rapids",
+     "text": "The river is one long rapid here, with a few class IV drops that collect wood. It is for expert boaters. Look ahead before you wade in fast water.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      17.5,
+      30.2
+     ]
+    },
+    {
+     "section": "wv2",
+     "short": "Glacier melt turns the water milky",
+     "text": "The river starts at a glacier on Mount Hood. On warm days in late summer the melt can turn it white and too cloudy to fish. Cool weather clears it.",
+     "dates": [
+      [
+       "07-15",
+       "09-30"
+      ]
+     ],
+     "approxRiverMiles": [
+      2.3,
+      44
      ]
     },
     {
@@ -21104,6 +24448,618 @@
      "approxRiverMiles": [
       21.2,
       72.9
+     ]
+    },
+    {
+     "section": "wl1",
+     "short": "Chinook salmon are back, and closed",
+     "text": "Since the Klamath dams came out, Chinook salmon swim up this river in fall. All salmon fishing is closed in the Oregon part of the Klamath basin. If you see salmon, leave them alone, and do not wade where they have dug up the gravel.",
+     "dates": [
+      [
+       "09-15",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      0,
+      11.7
+     ]
+    },
+    {
+     "section": "wl2",
+     "short": "Chinook salmon are back, and closed",
+     "text": "Since the Klamath dams came out, Chinook salmon swim up this river in fall. All salmon fishing is closed in the Oregon part of the Klamath basin. If you see salmon, leave them alone, and do not wade where they have dug up the gravel.",
+     "dates": [
+      [
+       "09-15",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      11.7,
+      22
+     ]
+    },
+    {
+     "section": "wl3",
+     "short": "Chinook salmon are back, and closed",
+     "text": "Since the Klamath dams came out, Chinook salmon swim up this river in fall. All salmon fishing is closed in the Oregon part of the Klamath basin. If you see salmon, leave them alone, and do not wade where they have dug up the gravel.",
+     "dates": [
+      [
+       "09-15",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      22,
+      27.6
+     ]
+    },
+    {
+     "section": "wl1",
+     "short": "Closed preserve near the lake",
+     "text": "The Nature Conservancy owns the marsh and banks near the lake, the Williamson River Delta preserve, and keeps them closed to the public. Do not land there.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      0,
+      3.9
+     ]
+    },
+    {
+     "section": "wl1",
+     "short": "Mostly private banks",
+     "text": "Most of the land along the lower river is private. Stay in your boat or on public ground.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      0,
+      11.7
+     ]
+    },
+    {
+     "section": "wl2",
+     "short": "Steep canyon with big rapids",
+     "text": "Class IV and V rapids drop through a roadless canyon here. Nobody should float it without an expert crew. The ways down are rough, and there is no easy way out.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      20.9,
+      22
+     ]
+    },
+    {
+     "section": "wl3",
+     "short": "Steep canyon with big rapids",
+     "text": "Class IV and V rapids drop through a roadless canyon here. Nobody should float it without an expert crew. The ways down are rough, and there is no easy way out.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      22,
+      27.5
+     ]
+    },
+    {
+     "section": "wl3",
+     "short": "The river often stops flowing here",
+     "text": "From July to November the gauge at Kirk usually reads no flow at all. Springs farther down fill the river again. Look for pools, or fish below the campground.",
+     "dates": [
+      [
+       "07-01",
+       "11-30"
+      ]
+     ],
+     "approxRiverMiles": [
+      22,
+      27.6
+     ]
+    },
+    {
+     "section": "ow2",
+     "short": "Brown trout nests in the gravel",
+     "text": "Brown trout spawn here through fall and winter. Stay off clean patches of gravel, and leave spawning fish alone.",
+     "dates": [
+      [
+       "10-01",
+       "12-31"
+      ],
+      [
+       "01-01",
+       "01-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      17.2,
+      29.4
+     ]
+    },
+    {
+     "section": "ow1",
+     "short": "Brown trout nests in the gravel",
+     "text": "Brown trout spawn here through fall and winter. Stay off clean patches of gravel, and leave spawning fish alone.",
+     "dates": [
+      [
+       "10-01",
+       "12-31"
+      ],
+      [
+       "01-01",
+       "01-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      14,
+      17.2
+     ]
+    },
+    {
+     "section": "ow1",
+     "short": "The river can rise fast",
+     "text": "Owyhee Dam lets out more water from spring to fall for farms. The river can come up while you are wading, so keep a way back to your bank. The rocks are slick.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      0,
+      17.2
+     ]
+    },
+    {
+     "section": "ow2",
+     "short": "The river can rise fast",
+     "text": "Owyhee Dam lets out more water from spring to fall for farms. The river can come up while you are wading, so keep a way back to your bank. The rocks are slick.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      17.2,
+      29.4
+     ]
+    },
+    {
+     "section": "ow1",
+     "short": "Mountain Time",
+     "text": "The Owyhee is on Mountain Time, an hour ahead of most of Oregon. You may fish from an hour before sunrise to an hour after sunset, so go by the sun here and not by a time for western Oregon.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      0,
+      17.2
+     ]
+    },
+    {
+     "section": "ow2",
+     "short": "Mountain Time",
+     "text": "The Owyhee is on Mountain Time, an hour ahead of most of Oregon. You may fish from an hour before sunrise to an hour after sunset, so go by the sun here and not by a time for western Oregon.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      17.2,
+      29.4
+     ]
+    },
+    {
+     "section": "wd1",
+     "short": "Chinook salmon are back, and closed",
+     "text": "Since the Klamath dams came out, Chinook salmon swim up this river in fall. All salmon fishing is closed in the Oregon part of the Klamath basin. If you see salmon, leave them alone, and do not wade where they have dug up the gravel.",
+     "dates": [
+      [
+       "09-15",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      0,
+      20.8
+     ]
+    },
+    {
+     "section": "sp1",
+     "short": "Chinook salmon are back, and closed",
+     "text": "Since the Klamath dams came out, Chinook salmon swim up this river in fall. All salmon fishing is closed in the Oregon part of the Klamath basin. If you see salmon, leave them alone, and do not wade where they have dug up the gravel.",
+     "dates": [
+      [
+       "09-15",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      0,
+      33.5
+     ]
+    },
+    {
+     "section": "sp2",
+     "short": "Chinook salmon are back, and closed",
+     "text": "Since the Klamath dams came out, Chinook salmon swim up this river in fall. All salmon fishing is closed in the Oregon part of the Klamath basin. If you see salmon, leave them alone, and do not wade where they have dug up the gravel.",
+     "dates": [
+      [
+       "09-15",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      33.5,
+      72.5
+     ]
+    },
+    {
+     "section": "sp3",
+     "short": "Chinook salmon are back, and closed",
+     "text": "Since the Klamath dams came out, Chinook salmon swim up this river in fall. All salmon fishing is closed in the Oregon part of the Klamath basin. If you see salmon, leave them alone, and do not wade where they have dug up the gravel.",
+     "dates": [
+      [
+       "09-15",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      72.5,
+      85.6
+     ]
+    },
+    {
+     "section": "wd1",
+     "short": "Low bridges and barriers",
+     "text": "Above Weed Road you have to carry a boat around several barriers and bridges, and the bridges are too low for a drift boat.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      7.2,
+      20.8
+     ]
+    },
+    {
+     "section": "wd1",
+     "short": "Mostly private banks",
+     "text": "Most of the land along the river is private. Stay in a boat, or on the public ground at the wetland, Weed Road and the day use area.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      0,
+      20.8
+     ]
+    },
+    {
+     "section": "wd1",
+     "short": "Duck hunters on the wetland",
+     "text": "Hunters use the Wood River Wetland in waterfowl season, and start well before dawn.",
+     "dates": [
+      [
+       "10-01",
+       "10-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      0,
+      3.4
+     ]
+    },
+    {
+     "section": "sp1",
+     "short": "Private land along the river",
+     "text": "Ranches own much of the bank. Stay on public ground or in your boat, and ask before you cross a field.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      0,
+      33.5
+     ]
+    },
+    {
+     "section": "sp2",
+     "short": "Private land along the river",
+     "text": "Ranches own much of the bank. Stay on public ground or in your boat, and ask before you cross a field.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      33.5,
+      72.5
+     ]
+    },
+    {
+     "section": "sp3",
+     "short": "Private land along the river",
+     "text": "Ranches own much of the bank. Stay on public ground or in your boat, and ask before you cross a field.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      72.5,
+      85.6
+     ]
+    },
+    {
+     "section": "ka1",
+     "short": "Class IV rapids, for expert crews only",
+     "text": "Moonshine Falls, about mile 15.6, is class IV, in a narrow channel full of rocks and brush. The canyon from there to the state line has class IV and harder rapids. Everyone but expert crews should get out at Pioneer Park West.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      0,
+      17.1
+     ]
+    },
+    {
+     "section": "ka1",
+     "short": "Rough roads to the river",
+     "text": "The roads down to the river are rock and dirt. The Bureau of Land Management says you need four-wheel drive, high clearance and good tires. Snow and mud can block them in winter.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      0,
+      14.5
+     ]
+    },
+    {
+     "section": "ka1",
+     "short": "Hard wading",
+     "text": "The rocks are slick and the water is fast. Wear studded boots and a wading belt, and carry a staff.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      0,
+      15.6
+     ]
+    },
+    {
+     "section": "ka2",
+     "short": "Hard wading",
+     "text": "The rocks are slick and the water is fast. Wear studded boots and a wading belt, and carry a staff. Stay near the bank.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      17.1,
+      24.4
+     ]
+    },
+    {
+     "section": "ka2",
+     "short": "Class III rapids, and a chute at the end",
+     "text": "The float from Keno Dam is class III, with a drop of 5 to 10 feet just above where the old lake began. Only skilled crews should run it.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      19,
+      24.4
+     ]
+    },
+    {
+     "section": "ka1",
+     "short": "The old lake bed is closed",
+     "text": "J.C. Boyle Dam came out in 2024, and the river runs through what used to be the lake. The land around it is closed except at Pioneer Park West and Moonshine Falls. The map still draws the river where it ran under the lake, so do not trust the line here.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      15.4,
+      17.1
+     ]
+    },
+    {
+     "section": "ka2",
+     "short": "The old lake bed is closed",
+     "text": "J.C. Boyle Dam came out in 2024, and the river runs through what used to be the lake. The land around it is closed except at Pioneer Park West and Moonshine Falls. The map still draws the river where it ran under the lake, so do not trust the line here.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      17.1,
+      19.2
+     ]
+    },
+    {
+     "section": "ka1",
+     "short": "Chinook salmon are back, and closed",
+     "text": "Since the Klamath dams came out, Chinook salmon swim up this river in fall. All salmon fishing is closed in the Oregon part of the Klamath basin. If you see salmon, leave them alone, and do not wade where they have dug up the gravel.",
+     "dates": [
+      [
+       "09-15",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      0,
+      17.1
+     ]
+    },
+    {
+     "section": "ka2",
+     "short": "Chinook salmon are back, and closed",
+     "text": "Since the Klamath dams came out, Chinook salmon swim up this river in fall. All salmon fishing is closed in the Oregon part of the Klamath basin. If you see salmon, leave them alone, and do not wade where they have dug up the gravel.",
+     "dates": [
+      [
+       "09-15",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      17.1,
+      24.4
+     ]
+    },
+    {
+     "section": "bz1",
+     "short": "Closed below Bridge Creek",
+     "text": "The refuge is closed to fishing below Bridge Creek. Stay upstream of here. A short piece far down the valley opens from August 1 to September 15.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      0,
+      0.5
+     ]
+    },
+    {
+     "section": "bz1",
+     "short": "Open only from sunrise to sunset",
+     "text": "The refuge is open only from sunrise to sunset. Be off it by sunset. You may not camp or leave a car overnight.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      0,
+      4.6
+     ]
+    },
+    {
+     "section": "bz2",
+     "short": "Open only from sunrise to sunset",
+     "text": "The refuge is open only from sunrise to sunset. Be off it by sunset. You may not camp or leave a car overnight.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      4.6,
+      4.7
+     ]
+    },
+    {
+     "section": "bz1",
+     "short": "No boats on the refuge",
+     "text": "Boats are not allowed on this part of the river. Walk in and fish from the bank or wade.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      0,
+      4.6
+     ]
+    },
+    {
+     "section": "bz2",
+     "short": "No boats on the refuge",
+     "text": "Boats are not allowed on this part of the river. Walk in and fish from the bank or wade.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      4.6,
+      4.7
+     ]
+    },
+    {
+     "section": "bz2",
+     "short": "Roadless canyon",
+     "text": "A trail follows the river for the first 4 miles above the campground. Above it there is no trail and no road for about 13 miles. Rocks, brush and high spring water make it slow going.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      8.5,
+      22
+     ]
+    },
+    {
+     "section": "bz2",
+     "short": "Snow closes the loop road",
+     "text": "The south part of the Steens Mountain Loop Road is usually open from mid-May to early November. Gates close it when it snows.",
+     "dates": [
+      [
+       "01-01",
+       "05-15"
+      ],
+      [
+       "11-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      18,
+      22.8
      ]
     },
     {
@@ -22283,6 +26239,198 @@
       0.5,
       0.8
      ]
+    },
+    {
+     "section": "og1",
+     "short": "Lake rules start near here",
+     "text": "Below the markers at the upper end of Lake Harriet the lake's rules hold. The app's place for the markers is an estimate, so look for them.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      0,
+      0.2
+     ]
+    },
+    {
+     "section": "tl1",
+     "short": "Stream closed above the lake",
+     "text": "The Oak Grove Fork above the lake is closed until May 22. Fish only the lake here.",
+     "dates": [
+      [
+       "01-01",
+       "05-21"
+      ],
+      [
+       "11-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      8.5,
+      8.8
+     ]
+    },
+    {
+     "section": "tl1",
+     "short": "Stream rules start near here",
+     "text": "In the Oak Grove Fork above the lake, use artificial flies and lures only, and release all trout except brook and brown trout.",
+     "dates": [
+      [
+       "05-22",
+       "10-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      8.5,
+      8.8
+     ]
+    },
+    {
+     "section": "tl1",
+     "short": "Stream closed above the lake",
+     "text": "Dinger Creek is closed until May 22. Fish only the lake here.",
+     "dates": [
+      [
+       "01-01",
+       "05-21"
+      ],
+      [
+       "11-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      0.6,
+      0.9
+     ]
+    },
+    {
+     "section": "tl1",
+     "short": "Stream rules start near here",
+     "text": "In Dinger Creek, use artificial flies and lures only, and release all trout except brook and brown trout.",
+     "dates": [
+      [
+       "05-22",
+       "10-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      0.6,
+      0.9
+     ]
+    },
+    {
+     "section": "tl1",
+     "short": "Stream closed above the lake",
+     "text": "Cooper Creek is closed until May 22. Fish only the lake here.",
+     "dates": [
+      [
+       "01-01",
+       "05-21"
+      ],
+      [
+       "11-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      4.2,
+      4.6
+     ]
+    },
+    {
+     "section": "tl1",
+     "short": "Stream rules start near here",
+     "text": "In Cooper Creek, use artificial flies and lures only, and release all trout except brook and brown trout.",
+     "dates": [
+      [
+       "05-22",
+       "10-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      4.2,
+      4.6
+     ]
+    },
+    {
+     "section": "sk1",
+     "short": "Closed water below Cougar Dam",
+     "text": "All fishing is closed from Cougar Dam down to the concrete supports of the old fish trap, about 700 ft. The app closes a little more than that, so look for the supports and the signs.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      4.1,
+      4.5
+     ]
+    },
+    {
+     "section": "sk1",
+     "short": "Many channels full of logs",
+     "text": "The Forest Service filled this valley with logs, and the river runs through them in many small channels that move. Do not float it. The line on the map is only one of the channels. Chinook spawn here in fall, so stay off clean gravel.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      0,
+      1.4
+     ]
+    },
+    {
+     "section": "sk1",
+     "short": "Water from the dam",
+     "text": "Cougar Dam sets the flow. The river can rise while you are wading, so keep a way back to your bank.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      0,
+      4.5
+     ]
+    },
+    {
+     "section": "us1",
+     "short": "Logs and hard rapids",
+     "text": "The river is rated class III to IV, and logs lie across it, most of all above French Pete Campground. It is for expert boaters. Look ahead before you wade in fast water.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      0,
+      16.1
+     ]
+    },
+    {
+     "section": "us1",
+     "short": "Bull trout live here",
+     "text": "This is one of the few rivers in the area with bull trout. They are protected. If you hook one, keep it in the water and let it go at once.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      0,
+      16.1
+     ]
     }
    ]
   }
@@ -22333,6 +26481,20 @@
    "short": "Part of the land here is closed",
    "text": "Part of the Sandy River Delta is closed. The state has shut its own land by the mouth of the Sandy, about 50 acres with the islands, through January 31, 2027. It has extended this before, so check its page after that too. It gives no map of which ground that is, so stay out of posted areas.",
    "url": "https://www.oregon.gov/dsl/waterways/Pages/sandy-river-delta.aspx"
+  },
+  {
+   "river": "oakgrovefork",
+   "lo": 3.9,
+   "hi": 9.2,
+   "text": "The Stone Creek power plant takes water out at mile 9.2 and gives it back at mile 3.9. So the river between them can be lower than the gauges say."
+  },
+  {
+   "river": "collawash",
+   "lo": 0,
+   "hi": 0.3,
+   "short": "Land across Road 63 is closed",
+   "text": "The land east of Forest Road 63 at the mouth is closed after the 2026 Austin Fire. Stay on the river side of the road. The order ran through December 31, 2026, or until the Forest Service changes it, so read it before going.",
+   "url": "https://fs.usda.gov/r06/mthood/alerts/clackamas-river-rd-fire-closures"
   }
  ],
  "spans": {
@@ -23111,10 +27273,160 @@
    48.2,
    56.1
   ],
+  "me1": [
+   "metolius",
+   0,
+   16.9
+  ],
+  "me2": [
+   "metolius",
+   16.9,
+   24.6
+  ],
+  "me3": [
+   "metolius",
+   24.6,
+   27.5
+  ],
+  "fr1": [
+   "fallriver",
+   0,
+   1.9
+  ],
+  "fr2": [
+   "fallriver",
+   1.9,
+   11.46
+  ],
+  "cr1": [
+   "crooked",
+   0,
+   51
+  ],
+  "cr2": [
+   "crooked",
+   51,
+   65.35
+  ],
+  "md1": [
+   "middledeschutes",
+   0,
+   60.6
+  ],
+  "ud1": [
+   "upperdeschutes",
+   0,
+   44.1
+  ],
   "lh1": [
    "harriet",
    0,
    1.29
+  ],
+  "og1": [
+   "oakgrovefork",
+   0,
+   10.1
+  ],
+  "cw1": [
+   "collawash",
+   0,
+   12.85
+  ],
+  "tl1": [
+   "timothy",
+   0,
+   11.62
+  ],
+  "tr1": [
+   "trillium",
+   0,
+   1.77
+  ],
+  "ow1": [
+   "owyhee",
+   0,
+   17.2
+  ],
+  "ow2": [
+   "owyhee",
+   17.2,
+   29.4
+  ],
+  "wv1": [
+   "whiteriver",
+   0,
+   2.3
+  ],
+  "wv2": [
+   "whiteriver",
+   2.3,
+   44
+  ],
+  "sk1": [
+   "sfmckenzie",
+   0,
+   4.5
+  ],
+  "wl1": [
+   "williamson",
+   0,
+   11.7
+  ],
+  "wl2": [
+   "williamson",
+   11.7,
+   22
+  ],
+  "wl3": [
+   "williamson",
+   22,
+   27.6
+  ],
+  "us1": [
+   "uppersfmckenzie",
+   0,
+   16.1
+  ],
+  "wd1": [
+   "wood",
+   0,
+   20.8
+  ],
+  "sp1": [
+   "sprague",
+   0,
+   33.5
+  ],
+  "sp2": [
+   "sprague",
+   33.5,
+   72.5
+  ],
+  "sp3": [
+   "sprague",
+   72.5,
+   85.6
+  ],
+  "ka1": [
+   "klamath",
+   0,
+   17.1
+  ],
+  "ka2": [
+   "klamath",
+   17.1,
+   24.4
+  ],
+  "bz1": [
+   "blitzen",
+   0,
+   4.6
+  ],
+  "bz2": [
+   "blitzen",
+   4.6,
+   22.8
   ]
  }
 }
