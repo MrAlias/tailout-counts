@@ -1,11 +1,11 @@
 {
  "format": 1,
- "revision": 36,
- "rules": 25,
+ "revision": 37,
+ "rules": 26,
  "needs": 1,
  "shared": {
-  "path": "rivers/shared-4b978d429ccc.json",
-  "sha256": "4b978d429ccc3282910ef3356dd97992fc33a249b86da6eb9588b5754eb3984b"
+  "path": "rivers/shared-5b6457b2599f.json",
+  "sha256": "5b6457b2599f49f076d15faab9ab24e40d10e38ad4e7a0dfd46d3e65dadef35d"
  },
  "systems": [
   {
@@ -724,6 +724,21 @@
    "data": {
     "path": "rivers/illinois-23091e2961c7.json",
     "sha256": "23091e2961c7b30aeee2931eb5ad8414233a619658eba3d3b8a150aa57bcfa6e"
+   }
+  },
+  {
+   "id": "harriet",
+   "rivers": {
+    "harriet": "Lake Harriet"
+   },
+   "needs": 6,
+   "data": {
+    "path": "rivers/harriet-8981a9c1e619.json",
+    "sha256": "8981a9c1e61992f0490ae6c97ca8200d6e2b9c388e8309e290e4c8aaa29ba5b2"
+   },
+   "land": {
+    "path": "rivers/harriet-land-20c62c59f7ba.json",
+    "sha256": "20c62c59f7ba4898c03d1cfb3c579cdb270546bd6281fb47f4f32e3511b02fbf"
    }
   }
  ]
