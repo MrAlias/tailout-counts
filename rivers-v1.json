@@ -1,11 +1,11 @@
 {
  "format": 1,
- "revision": 35,
- "rules": 24,
+ "revision": 36,
+ "rules": 25,
  "needs": 1,
  "shared": {
-  "path": "rivers/shared-7ad0ca733214.json",
-  "sha256": "7ad0ca733214337a8c121f1b0d9466719041189990637cfd42f07d4524d87c6b"
+  "path": "rivers/shared-4b978d429ccc.json",
+  "sha256": "4b978d429ccc3282910ef3356dd97992fc33a249b86da6eb9588b5754eb3984b"
  },
  "systems": [
   {
@@ -16,8 +16,8 @@
    },
    "needs": 1,
    "data": {
-    "path": "rivers/clackamas-cdc9833fdbcf.json",
-    "sha256": "cdc9833fdbcf3feb6e136532bb91e293ae38d381b3b10be812c1692a8e782f47"
+    "path": "rivers/clackamas-ffc86609edf1.json",
+    "sha256": "ffc86609edf14127bb6a6746127bb18553ff5306aeebcb90780f14628a112ddd"
    },
    "land": {
     "path": "rivers/clackamas-land-1a5afbeddb49.json",
@@ -46,8 +46,8 @@
    },
    "needs": 1,
    "data": {
-    "path": "rivers/sandy-92f3cbc4c347.json",
-    "sha256": "92f3cbc4c3472120395364875e7f0860b364eccc62f5feb6eb5e0d8d3bde46a7"
+    "path": "rivers/sandy-ed06ba4c55dd.json",
+    "sha256": "ed06ba4c55dd1d3fafcfb0f4154a60983bae313e4d909aa488df2d0b460062a3"
    },
    "land": {
     "path": "rivers/sandy-land-71ba90bce0cd.json",
@@ -171,8 +171,8 @@
    },
    "needs": 1,
    "data": {
-    "path": "rivers/mckenzie-85048621184d.json",
-    "sha256": "85048621184d20c89e0a66e70f0100b40756371f52036779805364e88b5b2eec"
+    "path": "rivers/mckenzie-cf7b3e75fc4a.json",
+    "sha256": "cf7b3e75fc4a20945bca13dde2f13e31da44a862a00a9db3a0bdca903591d5ca"
    },
    "land": {
     "path": "rivers/mckenzie-land-77bf2e162996.json",
@@ -410,10 +410,6 @@
    "data": {
     "path": "rivers/lowerrogue-2d8243008d3f.json",
     "sha256": "2d8243008d3ff5b69656264d95991fe0ee9a5cfdffb6fc1977c13c3116f3f322"
-   },
-   "land": {
-    "path": "rivers/lowerrogue-land-51fba5f1cb29.json",
-    "sha256": "51fba5f1cb292a8c986ee590063c77a684869d939ec3ad3d308be28ae53b50c9"
    }
   },
   {
@@ -655,6 +651,79 @@
    "land": {
     "path": "rivers/chetco-land-c72f7920cfd1.json",
     "sha256": "c72f7920cfd1832126b5322bdcbe86606561f6ead757245e9f9c88282776b362"
+   }
+  },
+  {
+   "id": "tenmile",
+   "rivers": {
+    "tenmile": "Tenmile Creek"
+   },
+   "needs": 3,
+   "data": {
+    "path": "rivers/tenmile-cd8ea2f31c41.json",
+    "sha256": "cd8ea2f31c41a10245d3b53ced51e09fe7faf6d68f3acb8d72cf3b49cf011940"
+   },
+   "land": {
+    "path": "rivers/tenmile-land-6058c8bededc.json",
+    "sha256": "6058c8bededcf21505f8b508bba9eec8e87f9489433ce3249fdc2dc320c4d4c5"
+   }
+  },
+  {
+   "id": "sixes",
+   "rivers": {
+    "sixes": "Sixes River",
+    "elk": "Elk River"
+   },
+   "needs": 3,
+   "data": {
+    "path": "rivers/sixes-f7e1e9fbdd24.json",
+    "sha256": "f7e1e9fbdd24ecd7907bb13c374a227ceb2f4ac9edef6ef9f57841242f91dbd2"
+   },
+   "land": {
+    "path": "rivers/sixes-land-39696e6c2148.json",
+    "sha256": "39696e6c214878b33b8d490880a276137344e33ddbeb342f6f7eb8452587ae1b"
+   }
+  },
+  {
+   "id": "pistol",
+   "rivers": {
+    "pistol": "Pistol River",
+    "winchuck": "Winchuck River"
+   },
+   "needs": 3,
+   "data": {
+    "path": "rivers/pistol-409faafda610.json",
+    "sha256": "409faafda6102194cb9ee52dca95064ebf3917f1d18be4d89753c5b5b32b4346"
+   },
+   "land": {
+    "path": "rivers/pistol-land-5cf290dd9587.json",
+    "sha256": "5cf290dd95872bc5244d2277697eaa1d44acc2b67c8200134264cfaed9d8d58c"
+   }
+  },
+  {
+   "id": "applegate",
+   "rivers": {
+    "applegate": "Applegate River"
+   },
+   "needs": 1,
+   "data": {
+    "path": "rivers/applegate-9665c5ff48b7.json",
+    "sha256": "9665c5ff48b7cd31cd52fc31da2a02073f1be1af9c7727b87fc7c757d5eed257"
+   },
+   "land": {
+    "path": "rivers/applegate-land-acd3744b9c8f.json",
+    "sha256": "acd3744b9c8fd36103f10836c65810fde1751dff596df171fd8aaa3a656b1d84"
+   }
+  },
+  {
+   "id": "illinois",
+   "rivers": {
+    "illinois": "Illinois River"
+   },
+   "needs": 1,
+   "data": {
+    "path": "rivers/illinois-23091e2961c7.json",
+    "sha256": "23091e2961c7b30aeee2931eb5ad8414233a619658eba3d3b8a150aa57bcfa6e"
    }
   }
  ]

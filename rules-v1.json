@@ -1,6 +1,6 @@
 {
  "format": 1,
- "revision": 24,
+ "revision": 25,
  "checked": "2027-01-01",
  "books": [
   {
@@ -5498,6 +5498,873 @@
       }
      }
     },
+    "tm1": {
+     "name": "Tenmile Creek, mouth to Hilltop Drive in Lakeside",
+     "zone": "Southwest",
+     "note": "Creeks that run in and are not named in the book are closed for salmon and steelhead. They are open for trout May 22 to October 31, and above tidewater only artificial flies and lures are allowed in them until August 31. Eel Creek has its own rule: open for hatchery steelhead January 1 to April 30.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead only. Release wild steelhead. 2 adult salmon and steelhead a day combined, or 3 from December 1 to April 30 if at least one is a hatchery steelhead. You need a Combined Angling Tag. In tidewater bait is allowed. Above it, artificial flies and lures only from May 22 to August 31."
+      },
+      "chinook": {
+       "seasons": [],
+       "text": "Closed all year for Chinook."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery coho only, and only while steelhead are open here. Release wild coho. 2 adult salmon and steelhead a day combined, or 3 from December 1 to April 30 if at least one is a hatchery steelhead. You need a Combined Angling Tag. In tidewater bait is allowed. Above it, artificial flies and lures only from May 22 to August 31. The wild coho season at Tenmile Lakes, October 1 to December 31, starts above the Hilltop bridge and does not reach this creek."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "2 trout a day, each at least 8 inches long, and only 1 over 20 inches. A rainbow over 16 inches counts as a steelhead. In tidewater bait is allowed. Above it, artificial flies and lures only until August 31."
+      }
+     }
+    },
+    "er1": {
+     "name": "Elk River, mouth to Bald Mountain Creek",
+     "zone": "Southwest",
+     "note": "Creeks that run in and are not named in the book are closed for salmon and steelhead. They are open for trout May 22 to October 31, and above tidewater only artificial flies and lures are allowed in them until August 31. Above Bald Mountain Creek, where this map ends, salmon and steelhead are closed.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ],
+        [
+         "12-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead. You may also keep 1 wild steelhead a day, 3 from December 1 to April 30, with a Rogue-South Coast Wild Steelhead Harvest Tag. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag and a Rogue-South Coast Steelhead Validation. Bait allowed.",
+       "periods": [
+        [
+         "01-01",
+         "03-31",
+         "Hatchery steelhead, and 1 wild steelhead a day, 3 a season. You need a Rogue-South Coast Steelhead Validation, and a wild steelhead harvest tag to keep a wild one."
+        ],
+        [
+         "12-01",
+         "12-31",
+         "Hatchery steelhead, and 1 wild steelhead a day, 3 a season. You need a Rogue-South Coast Steelhead Validation, and a wild steelhead harvest tag to keep a wild one."
+        ]
+       ]
+      },
+      "chinook": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ],
+        [
+         "07-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery Chinook only, January 1 to March 31 and July 1 to December 31. Release wild Chinook. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. In tidewater bait is allowed. Above it, artificial flies and lures only until August 31."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ],
+        [
+         "07-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery coho only, and only while Chinook or steelhead are open here. Release wild coho. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. In tidewater bait is allowed. Above it, artificial flies and lures only until August 31."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "2 trout a day, each at least 8 inches long, and only 1 over 20 inches. A rainbow over 16 inches counts as a steelhead. In tidewater bait is allowed. Above it, artificial flies and lures only until August 31."
+      }
+     }
+    },
+    "sx1": {
+     "name": "Sixes River, mouth to the Hughes House boat ramp",
+     "zone": "Southwest",
+     "note": "Creeks that run in and are not named in the book are closed for salmon and steelhead. They are open for trout May 22 to October 31, and above tidewater only artificial flies and lures are allowed in them until August 31.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ],
+        [
+         "12-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead. You may also keep 1 wild steelhead a day, 3 from December 1 to April 30, with a Rogue-South Coast Wild Steelhead Harvest Tag. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag and a Rogue-South Coast Steelhead Validation. Bait allowed.",
+       "periods": [
+        [
+         "01-01",
+         "03-31",
+         "Hatchery steelhead, and 1 wild steelhead a day, 3 a season. You need a Rogue-South Coast Steelhead Validation, and a wild steelhead harvest tag to keep a wild one."
+        ],
+        [
+         "12-01",
+         "12-31",
+         "Hatchery steelhead, and 1 wild steelhead a day, 3 a season. You need a Rogue-South Coast Steelhead Validation, and a wild steelhead harvest tag to keep a wild one."
+        ]
+       ]
+      },
+      "chinook": {
+       "seasons": [
+        [
+         "05-22",
+         "12-31"
+        ]
+       ],
+       "text": "May 22 to December 31. ODFW sets how many wild Chinook you may keep each year. In 2026 that was 1 a day and 10 in all from July 1 to December 31. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. In tidewater bait is allowed. Above it, artificial flies and lures only from May 22 to August 31.",
+       "uncertain": "ODFW sets the limit for wild Chinook each year, so check its updates before you keep one."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ],
+        [
+         "05-22",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery coho only, and only while Chinook or steelhead are open here. Release wild coho. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. In tidewater bait is allowed. Above it, artificial flies and lures only from May 22 to August 31."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "2 trout a day, each at least 8 inches long, and only 1 over 20 inches. A rainbow over 16 inches counts as a steelhead. In tidewater bait is allowed. Above it, artificial flies and lures only until August 31."
+      }
+     }
+    },
+    "sx2": {
+     "name": "Sixes River, Hughes House boat ramp to Crystal Creek",
+     "zone": "Southwest",
+     "note": "Creeks that run in and are not named in the book are closed for salmon and steelhead. They are open for trout May 22 to October 31, and above tidewater only artificial flies and lures are allowed in them until August 31. All fishing is closed here from October 1 to November 3.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ],
+        [
+         "12-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead. You may also keep 1 wild steelhead a day, 3 from December 1 to April 30, with a Rogue-South Coast Wild Steelhead Harvest Tag. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag and a Rogue-South Coast Steelhead Validation. Bait allowed.",
+       "periods": [
+        [
+         "01-01",
+         "03-31",
+         "Hatchery steelhead, and 1 wild steelhead a day, 3 a season. You need a Rogue-South Coast Steelhead Validation, and a wild steelhead harvest tag to keep a wild one."
+        ],
+        [
+         "12-01",
+         "12-31",
+         "Hatchery steelhead, and 1 wild steelhead a day, 3 a season. You need a Rogue-South Coast Steelhead Validation, and a wild steelhead harvest tag to keep a wild one."
+        ]
+       ]
+      },
+      "chinook": {
+       "seasons": [
+        [
+         "05-22",
+         "12-31"
+        ]
+       ],
+       "text": "May 22 to December 31. ODFW sets how many wild Chinook you may keep each year. In 2026 that was 1 a day and 10 in all from July 1 to December 31. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. In tidewater bait is allowed. Above it, artificial flies and lures only from May 22 to August 31.",
+       "uncertain": "ODFW sets the limit for wild Chinook each year, so check its updates before you keep one."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ],
+        [
+         "05-22",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery coho only, and only while Chinook or steelhead are open here. Release wild coho. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. In tidewater bait is allowed. Above it, artificial flies and lures only from May 22 to August 31."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "2 trout a day, each at least 8 inches long, and only 1 over 20 inches. A rainbow over 16 inches counts as a steelhead. In tidewater bait is allowed. Above it, artificial flies and lures only until August 31."
+      }
+     }
+    },
+    "sx3": {
+     "name": "Sixes River, Crystal Creek to Edson Creek",
+     "zone": "Southwest",
+     "note": "Creeks that run in and are not named in the book are closed for salmon and steelhead. They are open for trout May 22 to October 31, and above tidewater only artificial flies and lures are allowed in them until August 31.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ],
+        [
+         "12-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead. You may also keep 1 wild steelhead a day, 3 from December 1 to April 30, with a Rogue-South Coast Wild Steelhead Harvest Tag. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag and a Rogue-South Coast Steelhead Validation. Bait allowed.",
+       "periods": [
+        [
+         "01-01",
+         "03-31",
+         "Hatchery steelhead, and 1 wild steelhead a day, 3 a season. You need a Rogue-South Coast Steelhead Validation, and a wild steelhead harvest tag to keep a wild one."
+        ],
+        [
+         "12-01",
+         "12-31",
+         "Hatchery steelhead, and 1 wild steelhead a day, 3 a season. You need a Rogue-South Coast Steelhead Validation, and a wild steelhead harvest tag to keep a wild one."
+        ]
+       ]
+      },
+      "chinook": {
+       "seasons": [
+        [
+         "05-22",
+         "12-31"
+        ]
+       ],
+       "text": "May 22 to December 31. ODFW sets how many wild Chinook you may keep each year. In 2026 that was 1 a day and 10 in all from July 1 to December 31. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. In tidewater bait is allowed. Above it, artificial flies and lures only from May 22 to August 31.",
+       "uncertain": "ODFW sets the limit for wild Chinook each year, so check its updates before you keep one."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ],
+        [
+         "05-22",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery coho only, and only while Chinook or steelhead are open here. Release wild coho. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. In tidewater bait is allowed. Above it, artificial flies and lures only from May 22 to August 31."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "2 trout a day, each at least 8 inches long, and only 1 over 20 inches. A rainbow over 16 inches counts as a steelhead. In tidewater bait is allowed. Above it, artificial flies and lures only until August 31."
+      }
+     }
+    },
+    "sx4": {
+     "name": "Sixes River, Edson Creek to the South Fork",
+     "zone": "Southwest",
+     "note": "Creeks that run in and are not named in the book are closed for salmon and steelhead. They are open for trout May 22 to October 31, and above tidewater only artificial flies and lures are allowed in them until August 31. All fishing is closed here from October 1 to December 31. Above the South Fork, where this map ends, salmon and steelhead are closed.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ]
+       ],
+       "text": "Hatchery steelhead. You may also keep 1 wild steelhead a day, 3 from December 1 to April 30, with a Rogue-South Coast Wild Steelhead Harvest Tag. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag and a Rogue-South Coast Steelhead Validation. Bait allowed.",
+       "periods": [
+        [
+         "01-01",
+         "03-31",
+         "Hatchery steelhead, and 1 wild steelhead a day, 3 a season. You need a Rogue-South Coast Steelhead Validation, and a wild steelhead harvest tag to keep a wild one."
+        ]
+       ]
+      },
+      "chinook": {
+       "seasons": [],
+       "text": "Closed all year for Chinook."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ]
+       ],
+       "text": "Hatchery coho only, and only while steelhead are open here. Release wild coho. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. Bait allowed."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "09-30"
+        ]
+       ],
+       "text": "2 trout a day, each at least 8 inches long, and only 1 over 20 inches. A rainbow over 16 inches counts as a steelhead. Artificial flies and lures only until August 31."
+      }
+     }
+    },
+    "ps1": {
+     "name": "Pistol River, mouth to Deep Creek",
+     "zone": "Southwest",
+     "note": "Creeks that run in and are not named in the book are closed for salmon and steelhead. They are open for trout May 22 to October 31, and above tidewater only artificial flies and lures are allowed in them until August 31.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ],
+        [
+         "12-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead. You may also keep 1 wild steelhead a day, 3 from December 1 to April 30, with a Rogue-South Coast Wild Steelhead Harvest Tag. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag and a Rogue-South Coast Steelhead Validation. Bait allowed.",
+       "periods": [
+        [
+         "01-01",
+         "03-31",
+         "Hatchery steelhead, and 1 wild steelhead a day, 3 a season. You need a Rogue-South Coast Steelhead Validation, and a wild steelhead harvest tag to keep a wild one."
+        ],
+        [
+         "12-01",
+         "12-31",
+         "Hatchery steelhead, and 1 wild steelhead a day, 3 a season. You need a Rogue-South Coast Steelhead Validation, and a wild steelhead harvest tag to keep a wild one."
+        ]
+       ]
+      },
+      "chinook": {
+       "seasons": [
+        [
+         "05-22",
+         "12-31"
+        ]
+       ],
+       "text": "May 22 to December 31. ODFW sets how many wild Chinook you may keep each year. In 2026 that was 1 a day and 5 in all from September 1 to December 31. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. In tidewater bait is allowed. Above it, artificial flies and lures only from May 22 to August 31.",
+       "uncertain": "ODFW sets the limit for wild Chinook each year, so check its updates before you keep one."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ],
+        [
+         "05-22",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery coho only, and only while Chinook or steelhead are open here. Release wild coho. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. In tidewater bait is allowed. Above it, artificial flies and lures only from May 22 to August 31."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "2 trout a day, each at least 8 inches long, and only 1 over 20 inches. A rainbow over 16 inches counts as a steelhead. In tidewater bait is allowed. Above it, artificial flies and lures only until August 31."
+      }
+     }
+    },
+    "ps2": {
+     "name": "Pistol River, Deep Creek to the East Fork",
+     "zone": "Southwest",
+     "note": "Creeks that run in and are not named in the book are closed for salmon and steelhead. They are open for trout May 22 to October 31, and above tidewater only artificial flies and lures are allowed in them until August 31. The river stays open for steelhead above this map.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ],
+        [
+         "12-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead. You may also keep 1 wild steelhead a day, 3 from December 1 to April 30, with a Rogue-South Coast Wild Steelhead Harvest Tag. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag and a Rogue-South Coast Steelhead Validation. Bait allowed.",
+       "periods": [
+        [
+         "01-01",
+         "03-31",
+         "Hatchery steelhead, and 1 wild steelhead a day, 3 a season. You need a Rogue-South Coast Steelhead Validation, and a wild steelhead harvest tag to keep a wild one."
+        ],
+        [
+         "12-01",
+         "12-31",
+         "Hatchery steelhead, and 1 wild steelhead a day, 3 a season. You need a Rogue-South Coast Steelhead Validation, and a wild steelhead harvest tag to keep a wild one."
+        ]
+       ]
+      },
+      "chinook": {
+       "seasons": [],
+       "text": "Closed all year for Chinook."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ],
+        [
+         "12-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery coho only, and only while steelhead are open here. Release wild coho. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. Bait allowed."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "2 trout a day, each at least 8 inches long, and only 1 over 20 inches. A rainbow over 16 inches counts as a steelhead. Artificial flies and lures only until August 31."
+      }
+     }
+    },
+    "wk1": {
+     "name": "Winchuck River, mouth to the forks",
+     "zone": "Southwest",
+     "note": "No fishing from a boat or any floating device. Get out and stand to fish. The same rules hold for about a mile and a half more, up the East Fork to Wheeler Creek. Creeks that run in and are not named in the book are closed for salmon and steelhead. They are open for trout May 22 to October 31, and above tidewater only artificial flies and lures are allowed in them until August 31.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ],
+        [
+         "12-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead. You may also keep 1 wild steelhead a day, 3 from December 1 to April 30, with a Rogue-South Coast Wild Steelhead Harvest Tag. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag and a Rogue-South Coast Steelhead Validation. Bait allowed.",
+       "periods": [
+        [
+         "01-01",
+         "03-31",
+         "Hatchery steelhead, and 1 wild steelhead a day, 3 a season. You need a Rogue-South Coast Steelhead Validation, and a wild steelhead harvest tag to keep a wild one."
+        ],
+        [
+         "12-01",
+         "12-31",
+         "Hatchery steelhead, and 1 wild steelhead a day, 3 a season. You need a Rogue-South Coast Steelhead Validation, and a wild steelhead harvest tag to keep a wild one."
+        ]
+       ]
+      },
+      "chinook": {
+       "seasons": [
+        [
+         "05-22",
+         "12-31"
+        ]
+       ],
+       "text": "May 22 to December 31. ODFW sets how many wild Chinook you may keep each year. In 2026 that was 1 a day and 5 in all from September 1 to December 31. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. In tidewater bait is allowed. Above it, artificial flies and lures only from May 22 to August 31. A stricter gear limit holds from September 1 to November 13, shown as a warning on those dates.",
+       "uncertain": "ODFW sets the limit for wild Chinook each year, so check its updates before you keep one. In the fall of 2026 it also kept the stricter gear limit past November 3."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ],
+        [
+         "05-22",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery coho only, and only while Chinook or steelhead are open here. Release wild coho. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. In tidewater bait is allowed. Above it, artificial flies and lures only from May 22 to August 31. A stricter gear limit holds from September 1 to November 13, shown as a warning on those dates."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "2 trout a day, each at least 8 inches long, and only 1 over 20 inches. A rainbow over 16 inches counts as a steelhead. In tidewater bait is allowed. Above it, artificial flies and lures only until August 31. A stricter gear limit holds from September 1 to November 13, shown as a warning on those dates."
+      }
+     }
+    },
+    "ag1": {
+     "name": "Applegate River, mouth to 1,500 ft below Applegate Dam",
+     "zone": "Southwest",
+     "note": "No fishing from a boat or any floating device. Get out and stand to fish. All creeks that run in are closed to all fishing, except Glade Creek.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ]
+       ],
+       "text": "Hatchery steelhead only. Release wild steelhead. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag and a Rogue-South Coast Steelhead Validation. Bait allowed."
+      },
+      "chinook": {
+       "seasons": [],
+       "text": "Closed all year for Chinook."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ]
+       ],
+       "text": "Hatchery coho only, and only while steelhead are open here. Release wild coho. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. Bait allowed."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ],
+        [
+         "05-22",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery trout only, 2 a day, each at least 8 inches long, and only 1 over 20 inches. Release wild rainbow and cutthroat trout. A rainbow over 16 inches counts as a steelhead. Bait allowed."
+      }
+     }
+    },
+    "ag2": {
+     "name": "Applegate River, the last 1,500 ft below Applegate Dam",
+     "zone": "Southwest",
+     "note": "Closed all year to all fishing, up to the dam.",
+     "species": {
+      "steelhead": {
+       "seasons": [],
+       "text": "Closed all year to all fishing."
+      },
+      "chinook": {
+       "seasons": [],
+       "text": "Closed all year to all fishing."
+      },
+      "coho": {
+       "seasons": [],
+       "text": "Closed all year to all fishing."
+      },
+      "trout": {
+       "seasons": [],
+       "text": "Closed all year to all fishing."
+      }
+     }
+    },
+    "ir1": {
+     "name": "Illinois River, mouth to Klondike Creek",
+     "zone": "Southwest",
+     "note": "All creeks that run in are closed to all fishing.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ],
+        [
+         "05-22",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead. Release wild steelhead. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag, and from December 1 to April 30 also a Rogue-South Coast Steelhead Validation. Artificial flies and lures only."
+      },
+      "chinook": {
+       "seasons": [],
+       "text": "Closed all year for Chinook."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ],
+        [
+         "05-22",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery coho only, and only while steelhead are open here. Release wild coho. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. Artificial flies and lures only."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ],
+        [
+         "05-22",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery trout only, 5 a day, each at least 8 inches long, and only 1 over 20 inches. Release wild rainbow and cutthroat trout. A rainbow over 16 inches counts as a steelhead. Artificial flies and lures only."
+      }
+     }
+    },
+    "ir2": {
+     "name": "Illinois River, Klondike Creek to Fall Creek",
+     "zone": "Southwest",
+     "note": "All creeks that run in are closed to all fishing.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ],
+        [
+         "05-22",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead. From December 1 to March 31 you may also keep 1 wild steelhead over 24 inches a day, 3 from December 1 to April 30, with a Rogue-South Coast Wild Steelhead Harvest Tag. Release all other wild steelhead. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag, and from December 1 to April 30 also a Rogue-South Coast Steelhead Validation. Artificial flies and lures only.",
+       "periods": [
+        [
+         "01-01",
+         "03-31",
+         "Hatchery steelhead, and 1 wild steelhead over 24 inches a day, 3 a season. You need a Rogue-South Coast Steelhead Validation, and a wild steelhead harvest tag to keep a wild one."
+        ],
+        [
+         "05-22",
+         "11-30",
+         "Hatchery steelhead only. Release wild steelhead."
+        ],
+        [
+         "12-01",
+         "12-31",
+         "Hatchery steelhead, and 1 wild steelhead over 24 inches a day, 3 a season. You need a Rogue-South Coast Steelhead Validation, and a wild steelhead harvest tag to keep a wild one."
+        ]
+       ]
+      },
+      "chinook": {
+       "seasons": [],
+       "text": "Closed all year for Chinook."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ],
+        [
+         "05-22",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery coho only, and only while steelhead are open here. Release wild coho. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. Artificial flies and lures only."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ],
+        [
+         "05-22",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery trout only, 5 a day, each at least 8 inches long, and only 1 over 20 inches. Release wild rainbow and cutthroat trout. A rainbow over 16 inches counts as a steelhead. Artificial flies and lures only."
+      }
+     }
+    },
+    "ir3": {
+     "name": "Illinois River, Fall Creek to 400 ft above Illinois Falls",
+     "zone": "Southwest",
+     "note": "Closed all year to all fishing.",
+     "species": {
+      "steelhead": {
+       "seasons": [],
+       "text": "Closed all year to all fishing."
+      },
+      "chinook": {
+       "seasons": [],
+       "text": "Closed all year to all fishing."
+      },
+      "coho": {
+       "seasons": [],
+       "text": "Closed all year to all fishing."
+      },
+      "trout": {
+       "seasons": [],
+       "text": "Closed all year to all fishing."
+      }
+     }
+    },
+    "ir4": {
+     "name": "Illinois River, above Illinois Falls to Eight Dollar Bridge",
+     "zone": "Southwest",
+     "note": "All creeks that run in are closed to all fishing.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ],
+        [
+         "05-22",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead. From December 1 to March 31 you may also keep 1 wild steelhead over 24 inches a day, 3 from December 1 to April 30, with a Rogue-South Coast Wild Steelhead Harvest Tag. Release all other wild steelhead. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag, and from December 1 to April 30 also a Rogue-South Coast Steelhead Validation. Artificial flies and lures only.",
+       "periods": [
+        [
+         "01-01",
+         "03-31",
+         "Hatchery steelhead, and 1 wild steelhead over 24 inches a day, 3 a season. You need a Rogue-South Coast Steelhead Validation, and a wild steelhead harvest tag to keep a wild one."
+        ],
+        [
+         "05-22",
+         "11-30",
+         "Hatchery steelhead only. Release wild steelhead."
+        ],
+        [
+         "12-01",
+         "12-31",
+         "Hatchery steelhead, and 1 wild steelhead over 24 inches a day, 3 a season. You need a Rogue-South Coast Steelhead Validation, and a wild steelhead harvest tag to keep a wild one."
+        ]
+       ]
+      },
+      "chinook": {
+       "seasons": [],
+       "text": "Closed all year for Chinook."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ],
+        [
+         "05-22",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery coho only, and only while steelhead are open here. Release wild coho. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. Artificial flies and lures only."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ],
+        [
+         "05-22",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery trout only, 5 a day, each at least 8 inches long, and only 1 over 20 inches. Release wild rainbow and cutthroat trout. A rainbow over 16 inches counts as a steelhead. Artificial flies and lures only."
+      }
+     }
+    },
+    "ir5": {
+     "name": "Illinois River, Eight Dollar Bridge to the East and West forks",
+     "zone": "Southwest",
+     "note": "All creeks that run in are closed to all fishing. All fishing is closed here from October 1 to November 30. Above the forks, where this map ends, all fishing is closed all year.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ],
+        [
+         "05-22",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead. From December 1 to March 31 you may also keep 1 wild steelhead over 24 inches a day, 3 from December 1 to April 30, with a Rogue-South Coast Wild Steelhead Harvest Tag. Release all other wild steelhead. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag, and from December 1 to April 30 also a Rogue-South Coast Steelhead Validation. Artificial flies and lures only.",
+       "periods": [
+        [
+         "01-01",
+         "03-31",
+         "Hatchery steelhead, and 1 wild steelhead over 24 inches a day, 3 a season. You need a Rogue-South Coast Steelhead Validation, and a wild steelhead harvest tag to keep a wild one."
+        ],
+        [
+         "05-22",
+         "11-30",
+         "Hatchery steelhead only. Release wild steelhead."
+        ],
+        [
+         "12-01",
+         "12-31",
+         "Hatchery steelhead, and 1 wild steelhead over 24 inches a day, 3 a season. You need a Rogue-South Coast Steelhead Validation, and a wild steelhead harvest tag to keep a wild one."
+        ]
+       ]
+      },
+      "chinook": {
+       "seasons": [],
+       "text": "Closed all year for Chinook."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ],
+        [
+         "05-22",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery coho only, and only while steelhead are open here. Release wild coho. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. Artificial flies and lures only."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ],
+        [
+         "05-22",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery trout only, 5 a day, each at least 8 inches long, and only 1 over 20 inches. Release wild rainbow and cutthroat trout. A rainbow over 16 inches counts as a steelhead. Artificial flies and lures only."
+      }
+     }
+    },
     "c1": {
      "name": "Clackamas River, mouth to River Mill Dam",
      "zone": "Willamette",
@@ -8149,6 +9016,148 @@
      ]
     },
     {
+     "section": "er1",
+     "name": "Elk River Hatchery fish ladder",
+     "closed": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "species": [
+      "steelhead",
+      "chinook",
+      "coho",
+      "trout"
+     ],
+     "approxRiverMiles": [
+      14.5,
+      14.7
+     ]
+    },
+    {
+     "section": "sx2",
+     "name": "Hughes House boat ramp to Crystal Creek",
+     "closed": [
+      [
+       "10-01",
+       "11-03"
+      ]
+     ],
+     "species": [
+      "steelhead",
+      "chinook",
+      "coho",
+      "trout"
+     ],
+     "whole": true,
+     "approxRiverMiles": [
+      0.8,
+      5
+     ]
+    },
+    {
+     "section": "sx4",
+     "name": "Edson Creek to the South Fork",
+     "closed": [
+      [
+       "10-01",
+       "12-31"
+      ]
+     ],
+     "species": [
+      "steelhead",
+      "chinook",
+      "coho",
+      "trout"
+     ],
+     "approxRiverMiles": [
+      10.4,
+      19
+     ]
+    },
+    {
+     "section": "ag1",
+     "name": "Murphy Dam",
+     "closed": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "species": [
+      "steelhead",
+      "chinook",
+      "coho",
+      "trout"
+     ],
+     "approxRiverMiles": [
+      13.1,
+      13.3
+     ]
+    },
+    {
+     "section": "ag2",
+     "name": "Below Applegate Dam",
+     "closed": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "species": [
+      "steelhead",
+      "chinook",
+      "coho",
+      "trout"
+     ],
+     "approxRiverMiles": [
+      47.1,
+      47.4
+     ]
+    },
+    {
+     "section": "ir3",
+     "name": "Fall Creek to 400 ft above Illinois Falls",
+     "closed": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "species": [
+      "steelhead",
+      "chinook",
+      "coho",
+      "trout"
+     ],
+     "whole": true,
+     "approxRiverMiles": [
+      39.2,
+      39.6
+     ]
+    },
+    {
+     "section": "ir5",
+     "name": "Eight Dollar Bridge to the forks",
+     "closed": [
+      [
+       "10-01",
+       "11-30"
+      ]
+     ],
+     "species": [
+      "steelhead",
+      "chinook",
+      "coho",
+      "trout"
+     ],
+     "approxRiverMiles": [
+      48.2,
+      56.1
+     ]
+    },
+    {
      "section": "c2",
      "name": "Faraday Powerhouse",
      "closed": [
@@ -9969,6 +10978,201 @@
      "approxRiverMiles": [
       2,
       4.3
+     ]
+    },
+    {
+     "section": "wk1",
+     "short": "Fly or bobber fishing only, and flies need an indicator",
+     "text": "Only fly fishing or bobber fishing is allowed, from September 1 to November 13, from the mouth up. A fly must be fished under a strike indicator, so you may not swing one. For bobber fishing, use one single-point hook, a leader no longer than 36 inches, any weight within 36 inches of the hook, and a bobber that holds it all off the bottom.",
+     "dates": [
+      [
+       "09-01",
+       "11-13"
+      ]
+     ],
+     "approxRiverMiles": [
+      0,
+      10.22
+     ]
+    },
+    {
+     "section": "wk1",
+     "short": "No fishing from a boat",
+     "text": "You may not fish from a boat or any other floating device on the Winchuck. Get out and stand to fish.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      0,
+      10.22
+     ]
+    },
+    {
+     "section": "ag1",
+     "short": "No fishing from a boat",
+     "text": "You may not fish from a boat or any other floating device on the Applegate. Get out and stand to fish.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      0,
+      47.1
+     ]
+    },
+    {
+     "section": "ir2",
+     "short": "Wild whitewater, for expert crews only",
+     "text": "From Miami Bar down to Oak Flat the river runs about 30 miles through a roadless canyon rated class IV, with the class V Green Wall. Do not float it to fish. You need a free permit, all year.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      24.8,
+      34.2
+     ]
+    },
+    {
+     "section": "ir1",
+     "short": "Wild whitewater, for expert crews only",
+     "text": "From Miami Bar down to Oak Flat the river runs about 30 miles through a roadless canyon rated class IV, with the class V Green Wall. Do not float it to fish. You need a free permit, all year.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      3.6,
+      24.8
+     ]
+    },
+    {
+     "section": "ir2",
+     "short": "Trail bridge at Illinois Falls closed",
+     "text": "The Forest Service closed the trail bridge near Illinois Falls in 2023 and has renewed the order each year. The last one ran to December 31, 2026. Do not plan to cross there unless a sign says it is open.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      38.6,
+      39.2
+     ]
+    },
+    {
+     "section": "ir3",
+     "short": "Trail bridge at Illinois Falls closed",
+     "text": "The Forest Service closed the trail bridge near Illinois Falls in 2023 and has renewed the order each year. The last one ran to December 31, 2026. Do not plan to cross there unless a sign says it is open.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      39.2,
+      39.6
+     ]
+    },
+    {
+     "section": "ir4",
+     "short": "Trail bridge at Illinois Falls closed",
+     "text": "The Forest Service closed the trail bridge near Illinois Falls in 2023 and has renewed the order each year. The last one ran to December 31, 2026. Do not plan to cross there unless a sign says it is open.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      39.6,
+      39.8
+     ]
+    },
+    {
+     "section": "ir2",
+     "short": "No alcohol, and parking limits, along the road in summer",
+     "text": "Nobody may have alcohol within a quarter mile of Illinois River Road from May 22 to September 30, 2026. In 2026 an order also banned parking inside the white lines of the road, and fires outside the Forest Service's rings, from June 1 to October 31. Read the signs.",
+     "dates": [
+      [
+       "05-22",
+       "10-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      38.6,
+      39.2
+     ]
+    },
+    {
+     "section": "ir4",
+     "short": "No alcohol, and parking limits, along the road in summer",
+     "text": "Nobody may have alcohol within a quarter mile of Illinois River Road from May 22 to September 30, 2026. In 2026 an order also banned parking inside the white lines of the road, and fires outside the Forest Service's rings, from June 1 to October 31. Read the signs.",
+     "dates": [
+      [
+       "05-22",
+       "10-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      39.6,
+      46.6
+     ]
+    },
+    {
+     "section": "tm1",
+     "short": "Nesting plovers, so stay off the dry sand",
+     "text": "From March 15 to September 15 the beach and both sand spits at the mouth of Tenmile Creek are closed to people above the wet sand, and so is the grass and brush within 400 ft, because snowy plovers nest there. Dogs, bikes, kites and drones are not allowed on any of the sand. Walk on wet, packed sand only. Fines go up to $5,000.",
+     "dates": [
+      [
+       "03-15",
+       "09-15"
+      ]
+     ],
+     "approxRiverMiles": [
+      0,
+      1
+     ]
+    },
+    {
+     "section": "ag1",
+     "short": "Closed water starts near here",
+     "text": "All fishing is closed from Applegate Dam down 1,500 ft to ODFW markers. Look for the markers, because the mile here is an estimate.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      46.8,
+      47.1
+     ]
+    },
+    {
+     "section": "ir4",
+     "short": "Dangerous falls downstream",
+     "text": "Illinois River Falls is rated class V. Boats must get out above it, and all fishing is closed from Fall Creek to 400 ft above it. Look for signs, because the mile here is an estimate.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      39.6,
+      40.1
      ]
     },
     {
@@ -15567,6 +16771,873 @@
       }
      }
     },
+    "tm1": {
+     "name": "Tenmile Creek, mouth to Hilltop Drive in Lakeside",
+     "zone": "Southwest",
+     "note": "Creeks that run in and are not named in the book are closed for salmon and steelhead. They are open for trout May 22 to October 31, and above tidewater only artificial flies and lures are allowed in them until August 31. Eel Creek has its own rule: open for hatchery steelhead January 1 to April 30.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead only. Release wild steelhead. 2 adult salmon and steelhead a day combined, or 3 from December 1 to April 30 if at least one is a hatchery steelhead. You need a Combined Angling Tag. In tidewater bait is allowed. Above it, artificial flies and lures only from May 22 to August 31."
+      },
+      "chinook": {
+       "seasons": [],
+       "text": "Closed all year for Chinook."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery coho only, and only while steelhead are open here. Release wild coho. 2 adult salmon and steelhead a day combined, or 3 from December 1 to April 30 if at least one is a hatchery steelhead. You need a Combined Angling Tag. In tidewater bait is allowed. Above it, artificial flies and lures only from May 22 to August 31. The wild coho season at Tenmile Lakes, October 1 to December 31, starts above the Hilltop bridge and does not reach this creek."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "2 trout a day, each at least 8 inches long, and only 1 over 20 inches. A rainbow over 16 inches counts as a steelhead. In tidewater bait is allowed. Above it, artificial flies and lures only until August 31."
+      }
+     }
+    },
+    "er1": {
+     "name": "Elk River, mouth to Bald Mountain Creek",
+     "zone": "Southwest",
+     "note": "Creeks that run in and are not named in the book are closed for salmon and steelhead. They are open for trout May 22 to October 31, and above tidewater only artificial flies and lures are allowed in them until August 31. Above Bald Mountain Creek, where this map ends, salmon and steelhead are closed.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ],
+        [
+         "12-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead. You may also keep 1 wild steelhead a day, 3 from December 1 to April 30, with a Rogue-South Coast Wild Steelhead Harvest Tag. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag and a Rogue-South Coast Steelhead Validation. Bait allowed.",
+       "periods": [
+        [
+         "01-01",
+         "03-31",
+         "Hatchery steelhead, and 1 wild steelhead a day, 3 a season. You need a Rogue-South Coast Steelhead Validation, and a wild steelhead harvest tag to keep a wild one."
+        ],
+        [
+         "12-01",
+         "12-31",
+         "Hatchery steelhead, and 1 wild steelhead a day, 3 a season. You need a Rogue-South Coast Steelhead Validation, and a wild steelhead harvest tag to keep a wild one."
+        ]
+       ]
+      },
+      "chinook": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ],
+        [
+         "07-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery Chinook only, January 1 to March 31 and July 1 to December 31. Release wild Chinook. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. In tidewater bait is allowed. Above it, artificial flies and lures only until August 31."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ],
+        [
+         "07-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery coho only, and only while Chinook or steelhead are open here. Release wild coho. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. In tidewater bait is allowed. Above it, artificial flies and lures only until August 31."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "2 trout a day, each at least 8 inches long, and only 1 over 20 inches. A rainbow over 16 inches counts as a steelhead. In tidewater bait is allowed. Above it, artificial flies and lures only until August 31."
+      }
+     }
+    },
+    "sx1": {
+     "name": "Sixes River, mouth to the Hughes House boat ramp",
+     "zone": "Southwest",
+     "note": "Creeks that run in and are not named in the book are closed for salmon and steelhead. They are open for trout May 22 to October 31, and above tidewater only artificial flies and lures are allowed in them until August 31.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ],
+        [
+         "12-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead. You may also keep 1 wild steelhead a day, 3 from December 1 to April 30, with a Rogue-South Coast Wild Steelhead Harvest Tag. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag and a Rogue-South Coast Steelhead Validation. Bait allowed.",
+       "periods": [
+        [
+         "01-01",
+         "03-31",
+         "Hatchery steelhead, and 1 wild steelhead a day, 3 a season. You need a Rogue-South Coast Steelhead Validation, and a wild steelhead harvest tag to keep a wild one."
+        ],
+        [
+         "12-01",
+         "12-31",
+         "Hatchery steelhead, and 1 wild steelhead a day, 3 a season. You need a Rogue-South Coast Steelhead Validation, and a wild steelhead harvest tag to keep a wild one."
+        ]
+       ]
+      },
+      "chinook": {
+       "seasons": [
+        [
+         "05-22",
+         "12-31"
+        ]
+       ],
+       "text": "May 22 to December 31. ODFW sets how many wild Chinook you may keep each year. In 2026 that was 1 a day and 10 in all from July 1 to December 31. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. In tidewater bait is allowed. Above it, artificial flies and lures only from May 22 to August 31.",
+       "uncertain": "ODFW sets the limit for wild Chinook each year, so check its updates before you keep one."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ],
+        [
+         "05-22",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery coho only, and only while Chinook or steelhead are open here. Release wild coho. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. In tidewater bait is allowed. Above it, artificial flies and lures only from May 22 to August 31."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "2 trout a day, each at least 8 inches long, and only 1 over 20 inches. A rainbow over 16 inches counts as a steelhead. In tidewater bait is allowed. Above it, artificial flies and lures only until August 31."
+      }
+     }
+    },
+    "sx2": {
+     "name": "Sixes River, Hughes House boat ramp to Crystal Creek",
+     "zone": "Southwest",
+     "note": "Creeks that run in and are not named in the book are closed for salmon and steelhead. They are open for trout May 22 to October 31, and above tidewater only artificial flies and lures are allowed in them until August 31. All fishing is closed here from October 1 to November 3.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ],
+        [
+         "12-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead. You may also keep 1 wild steelhead a day, 3 from December 1 to April 30, with a Rogue-South Coast Wild Steelhead Harvest Tag. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag and a Rogue-South Coast Steelhead Validation. Bait allowed.",
+       "periods": [
+        [
+         "01-01",
+         "03-31",
+         "Hatchery steelhead, and 1 wild steelhead a day, 3 a season. You need a Rogue-South Coast Steelhead Validation, and a wild steelhead harvest tag to keep a wild one."
+        ],
+        [
+         "12-01",
+         "12-31",
+         "Hatchery steelhead, and 1 wild steelhead a day, 3 a season. You need a Rogue-South Coast Steelhead Validation, and a wild steelhead harvest tag to keep a wild one."
+        ]
+       ]
+      },
+      "chinook": {
+       "seasons": [
+        [
+         "05-22",
+         "12-31"
+        ]
+       ],
+       "text": "May 22 to December 31. ODFW sets how many wild Chinook you may keep each year. In 2026 that was 1 a day and 10 in all from July 1 to December 31. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. In tidewater bait is allowed. Above it, artificial flies and lures only from May 22 to August 31.",
+       "uncertain": "ODFW sets the limit for wild Chinook each year, so check its updates before you keep one."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ],
+        [
+         "05-22",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery coho only, and only while Chinook or steelhead are open here. Release wild coho. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. In tidewater bait is allowed. Above it, artificial flies and lures only from May 22 to August 31."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "2 trout a day, each at least 8 inches long, and only 1 over 20 inches. A rainbow over 16 inches counts as a steelhead. In tidewater bait is allowed. Above it, artificial flies and lures only until August 31."
+      }
+     }
+    },
+    "sx3": {
+     "name": "Sixes River, Crystal Creek to Edson Creek",
+     "zone": "Southwest",
+     "note": "Creeks that run in and are not named in the book are closed for salmon and steelhead. They are open for trout May 22 to October 31, and above tidewater only artificial flies and lures are allowed in them until August 31.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ],
+        [
+         "12-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead. You may also keep 1 wild steelhead a day, 3 from December 1 to April 30, with a Rogue-South Coast Wild Steelhead Harvest Tag. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag and a Rogue-South Coast Steelhead Validation. Bait allowed.",
+       "periods": [
+        [
+         "01-01",
+         "03-31",
+         "Hatchery steelhead, and 1 wild steelhead a day, 3 a season. You need a Rogue-South Coast Steelhead Validation, and a wild steelhead harvest tag to keep a wild one."
+        ],
+        [
+         "12-01",
+         "12-31",
+         "Hatchery steelhead, and 1 wild steelhead a day, 3 a season. You need a Rogue-South Coast Steelhead Validation, and a wild steelhead harvest tag to keep a wild one."
+        ]
+       ]
+      },
+      "chinook": {
+       "seasons": [
+        [
+         "05-22",
+         "12-31"
+        ]
+       ],
+       "text": "May 22 to December 31. ODFW sets how many wild Chinook you may keep each year. In 2026 that was 1 a day and 10 in all from July 1 to December 31. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. In tidewater bait is allowed. Above it, artificial flies and lures only from May 22 to August 31.",
+       "uncertain": "ODFW sets the limit for wild Chinook each year, so check its updates before you keep one."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ],
+        [
+         "05-22",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery coho only, and only while Chinook or steelhead are open here. Release wild coho. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. In tidewater bait is allowed. Above it, artificial flies and lures only from May 22 to August 31."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "2 trout a day, each at least 8 inches long, and only 1 over 20 inches. A rainbow over 16 inches counts as a steelhead. In tidewater bait is allowed. Above it, artificial flies and lures only until August 31."
+      }
+     }
+    },
+    "sx4": {
+     "name": "Sixes River, Edson Creek to the South Fork",
+     "zone": "Southwest",
+     "note": "Creeks that run in and are not named in the book are closed for salmon and steelhead. They are open for trout May 22 to October 31, and above tidewater only artificial flies and lures are allowed in them until August 31. All fishing is closed here from October 1 to December 31. Above the South Fork, where this map ends, salmon and steelhead are closed.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ]
+       ],
+       "text": "Hatchery steelhead. You may also keep 1 wild steelhead a day, 3 from December 1 to April 30, with a Rogue-South Coast Wild Steelhead Harvest Tag. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag and a Rogue-South Coast Steelhead Validation. Bait allowed.",
+       "periods": [
+        [
+         "01-01",
+         "03-31",
+         "Hatchery steelhead, and 1 wild steelhead a day, 3 a season. You need a Rogue-South Coast Steelhead Validation, and a wild steelhead harvest tag to keep a wild one."
+        ]
+       ]
+      },
+      "chinook": {
+       "seasons": [],
+       "text": "Closed all year for Chinook."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ]
+       ],
+       "text": "Hatchery coho only, and only while steelhead are open here. Release wild coho. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. Bait allowed."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "09-30"
+        ]
+       ],
+       "text": "2 trout a day, each at least 8 inches long, and only 1 over 20 inches. A rainbow over 16 inches counts as a steelhead. Artificial flies and lures only until August 31."
+      }
+     }
+    },
+    "ps1": {
+     "name": "Pistol River, mouth to Deep Creek",
+     "zone": "Southwest",
+     "note": "Creeks that run in and are not named in the book are closed for salmon and steelhead. They are open for trout May 22 to October 31, and above tidewater only artificial flies and lures are allowed in them until August 31.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ],
+        [
+         "12-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead. You may also keep 1 wild steelhead a day, 3 from December 1 to April 30, with a Rogue-South Coast Wild Steelhead Harvest Tag. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag and a Rogue-South Coast Steelhead Validation. Bait allowed.",
+       "periods": [
+        [
+         "01-01",
+         "03-31",
+         "Hatchery steelhead, and 1 wild steelhead a day, 3 a season. You need a Rogue-South Coast Steelhead Validation, and a wild steelhead harvest tag to keep a wild one."
+        ],
+        [
+         "12-01",
+         "12-31",
+         "Hatchery steelhead, and 1 wild steelhead a day, 3 a season. You need a Rogue-South Coast Steelhead Validation, and a wild steelhead harvest tag to keep a wild one."
+        ]
+       ]
+      },
+      "chinook": {
+       "seasons": [
+        [
+         "05-22",
+         "12-31"
+        ]
+       ],
+       "text": "May 22 to December 31. ODFW sets how many wild Chinook you may keep each year. In 2026 that was 1 a day and 5 in all from September 1 to December 31. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. In tidewater bait is allowed. Above it, artificial flies and lures only from May 22 to August 31.",
+       "uncertain": "ODFW sets the limit for wild Chinook each year, so check its updates before you keep one."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ],
+        [
+         "05-22",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery coho only, and only while Chinook or steelhead are open here. Release wild coho. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. In tidewater bait is allowed. Above it, artificial flies and lures only from May 22 to August 31."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "2 trout a day, each at least 8 inches long, and only 1 over 20 inches. A rainbow over 16 inches counts as a steelhead. In tidewater bait is allowed. Above it, artificial flies and lures only until August 31."
+      }
+     }
+    },
+    "ps2": {
+     "name": "Pistol River, Deep Creek to the East Fork",
+     "zone": "Southwest",
+     "note": "Creeks that run in and are not named in the book are closed for salmon and steelhead. They are open for trout May 22 to October 31, and above tidewater only artificial flies and lures are allowed in them until August 31. The river stays open for steelhead above this map.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ],
+        [
+         "12-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead. You may also keep 1 wild steelhead a day, 3 from December 1 to April 30, with a Rogue-South Coast Wild Steelhead Harvest Tag. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag and a Rogue-South Coast Steelhead Validation. Bait allowed.",
+       "periods": [
+        [
+         "01-01",
+         "03-31",
+         "Hatchery steelhead, and 1 wild steelhead a day, 3 a season. You need a Rogue-South Coast Steelhead Validation, and a wild steelhead harvest tag to keep a wild one."
+        ],
+        [
+         "12-01",
+         "12-31",
+         "Hatchery steelhead, and 1 wild steelhead a day, 3 a season. You need a Rogue-South Coast Steelhead Validation, and a wild steelhead harvest tag to keep a wild one."
+        ]
+       ]
+      },
+      "chinook": {
+       "seasons": [],
+       "text": "Closed all year for Chinook."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ],
+        [
+         "12-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery coho only, and only while steelhead are open here. Release wild coho. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. Bait allowed."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "2 trout a day, each at least 8 inches long, and only 1 over 20 inches. A rainbow over 16 inches counts as a steelhead. Artificial flies and lures only until August 31."
+      }
+     }
+    },
+    "wk1": {
+     "name": "Winchuck River, mouth to the forks",
+     "zone": "Southwest",
+     "note": "No fishing from a boat or any floating device. Get out and stand to fish. The same rules hold for about a mile and a half more, up the East Fork to Wheeler Creek. Creeks that run in and are not named in the book are closed for salmon and steelhead. They are open for trout May 22 to October 31, and above tidewater only artificial flies and lures are allowed in them until August 31.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ],
+        [
+         "12-01",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead. You may also keep 1 wild steelhead a day, 3 from December 1 to April 30, with a Rogue-South Coast Wild Steelhead Harvest Tag. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag and a Rogue-South Coast Steelhead Validation. Bait allowed.",
+       "periods": [
+        [
+         "01-01",
+         "03-31",
+         "Hatchery steelhead, and 1 wild steelhead a day, 3 a season. You need a Rogue-South Coast Steelhead Validation, and a wild steelhead harvest tag to keep a wild one."
+        ],
+        [
+         "12-01",
+         "12-31",
+         "Hatchery steelhead, and 1 wild steelhead a day, 3 a season. You need a Rogue-South Coast Steelhead Validation, and a wild steelhead harvest tag to keep a wild one."
+        ]
+       ]
+      },
+      "chinook": {
+       "seasons": [
+        [
+         "05-22",
+         "12-31"
+        ]
+       ],
+       "text": "May 22 to December 31. ODFW sets how many wild Chinook you may keep each year. In 2026 that was 1 a day and 5 in all from September 1 to December 31. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. In tidewater bait is allowed. Above it, artificial flies and lures only from May 22 to August 31. A stricter gear limit holds from September 1 to November 3, shown as a warning on those dates.",
+       "uncertain": "ODFW sets the limit for wild Chinook each year, so check its updates before you keep one. In the fall of 2026 it also kept the stricter gear limit past November 3."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ],
+        [
+         "05-22",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery coho only, and only while Chinook or steelhead are open here. Release wild coho. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. In tidewater bait is allowed. Above it, artificial flies and lures only from May 22 to August 31. A stricter gear limit holds from September 1 to November 3, shown as a warning on those dates."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "2 trout a day, each at least 8 inches long, and only 1 over 20 inches. A rainbow over 16 inches counts as a steelhead. In tidewater bait is allowed. Above it, artificial flies and lures only until August 31. A stricter gear limit holds from September 1 to November 3, shown as a warning on those dates."
+      }
+     }
+    },
+    "ag1": {
+     "name": "Applegate River, mouth to 1,500 ft below Applegate Dam",
+     "zone": "Southwest",
+     "note": "No fishing from a boat or any floating device. Get out and stand to fish. All creeks that run in are closed to all fishing, except Glade Creek.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ]
+       ],
+       "text": "Hatchery steelhead only. Release wild steelhead. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag and a Rogue-South Coast Steelhead Validation. Bait allowed."
+      },
+      "chinook": {
+       "seasons": [],
+       "text": "Closed all year for Chinook."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ]
+       ],
+       "text": "Hatchery coho only, and only while steelhead are open here. Release wild coho. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. Bait allowed."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ],
+        [
+         "05-22",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery trout only, 2 a day, each at least 8 inches long, and only 1 over 20 inches. Release wild rainbow and cutthroat trout. A rainbow over 16 inches counts as a steelhead. Bait allowed."
+      }
+     }
+    },
+    "ag2": {
+     "name": "Applegate River, the last 1,500 ft below Applegate Dam",
+     "zone": "Southwest",
+     "note": "Closed all year to all fishing, up to the dam.",
+     "species": {
+      "steelhead": {
+       "seasons": [],
+       "text": "Closed all year to all fishing."
+      },
+      "chinook": {
+       "seasons": [],
+       "text": "Closed all year to all fishing."
+      },
+      "coho": {
+       "seasons": [],
+       "text": "Closed all year to all fishing."
+      },
+      "trout": {
+       "seasons": [],
+       "text": "Closed all year to all fishing."
+      }
+     }
+    },
+    "ir1": {
+     "name": "Illinois River, mouth to Klondike Creek",
+     "zone": "Southwest",
+     "note": "All creeks that run in are closed to all fishing.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ],
+        [
+         "05-22",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead. Release wild steelhead. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag, and from December 1 to April 30 also a Rogue-South Coast Steelhead Validation. Artificial flies and lures only."
+      },
+      "chinook": {
+       "seasons": [],
+       "text": "Closed all year for Chinook."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ],
+        [
+         "05-22",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery coho only, and only while steelhead are open here. Release wild coho. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. Artificial flies and lures only."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ],
+        [
+         "05-22",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery trout only, 5 a day, each at least 8 inches long, and only 1 over 20 inches. Release wild rainbow and cutthroat trout. A rainbow over 16 inches counts as a steelhead. Artificial flies and lures only."
+      }
+     }
+    },
+    "ir2": {
+     "name": "Illinois River, Klondike Creek to Fall Creek",
+     "zone": "Southwest",
+     "note": "All creeks that run in are closed to all fishing.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ],
+        [
+         "05-22",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead. From December 1 to March 31 you may also keep 1 wild steelhead over 24 inches a day, 3 from December 1 to April 30, with a Rogue-South Coast Wild Steelhead Harvest Tag. Release all other wild steelhead. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag, and from December 1 to April 30 also a Rogue-South Coast Steelhead Validation. Artificial flies and lures only.",
+       "periods": [
+        [
+         "01-01",
+         "03-31",
+         "Hatchery steelhead, and 1 wild steelhead over 24 inches a day, 3 a season. You need a Rogue-South Coast Steelhead Validation, and a wild steelhead harvest tag to keep a wild one."
+        ],
+        [
+         "05-22",
+         "11-30",
+         "Hatchery steelhead only. Release wild steelhead."
+        ],
+        [
+         "12-01",
+         "12-31",
+         "Hatchery steelhead, and 1 wild steelhead over 24 inches a day, 3 a season. You need a Rogue-South Coast Steelhead Validation, and a wild steelhead harvest tag to keep a wild one."
+        ]
+       ]
+      },
+      "chinook": {
+       "seasons": [],
+       "text": "Closed all year for Chinook."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ],
+        [
+         "05-22",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery coho only, and only while steelhead are open here. Release wild coho. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. Artificial flies and lures only."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ],
+        [
+         "05-22",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery trout only, 5 a day, each at least 8 inches long, and only 1 over 20 inches. Release wild rainbow and cutthroat trout. A rainbow over 16 inches counts as a steelhead. Artificial flies and lures only."
+      }
+     }
+    },
+    "ir3": {
+     "name": "Illinois River, Fall Creek to 400 ft above Illinois Falls",
+     "zone": "Southwest",
+     "note": "Closed all year to all fishing.",
+     "species": {
+      "steelhead": {
+       "seasons": [],
+       "text": "Closed all year to all fishing."
+      },
+      "chinook": {
+       "seasons": [],
+       "text": "Closed all year to all fishing."
+      },
+      "coho": {
+       "seasons": [],
+       "text": "Closed all year to all fishing."
+      },
+      "trout": {
+       "seasons": [],
+       "text": "Closed all year to all fishing."
+      }
+     }
+    },
+    "ir4": {
+     "name": "Illinois River, above Illinois Falls to Eight Dollar Bridge",
+     "zone": "Southwest",
+     "note": "All creeks that run in are closed to all fishing.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ],
+        [
+         "05-22",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead. From December 1 to March 31 you may also keep 1 wild steelhead over 24 inches a day, 3 from December 1 to April 30, with a Rogue-South Coast Wild Steelhead Harvest Tag. Release all other wild steelhead. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag, and from December 1 to April 30 also a Rogue-South Coast Steelhead Validation. Artificial flies and lures only.",
+       "periods": [
+        [
+         "01-01",
+         "03-31",
+         "Hatchery steelhead, and 1 wild steelhead over 24 inches a day, 3 a season. You need a Rogue-South Coast Steelhead Validation, and a wild steelhead harvest tag to keep a wild one."
+        ],
+        [
+         "05-22",
+         "11-30",
+         "Hatchery steelhead only. Release wild steelhead."
+        ],
+        [
+         "12-01",
+         "12-31",
+         "Hatchery steelhead, and 1 wild steelhead over 24 inches a day, 3 a season. You need a Rogue-South Coast Steelhead Validation, and a wild steelhead harvest tag to keep a wild one."
+        ]
+       ]
+      },
+      "chinook": {
+       "seasons": [],
+       "text": "Closed all year for Chinook."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ],
+        [
+         "05-22",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery coho only, and only while steelhead are open here. Release wild coho. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. Artificial flies and lures only."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ],
+        [
+         "05-22",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery trout only, 5 a day, each at least 8 inches long, and only 1 over 20 inches. Release wild rainbow and cutthroat trout. A rainbow over 16 inches counts as a steelhead. Artificial flies and lures only."
+      }
+     }
+    },
+    "ir5": {
+     "name": "Illinois River, Eight Dollar Bridge to the East and West forks",
+     "zone": "Southwest",
+     "note": "All creeks that run in are closed to all fishing. All fishing is closed here from October 1 to November 30. Above the forks, where this map ends, all fishing is closed all year.",
+     "species": {
+      "steelhead": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ],
+        [
+         "05-22",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery steelhead. From December 1 to March 31 you may also keep 1 wild steelhead over 24 inches a day, 3 from December 1 to April 30, with a Rogue-South Coast Wild Steelhead Harvest Tag. Release all other wild steelhead. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag, and from December 1 to April 30 also a Rogue-South Coast Steelhead Validation. Artificial flies and lures only.",
+       "periods": [
+        [
+         "01-01",
+         "03-31",
+         "Hatchery steelhead, and 1 wild steelhead over 24 inches a day, 3 a season. You need a Rogue-South Coast Steelhead Validation, and a wild steelhead harvest tag to keep a wild one."
+        ],
+        [
+         "05-22",
+         "11-30",
+         "Hatchery steelhead only. Release wild steelhead."
+        ],
+        [
+         "12-01",
+         "12-31",
+         "Hatchery steelhead, and 1 wild steelhead over 24 inches a day, 3 a season. You need a Rogue-South Coast Steelhead Validation, and a wild steelhead harvest tag to keep a wild one."
+        ]
+       ]
+      },
+      "chinook": {
+       "seasons": [],
+       "text": "Closed all year for Chinook."
+      },
+      "coho": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ],
+        [
+         "05-22",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery coho only, and only while steelhead are open here. Release wild coho. 2 adult salmon and steelhead a day combined. You need a Combined Angling Tag. Artificial flies and lures only."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "01-01",
+         "03-31"
+        ],
+        [
+         "05-22",
+         "12-31"
+        ]
+       ],
+       "text": "Hatchery trout only, 5 a day, each at least 8 inches long, and only 1 over 20 inches. Release wild rainbow and cutthroat trout. A rainbow over 16 inches counts as a steelhead. Artificial flies and lures only."
+      }
+     }
+    },
     "c1": {
      "name": "Clackamas River, mouth to River Mill Dam",
      "zone": "Willamette",
@@ -17751,6 +19822,148 @@
      ]
     },
     {
+     "section": "er1",
+     "name": "Elk River Hatchery fish ladder",
+     "closed": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "species": [
+      "steelhead",
+      "chinook",
+      "coho",
+      "trout"
+     ],
+     "approxRiverMiles": [
+      14.5,
+      14.7
+     ]
+    },
+    {
+     "section": "sx2",
+     "name": "Hughes House boat ramp to Crystal Creek",
+     "closed": [
+      [
+       "10-01",
+       "11-03"
+      ]
+     ],
+     "species": [
+      "steelhead",
+      "chinook",
+      "coho",
+      "trout"
+     ],
+     "whole": true,
+     "approxRiverMiles": [
+      0.8,
+      5
+     ]
+    },
+    {
+     "section": "sx4",
+     "name": "Edson Creek to the South Fork",
+     "closed": [
+      [
+       "10-01",
+       "12-31"
+      ]
+     ],
+     "species": [
+      "steelhead",
+      "chinook",
+      "coho",
+      "trout"
+     ],
+     "approxRiverMiles": [
+      10.4,
+      19
+     ]
+    },
+    {
+     "section": "ag1",
+     "name": "Murphy Dam",
+     "closed": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "species": [
+      "steelhead",
+      "chinook",
+      "coho",
+      "trout"
+     ],
+     "approxRiverMiles": [
+      13.1,
+      13.3
+     ]
+    },
+    {
+     "section": "ag2",
+     "name": "Below Applegate Dam",
+     "closed": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "species": [
+      "steelhead",
+      "chinook",
+      "coho",
+      "trout"
+     ],
+     "approxRiverMiles": [
+      47.1,
+      47.4
+     ]
+    },
+    {
+     "section": "ir3",
+     "name": "Fall Creek to 400 ft above Illinois Falls",
+     "closed": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "species": [
+      "steelhead",
+      "chinook",
+      "coho",
+      "trout"
+     ],
+     "whole": true,
+     "approxRiverMiles": [
+      39.2,
+      39.6
+     ]
+    },
+    {
+     "section": "ir5",
+     "name": "Eight Dollar Bridge to the forks",
+     "closed": [
+      [
+       "10-01",
+       "11-30"
+      ]
+     ],
+     "species": [
+      "steelhead",
+      "chinook",
+      "coho",
+      "trout"
+     ],
+     "approxRiverMiles": [
+      48.2,
+      56.1
+     ]
+    },
+    {
      "section": "c2",
      "name": "Faraday Powerhouse",
      "closed": [
@@ -19574,6 +21787,201 @@
      ]
     },
     {
+     "section": "wk1",
+     "short": "Fly or bobber fishing only, and flies need an indicator",
+     "text": "Only fly fishing or bobber fishing is allowed, from September 1 to November 3, from the mouth up. A fly must be fished under a strike indicator, so you may not swing one. For bobber fishing, use one single-point hook, a leader no longer than 36 inches, any weight within 36 inches of the hook, and a bobber that holds it all off the bottom.",
+     "dates": [
+      [
+       "09-01",
+       "11-03"
+      ]
+     ],
+     "approxRiverMiles": [
+      0,
+      10.22
+     ]
+    },
+    {
+     "section": "wk1",
+     "short": "No fishing from a boat",
+     "text": "You may not fish from a boat or any other floating device on the Winchuck. Get out and stand to fish.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      0,
+      10.22
+     ]
+    },
+    {
+     "section": "ag1",
+     "short": "No fishing from a boat",
+     "text": "You may not fish from a boat or any other floating device on the Applegate. Get out and stand to fish.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      0,
+      47.1
+     ]
+    },
+    {
+     "section": "ir2",
+     "short": "Wild whitewater, for expert crews only",
+     "text": "From Miami Bar down to Oak Flat the river runs about 30 miles through a roadless canyon rated class IV, with the class V Green Wall. Do not float it to fish. You need a free permit, all year.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      24.8,
+      34.2
+     ]
+    },
+    {
+     "section": "ir1",
+     "short": "Wild whitewater, for expert crews only",
+     "text": "From Miami Bar down to Oak Flat the river runs about 30 miles through a roadless canyon rated class IV, with the class V Green Wall. Do not float it to fish. You need a free permit, all year.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      3.6,
+      24.8
+     ]
+    },
+    {
+     "section": "ir2",
+     "short": "Trail bridge at Illinois Falls closed",
+     "text": "The Forest Service closed the trail bridge near Illinois Falls in 2023 and has renewed the order each year. The last one ran to December 31, 2026. Do not plan to cross there unless a sign says it is open.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      38.6,
+      39.2
+     ]
+    },
+    {
+     "section": "ir3",
+     "short": "Trail bridge at Illinois Falls closed",
+     "text": "The Forest Service closed the trail bridge near Illinois Falls in 2023 and has renewed the order each year. The last one ran to December 31, 2026. Do not plan to cross there unless a sign says it is open.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      39.2,
+      39.6
+     ]
+    },
+    {
+     "section": "ir4",
+     "short": "Trail bridge at Illinois Falls closed",
+     "text": "The Forest Service closed the trail bridge near Illinois Falls in 2023 and has renewed the order each year. The last one ran to December 31, 2026. Do not plan to cross there unless a sign says it is open.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      39.6,
+      39.8
+     ]
+    },
+    {
+     "section": "ir2",
+     "short": "No alcohol, and parking limits, along the road in summer",
+     "text": "Nobody may have alcohol within a quarter mile of Illinois River Road from May 28 to September 30, 2027. In 2026 an order also banned parking inside the white lines of the road, and fires outside the Forest Service's rings, from June 1 to October 31. Expect the same in 2027, so read the signs.",
+     "dates": [
+      [
+       "05-28",
+       "10-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      38.6,
+      39.2
+     ]
+    },
+    {
+     "section": "ir4",
+     "short": "No alcohol, and parking limits, along the road in summer",
+     "text": "Nobody may have alcohol within a quarter mile of Illinois River Road from May 28 to September 30, 2027. In 2026 an order also banned parking inside the white lines of the road, and fires outside the Forest Service's rings, from June 1 to October 31. Expect the same in 2027, so read the signs.",
+     "dates": [
+      [
+       "05-28",
+       "10-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      39.6,
+      46.6
+     ]
+    },
+    {
+     "section": "tm1",
+     "short": "Nesting plovers, so stay off the dry sand",
+     "text": "From March 15 to September 15 the beach and both sand spits at the mouth of Tenmile Creek are closed to people above the wet sand, and so is the grass and brush within 400 ft, because snowy plovers nest there. Dogs, bikes, kites and drones are not allowed on any of the sand. Walk on wet, packed sand only. Fines go up to $5,000.",
+     "dates": [
+      [
+       "03-15",
+       "09-15"
+      ]
+     ],
+     "approxRiverMiles": [
+      0,
+      1
+     ]
+    },
+    {
+     "section": "ag1",
+     "short": "Closed water starts near here",
+     "text": "All fishing is closed from Applegate Dam down 1,500 ft to ODFW markers. Look for the markers, because the mile here is an estimate.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      46.8,
+      47.1
+     ]
+    },
+    {
+     "section": "ir4",
+     "short": "Dangerous falls downstream",
+     "text": "Illinois River Falls is rated class V. Boats must get out above it, and all fishing is closed from Fall Creek to 400 ft above it. Look for signs, because the mile here is an estimate.",
+     "dates": [
+      [
+       "01-01",
+       "12-31"
+      ]
+     ],
+     "approxRiverMiles": [
+      39.6,
+      40.1
+     ]
+    },
+    {
      "section": "s1",
      "short": "Posted spawning closures near here",
      "text": "In Oxbow Park, water within 200 ft of posted Chinook spawning areas is closed September 16 to November 15. Look for ODFW's markers.",
@@ -20514,6 +22922,86 @@
    "chetco",
    13.8,
    28.4
+  ],
+  "tm1": [
+   "tenmile",
+   0,
+   5.3
+  ],
+  "sx1": [
+   "sixes",
+   0,
+   0.8
+  ],
+  "sx2": [
+   "sixes",
+   0.8,
+   5
+  ],
+  "sx3": [
+   "sixes",
+   5,
+   10.4
+  ],
+  "sx4": [
+   "sixes",
+   10.4,
+   19
+  ],
+  "er1": [
+   "elk",
+   0,
+   16.9
+  ],
+  "ps1": [
+   "pistol",
+   0,
+   6.8
+  ],
+  "ps2": [
+   "pistol",
+   6.8,
+   16.2
+  ],
+  "wk1": [
+   "winchuck",
+   0,
+   10.22
+  ],
+  "ag1": [
+   "applegate",
+   0,
+   47.1
+  ],
+  "ag2": [
+   "applegate",
+   47.1,
+   47.4
+  ],
+  "ir1": [
+   "illinois",
+   0,
+   24.8
+  ],
+  "ir2": [
+   "illinois",
+   24.8,
+   39.2
+  ],
+  "ir3": [
+   "illinois",
+   39.2,
+   39.6
+  ],
+  "ir4": [
+   "illinois",
+   39.6,
+   48.2
+  ],
+  "ir5": [
+   "illinois",
+   48.2,
+   56.1
   ]
  }
 }
