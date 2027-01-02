@@ -1,11 +1,11 @@
 {
  "format": 1,
- "revision": 43,
- "rules": 31,
+ "revision": 46,
+ "rules": 33,
  "needs": 1,
  "shared": {
-  "path": "rivers/shared-6c3407a91bd0.json",
-  "sha256": "6c3407a91bd05fadd306ff039ddc5ecbf80b37abc92cf0fdc9cfc50b5a3389fa"
+  "path": "rivers/shared-960b4e380f36.json",
+  "sha256": "960b4e380f3608f084ebacb644f0096ba6bbbf95ede03ba67800723c644bfeae"
  },
  "systems": [
   {
@@ -16,8 +16,8 @@
    },
    "needs": 1,
    "data": {
-    "path": "rivers/clackamas-ec8c83847cb1.json",
-    "sha256": "ec8c83847cb1b643165911edde7f0d85e5485d845eb4478859f72cd82ebfd717"
+    "path": "rivers/clackamas-d0260a60e0c3.json",
+    "sha256": "d0260a60e0c37c8c40dc7b4f00150c7d980c6ae8efd091e19118ac758e517717"
    },
    "land": {
     "path": "rivers/clackamas-land-1a5afbeddb49.json",
@@ -31,8 +31,8 @@
    },
    "needs": 1,
    "data": {
-    "path": "rivers/breitenbush-18dbd0d83690.json",
-    "sha256": "18dbd0d83690d0a343a03808be480d8f07a044fa85f65360aa1f64fc1a5a5e81"
+    "path": "rivers/breitenbush-c46946ebdb61.json",
+    "sha256": "c46946ebdb617056721b2c810fc58713cad5890247c4ab142363bb32e43a2c1b"
    },
    "land": {
     "path": "rivers/breitenbush-land-094f67c8818b.json",
@@ -46,8 +46,8 @@
    },
    "needs": 1,
    "data": {
-    "path": "rivers/sandy-ed06ba4c55dd.json",
-    "sha256": "ed06ba4c55dd1d3fafcfb0f4154a60983bae313e4d909aa488df2d0b460062a3"
+    "path": "rivers/sandy-08b314373958.json",
+    "sha256": "08b3143739581f62d17fd243fd83ca759034ef39a1aa0af2cf77e72e344bac4b"
    },
    "land": {
     "path": "rivers/sandy-land-71ba90bce0cd.json",
@@ -61,8 +61,8 @@
    },
    "needs": 1,
    "data": {
-    "path": "rivers/wilson-217f836470d2.json",
-    "sha256": "217f836470d2568a4b60e7bb376efe3fb4246a9df1018dd6c5edb851e7319eaf"
+    "path": "rivers/wilson-f88aa459ae8b.json",
+    "sha256": "f88aa459ae8bfb9b321a47ffed5ed29d391ef5b8188d7466271abc79088ec0e3"
    }
   },
   {
@@ -73,8 +73,8 @@
    },
    "needs": 1,
    "data": {
-    "path": "rivers/nehalem-35b5b3ecd2e6.json",
-    "sha256": "35b5b3ecd2e6b2f58bf54c66cad7a6a72dcb2e11708f4cc901f8f23724b2ec64"
+    "path": "rivers/nehalem-06b9940b0af8.json",
+    "sha256": "06b9940b0af8c95ec3b0de3f97666bbfd645303a1d8434198d6244b33e1d5f62"
    },
    "land": {
     "path": "rivers/nehalem-land-498b06304d11.json",
@@ -89,8 +89,8 @@
    },
    "needs": 1,
    "data": {
-    "path": "rivers/nestucca-410f4d39e227.json",
-    "sha256": "410f4d39e2272dbacee563c6ce7f7ad1b491c142cad1f3f10c92d1e8434aa445"
+    "path": "rivers/nestucca-2df28b63a05c.json",
+    "sha256": "2df28b63a05c5ba20afa4ef8a29081c177cb20c9f7a52f0f6f7249fe330cf20a"
    },
    "land": {
     "path": "rivers/nestucca-land-221959f48ecc.json",
@@ -104,8 +104,8 @@
    },
    "needs": 1,
    "data": {
-    "path": "rivers/trask-8bf358b5754f.json",
-    "sha256": "8bf358b5754fefe9a7566baea8c126b20d1b02b569a2d2a30aa856b5b1b517b7"
+    "path": "rivers/trask-1c73ec672e2f.json",
+    "sha256": "1c73ec672e2fa72d8964219cb1b71df7779c94cbd5bf21703939317e0d43880a"
    },
    "land": {
     "path": "rivers/trask-land-3801b5e113f7.json",
@@ -119,8 +119,8 @@
    },
    "needs": 1,
    "data": {
-    "path": "rivers/santiam-ddd0ceb6c2c8.json",
-    "sha256": "ddd0ceb6c2c880d4d0e7871c5103112beed0246ca6f3f28552e236e0b0a123b8"
+    "path": "rivers/santiam-80eccf29dc33.json",
+    "sha256": "80eccf29dc33a53fb41f012a6068cb8a23d6b6b464c80d136a543fde76f485e2"
    }
   },
   {
@@ -130,8 +130,8 @@
    },
    "needs": 1,
    "data": {
-    "path": "rivers/nsantiam-658085edd543.json",
-    "sha256": "658085edd54347d509e567eb65ac10655612cfdf564f8f4a5ccc5689c2ad19d1"
+    "path": "rivers/nsantiam-5d4f043d5f70.json",
+    "sha256": "5d4f043d5f7069def685940fd77908538021b72316f995d20ce7b7c89a20737f"
    },
    "land": {
     "path": "rivers/nsantiam-land-8c2fc010eb83.json",
@@ -145,8 +145,8 @@
    },
    "needs": 1,
    "data": {
-    "path": "rivers/ssantiam-734f2abf8063.json",
-    "sha256": "734f2abf8063e4dfaccc740bff885cb34450966c4e19a072e3f039ba3d6d3051"
+    "path": "rivers/ssantiam-f591a860b411.json",
+    "sha256": "f591a860b411d13b89d814ad00daeefa03ab806d6f1d5dce79e72aa7249f7cc8"
    }
   },
   {
@@ -156,8 +156,8 @@
    },
    "needs": 1,
    "data": {
-    "path": "rivers/molalla-1a86d4e071c9.json",
-    "sha256": "1a86d4e071c9527716be9cfa115a19a07810180ca6c3d3e7e84269b9b317881f"
+    "path": "rivers/molalla-ba5706a02e49.json",
+    "sha256": "ba5706a02e4926cfa6f149ff72c27a90f857c8cb670b85ff117a372987ad92f0"
    },
    "land": {
     "path": "rivers/molalla-land-1095cc123796.json",
@@ -171,8 +171,8 @@
    },
    "needs": 1,
    "data": {
-    "path": "rivers/mckenzie-9bebb6589f97.json",
-    "sha256": "9bebb6589f9729688d5a3ab1a7e26a22bdfd5806427f9ef70c59626fab7f9bf0"
+    "path": "rivers/mckenzie-f5f7f96c39e3.json",
+    "sha256": "f5f7f96c39e368a0f084fcee883fb6b201f3e26daa63b27be335583aa3b0c8ba"
    },
    "land": {
     "path": "rivers/mckenzie-land-3f79377480e4.json",
@@ -186,8 +186,8 @@
    },
    "needs": 1,
    "data": {
-    "path": "rivers/mfwillamette-e1a58ecc37e8.json",
-    "sha256": "e1a58ecc37e8f96890b020601524fa8a8afac701eafa4d53f292da7a9fbc6dbb"
+    "path": "rivers/mfwillamette-ac48a47f8d4e.json",
+    "sha256": "ac48a47f8d4ec94bf13f98d546bc17ec439d03684d8aaaac6adc2b2dfbf343f5"
    },
    "land": {
     "path": "rivers/mfwillamette-land-7376717ea4b6.json",
@@ -202,8 +202,8 @@
    },
    "needs": 1,
    "data": {
-    "path": "rivers/siletz-4367b0b58f5e.json",
-    "sha256": "4367b0b58f5e42ec2988c6535b98ca7b40fe72f4ca55c1f772b6ac38b0eae9b4"
+    "path": "rivers/siletz-fd6b4261faa7.json",
+    "sha256": "fd6b4261faa790314737104d6f7f3a30e431e297da94e50740e2a496df9b7a09"
    },
    "land": {
     "path": "rivers/siletz-land-2a89c64b6499.json",
@@ -219,8 +219,8 @@
    },
    "needs": 2,
    "data": {
-    "path": "rivers/alsea-40be4a3fa1a9.json",
-    "sha256": "40be4a3fa1a979905aa31f1ba920606aae275dbf95da1eab0e55b383d76ab355"
+    "path": "rivers/alsea-12bb54fac951.json",
+    "sha256": "12bb54fac951412a7088a489f0e358a071ca8457a0aaae06bfdd43d49b8f4e38"
    },
    "land": {
     "path": "rivers/alsea-land-3fcb3e2220ea.json",
@@ -236,8 +236,8 @@
    },
    "needs": 1,
    "data": {
-    "path": "rivers/siuslaw-ed4730277797.json",
-    "sha256": "ed47302777974ab99f375d70647856e418c1dbf6066cb81b501c4d7322a131e7"
+    "path": "rivers/siuslaw-3f9dfe9af537.json",
+    "sha256": "3f9dfe9af5374e2c01fd19f2816d285c3001b0e1913e56331d87d942f22639bb"
    },
    "land": {
     "path": "rivers/siuslaw-land-b7f49e3d9cc2.json",
@@ -251,8 +251,8 @@
    },
    "needs": 3,
    "data": {
-    "path": "rivers/necanicum-5484d73016a1.json",
-    "sha256": "5484d73016a1ee1e244cdcea76e6e70c192c3d6e03975bdb1e6dd16cf6dc7335"
+    "path": "rivers/necanicum-a50883771a94.json",
+    "sha256": "a50883771a943851259734e42c0c479362691b01b886d25aa74cc7999d769d57"
    },
    "land": {
     "path": "rivers/necanicum-land-fce770f9434b.json",
@@ -270,8 +270,8 @@
    },
    "needs": 3,
    "data": {
-    "path": "rivers/lowercolumbia-4cddef6fc29f.json",
-    "sha256": "4cddef6fc29ffe60928e5cec1d65375cbd49cc8db2f692f1f971c97df704338e"
+    "path": "rivers/lowercolumbia-0c12fa8b8a02.json",
+    "sha256": "0c12fa8b8a027185ee137085d9151d8a8218b90b5e13dc85f6250ea3ea1fb87e"
    },
    "land": {
     "path": "rivers/lowercolumbia-land-8f11122b255e.json",
@@ -285,8 +285,8 @@
    },
    "needs": 3,
    "data": {
-    "path": "rivers/salmonriver-b6b277115840.json",
-    "sha256": "b6b2771158400d8724f2cb9aa654bb8b87bd261b5a6bc34ba6809358a22d19d5"
+    "path": "rivers/salmonriver-d1185313e594.json",
+    "sha256": "d1185313e594242eb96057b90eeddc2af620ec4f32db929598bd99664bcc7f86"
    },
    "land": {
     "path": "rivers/salmonriver-land-250b182207ab.json",
@@ -300,8 +300,8 @@
    },
    "needs": 4,
    "data": {
-    "path": "rivers/hood-5d2ce629174f.json",
-    "sha256": "5d2ce629174f4f7b28764b4b8a6d443f496d2911506f0e1e71e8f3b3b46d03e9"
+    "path": "rivers/hood-0b2ce4748f8c.json",
+    "sha256": "0b2ce4748f8c5050b560630e791f96183918063d67c7c03319ed79ef8c43feaa"
    },
    "land": {
     "path": "rivers/hood-land-ad28dee44b42.json",
@@ -315,8 +315,8 @@
    },
    "needs": 1,
    "data": {
-    "path": "rivers/deschutes-66e0f7bf1195.json",
-    "sha256": "66e0f7bf1195e2ee37a35c5a0ca54f6beebdda0bed03d1f35143184264a0f95d"
+    "path": "rivers/deschutes-0ccb8c1d88e4.json",
+    "sha256": "0ccb8c1d88e477219585fc07e7443573598ef69d3aea73beb0c583df249f1320"
    },
    "land": {
     "path": "rivers/deschutes-land-e10fc56a01ff.json",
@@ -330,8 +330,8 @@
    },
    "needs": 4,
    "data": {
-    "path": "rivers/granderonde-aa7e73b80c7f.json",
-    "sha256": "aa7e73b80c7fda365c30d41b19335f56a944fe90db02d26efcfd09362ab39936"
+    "path": "rivers/granderonde-ccd4c4421eb1.json",
+    "sha256": "ccd4c4421eb1d6c04d26b3aea7fb4843b5f10a0159a8e6f1cda5158fb976fcbb"
    },
    "land": {
     "path": "rivers/granderonde-land-093a7761e3ed.json",
@@ -345,8 +345,8 @@
    },
    "needs": 4,
    "data": {
-    "path": "rivers/wallowa-cd3edb1faa3a.json",
-    "sha256": "cd3edb1faa3ae0f25ef47de3fee70b5580b404dece7573b25cc5a261880e18e3"
+    "path": "rivers/wallowa-d3cd92115e8c.json",
+    "sha256": "d3cd92115e8c870e9a1ae1f31266618366a0170050f5fce04f36564cd81228f3"
    }
   },
   {
@@ -356,8 +356,8 @@
    },
    "needs": 4,
    "data": {
-    "path": "rivers/umatilla-aa302f3acf4f.json",
-    "sha256": "aa302f3acf4fcf336b93bbdec54bf93cbad3372e701c442c55e2fc5ad26c8ff7"
+    "path": "rivers/umatilla-b011d9643fd8.json",
+    "sha256": "b011d9643fd8420beedb1a176c68b5eb70bf18827ebd58735589f0ef352836e2"
    },
    "land": {
     "path": "rivers/umatilla-land-8c933b209917.json",
@@ -371,8 +371,8 @@
    },
    "needs": 4,
    "data": {
-    "path": "rivers/imnaha-b9cd476edc5e.json",
-    "sha256": "b9cd476edc5e466388503d0884c1f63bae0c770b7d51d6e44f2f163a23d413b2"
+    "path": "rivers/imnaha-f5d95d368f95.json",
+    "sha256": "f5d95d368f955396026400d55cbe59ebb133d005066c1adc595e9b6937d684d9"
    },
    "land": {
     "path": "rivers/imnaha-land-43547f3384ab.json",
@@ -386,8 +386,8 @@
    },
    "needs": 4,
    "data": {
-    "path": "rivers/upperrogue-eda1fa22e9e0.json",
-    "sha256": "eda1fa22e9e0645054ba6dd0a87e978959b4658fd8cb74b6a39be0ad0e9fad32"
+    "path": "rivers/upperrogue-a3e508c7ac04.json",
+    "sha256": "a3e508c7ac0463a26b4cba74326ce48fe9f8839c9f8ad5be81be274fd487a258"
    }
   },
   {
@@ -397,8 +397,8 @@
    },
    "needs": 4,
    "data": {
-    "path": "rivers/middlerogue-9278cb83a0ba.json",
-    "sha256": "9278cb83a0baf9d12fafc45e19999ccf99faf2c63db470b6b8796d1395e72866"
+    "path": "rivers/middlerogue-6d77484a864d.json",
+    "sha256": "6d77484a864dc3d94b9a92c620845a9ebdcb8c42132d69fe0e7b6cdc56464d65"
    }
   },
   {
@@ -408,8 +408,8 @@
    },
    "needs": 4,
    "data": {
-    "path": "rivers/lowerrogue-2d8243008d3f.json",
-    "sha256": "2d8243008d3ff5b69656264d95991fe0ee9a5cfdffb6fc1977c13c3116f3f322"
+    "path": "rivers/lowerrogue-c35ae2ae5d5c.json",
+    "sha256": "c35ae2ae5d5c3f678fed47f9601b5891f439b86dd826bb4c5638bcb4e78afb54"
    }
   },
   {
@@ -419,8 +419,8 @@
    },
    "needs": 4,
    "data": {
-    "path": "rivers/johnday-94c22b1c0e46.json",
-    "sha256": "94c22b1c0e46743e39917d61446f36985eea6752efbd95b510d6f1b896628eef"
+    "path": "rivers/johnday-0c4d68fbfd9b.json",
+    "sha256": "0c4d68fbfd9b3b308cc9e5c6a2bc867fa4fc78facfafdea61fb31b65b4ef2dc0"
    },
    "land": {
     "path": "rivers/johnday-land-6bc657ff3e6a.json",
@@ -434,8 +434,8 @@
    },
    "needs": 3,
    "data": {
-    "path": "rivers/kilchis-78e2ae81665b.json",
-    "sha256": "78e2ae81665b9f3e1191f59b135dc31f6ddfeb12e8ae3960be23681122357bb2"
+    "path": "rivers/kilchis-cc1253d95815.json",
+    "sha256": "cc1253d9581534e7e96f63802f5e85396c941699efbffbf74dbf5f469c8d4e9e"
    }
   },
   {
@@ -445,8 +445,8 @@
    },
    "needs": 3,
    "data": {
-    "path": "rivers/bigelk-424d9bae3680.json",
-    "sha256": "424d9bae3680c11cab4f0edea0560fc54330e4f31857291e7b4e1b0d276c375c"
+    "path": "rivers/bigelk-8321ab58e53c.json",
+    "sha256": "8321ab58e53c71f00c06eea65b9e704e1de1e44e72c9aa074d4bef5f85298a14"
    },
    "land": {
     "path": "rivers/bigelk-land-280f1bd7c0a0.json",
@@ -460,8 +460,8 @@
    },
    "needs": 1,
    "data": {
-    "path": "rivers/sumpqua-d2a92e9c690e.json",
-    "sha256": "d2a92e9c690ec0aa6491632f343349ff0ef987db189d199fac0c8e759180e851"
+    "path": "rivers/sumpqua-d506fae4981d.json",
+    "sha256": "d506fae4981daec20ee126233ea5cb3dda78f1606a6680f5b026c69893ba9070"
    }
   },
   {
@@ -471,8 +471,8 @@
    },
    "needs": 1,
    "data": {
-    "path": "rivers/numpqua-fa71a07dbc41.json",
-    "sha256": "fa71a07dbc41330e09075c5c1233dbb809e247bd2cd20b7b9d2e9284ee41044d"
+    "path": "rivers/numpqua-5bbfa4e39fb3.json",
+    "sha256": "5bbfa4e39fb360cc2975b975ecf412fe0472772d940221264ce0c73a7ff04745"
    },
    "land": {
     "path": "rivers/numpqua-land-39d8b77643fc.json",
@@ -486,8 +486,8 @@
    },
    "needs": 1,
    "data": {
-    "path": "rivers/umpqua-fb75e96ca0c1.json",
-    "sha256": "fb75e96ca0c1cf64cf0b6723bac980a3b13c484a0d0a8955dc62e2cd91b85390"
+    "path": "rivers/umpqua-c57b7fd5e4ae.json",
+    "sha256": "c57b7fd5e4ae17add107c587fba1f390cbf26698a99e9317e98a9a29ad837e74"
    }
   },
   {
@@ -501,8 +501,8 @@
    },
    "needs": 1,
    "data": {
-    "path": "rivers/coquille-22a78eff5775.json",
-    "sha256": "22a78eff5775e98c55f8eca8374e78b9edc11766508646db01b583cc48582def"
+    "path": "rivers/coquille-cbddaf950a5e.json",
+    "sha256": "cbddaf950a5efb9463a9211a0332f85897cc7bd8d2b649ac717c11cab9148358"
    },
    "land": {
     "path": "rivers/coquille-land-35bf0333ac19.json",
@@ -516,8 +516,8 @@
    },
    "needs": 3,
    "data": {
-    "path": "rivers/miami-33791daedd9d.json",
-    "sha256": "33791daedd9d1029d192d1ba2d407854e6da9471c717da4c2268eb727ade4877"
+    "path": "rivers/miami-1931cda4fe44.json",
+    "sha256": "1931cda4fe44898c40f5daec6016cb99dedaf643a72fe1bb8bfd2d79339eb44c"
    },
    "land": {
     "path": "rivers/miami-land-4c3780869a7d.json",
@@ -531,8 +531,8 @@
    },
    "needs": 3,
    "data": {
-    "path": "rivers/tillamook-d7076018a23d.json",
-    "sha256": "d7076018a23d8ec530a3364f7ece3ecf4fefc19641fb93428fb5335107d56916"
+    "path": "rivers/tillamook-214ca45cd1ae.json",
+    "sha256": "214ca45cd1aef010950729e7cd7930d37640f23e39014e470451c31800471f79"
    }
   },
   {
@@ -542,8 +542,8 @@
    },
    "needs": 3,
    "data": {
-    "path": "rivers/yaquina-f04f67e72e42.json",
-    "sha256": "f04f67e72e42301e9387633035a5349139b2a26587d02fa6aa375fe64cb97074"
+    "path": "rivers/yaquina-d7975aa09cca.json",
+    "sha256": "d7975aa09ccafca234e498e987a6c03136b6ebd77a92d35c427486dd9f84b6a3"
    }
   },
   {
@@ -553,8 +553,8 @@
    },
    "needs": 3,
    "data": {
-    "path": "rivers/yachats-8dcd8122e7a8.json",
-    "sha256": "8dcd8122e7a8a3604e56adaa7ba256727b523400a7424a3cbdbd6cc1cfa431d2"
+    "path": "rivers/yachats-a3da859930ce.json",
+    "sha256": "a3da859930cebc8475f2d9b3bb1b446f3eadd2804fdba0211387e43599c13e13"
    },
    "land": {
     "path": "rivers/yachats-land-e6eac5263dd5.json",
@@ -568,8 +568,8 @@
    },
    "needs": 4,
    "data": {
-    "path": "rivers/snake-bc12c21615ba.json",
-    "sha256": "bc12c21615bad5c417467284c8197e0141c37f98c348ae6e3535684b7ebbf3ec"
+    "path": "rivers/snake-50a24eabe2c4.json",
+    "sha256": "50a24eabe2c4272e8df4dc1500fdade87d2fbeb71c61ecb1041ca178b9c57675"
    }
   },
   {
@@ -579,8 +579,8 @@
    },
    "needs": 5,
    "data": {
-    "path": "rivers/columbia-e8f6926b784b.json",
-    "sha256": "e8f6926b784b740b99ff4ad97f6df3340bba4fcc83e82b7b22580cbef70bd23f"
+    "path": "rivers/columbia-cb8fd423f278.json",
+    "sha256": "cb8fd423f278329d4f719bec3e27d82d79e2b1460bb5438aba4c71539dfad489"
    },
    "land": {
     "path": "rivers/columbia-land-70fb447a4343.json",
@@ -595,8 +595,8 @@
    },
    "needs": 5,
    "data": {
-    "path": "rivers/gorgepools-e9eb7f6532f8.json",
-    "sha256": "e9eb7f6532f8183918eefbcf960d3fc2eb2a6fade192f08027c28bcde3a02379"
+    "path": "rivers/gorgepools-9c734daf57a2.json",
+    "sha256": "9c734daf57a2cad67da924c6f6c103a4df004068e03d12ff9441ef7a6042bb8a"
    },
    "land": {
     "path": "rivers/gorgepools-land-19c24de927be.json",
@@ -611,8 +611,8 @@
    },
    "needs": 5,
    "data": {
-    "path": "rivers/upperpools-c2120ab2c931.json",
-    "sha256": "c2120ab2c931d928da74a8b6214560994c8e3908ac875be4c82e2b8608ac2c23"
+    "path": "rivers/upperpools-b602afad39b5.json",
+    "sha256": "b602afad39b527e76f23412c9438e53a9ec7ba135437231e6f9ffc38b8b3567a"
    },
    "land": {
     "path": "rivers/upperpools-land-3eb84b6de2d7.json",
@@ -630,8 +630,8 @@
    },
    "needs": 3,
    "data": {
-    "path": "rivers/coos-aa7cc3b61642.json",
-    "sha256": "aa7cc3b616424ad7d51a0cd1f7270b42f7c460ea8f52e3eeb0b1ec8d13d4135b"
+    "path": "rivers/coos-40e1d0352c3e.json",
+    "sha256": "40e1d0352c3e98193efa16d326a50f3d6fbabdb077c0460ad14366f674f9cca8"
    },
    "land": {
     "path": "rivers/coos-land-15e2fe3d005d.json",
@@ -645,8 +645,8 @@
    },
    "needs": 1,
    "data": {
-    "path": "rivers/chetco-ec11ea850ead.json",
-    "sha256": "ec11ea850eadbfbbf6076f5eca42b4046cfc41f309f53cc62af314fa4a33e08e"
+    "path": "rivers/chetco-1f7b6042288f.json",
+    "sha256": "1f7b6042288f283fa8211a9b6b22f28deba30a43ddda15e53a9b642b087f23d9"
    },
    "land": {
     "path": "rivers/chetco-land-c72f7920cfd1.json",
@@ -660,8 +660,8 @@
    },
    "needs": 3,
    "data": {
-    "path": "rivers/tenmile-cd8ea2f31c41.json",
-    "sha256": "cd8ea2f31c41a10245d3b53ced51e09fe7faf6d68f3acb8d72cf3b49cf011940"
+    "path": "rivers/tenmile-27fdf0a0541b.json",
+    "sha256": "27fdf0a0541b9edf1fcbd8da948b98c29c6f896ee29531f2d26a121530f58712"
    },
    "land": {
     "path": "rivers/tenmile-land-6058c8bededc.json",
@@ -676,8 +676,8 @@
    },
    "needs": 3,
    "data": {
-    "path": "rivers/sixes-f7e1e9fbdd24.json",
-    "sha256": "f7e1e9fbdd24ecd7907bb13c374a227ceb2f4ac9edef6ef9f57841242f91dbd2"
+    "path": "rivers/sixes-97f1b001b497.json",
+    "sha256": "97f1b001b49723f86e9759423f7532dcac50440db1d987035a18f542c2989e80"
    },
    "land": {
     "path": "rivers/sixes-land-39696e6c2148.json",
@@ -692,8 +692,8 @@
    },
    "needs": 3,
    "data": {
-    "path": "rivers/pistol-409faafda610.json",
-    "sha256": "409faafda6102194cb9ee52dca95064ebf3917f1d18be4d89753c5b5b32b4346"
+    "path": "rivers/pistol-e287a3de8a2b.json",
+    "sha256": "e287a3de8a2b8b1f95f1784347c0f7300038af5c9f364fca04f68d64e274aa07"
    },
    "land": {
     "path": "rivers/pistol-land-5cf290dd9587.json",
@@ -707,8 +707,8 @@
    },
    "needs": 1,
    "data": {
-    "path": "rivers/applegate-9665c5ff48b7.json",
-    "sha256": "9665c5ff48b7cd31cd52fc31da2a02073f1be1af9c7727b87fc7c757d5eed257"
+    "path": "rivers/applegate-03efea0d7413.json",
+    "sha256": "03efea0d7413f96ed0e629922638afe55a3e41e2de51b73583e57154fd4727f2"
    },
    "land": {
     "path": "rivers/applegate-land-acd3744b9c8f.json",
@@ -722,8 +722,8 @@
    },
    "needs": 1,
    "data": {
-    "path": "rivers/illinois-23091e2961c7.json",
-    "sha256": "23091e2961c7b30aeee2931eb5ad8414233a619658eba3d3b8a150aa57bcfa6e"
+    "path": "rivers/illinois-9bf30fa15981.json",
+    "sha256": "9bf30fa159811a3ab32650145664a9297714d8ec4506f263be4a3cba1a3b597b"
    }
   },
   {
@@ -733,8 +733,8 @@
    },
    "needs": 1,
    "data": {
-    "path": "rivers/metolius-cf00253c7429.json",
-    "sha256": "cf00253c7429f919b4b2584f49680e9faf6b7ffe52c25778732d84338f2c3357"
+    "path": "rivers/metolius-d3a13c7cec46.json",
+    "sha256": "d3a13c7cec46af7e3b0cdda734c883f8aab5c33c96ed38fee6079e9656a5e51b"
    },
    "land": {
     "path": "rivers/metolius-land-73d8335fb1bb.json",
@@ -748,8 +748,8 @@
    },
    "needs": 3,
    "data": {
-    "path": "rivers/fallriver-35ccc73659b2.json",
-    "sha256": "35ccc73659b22cd3ff89173b9927d0b5403e1797f7f7c1b1e86cfd1829578a38"
+    "path": "rivers/fallriver-5e419406cfd0.json",
+    "sha256": "5e419406cfd0c5e0dcb284a5c1e931bb303b6b5fffc71a43fda3ac21b9f13797"
    }
   },
   {
@@ -759,8 +759,8 @@
    },
    "needs": 1,
    "data": {
-    "path": "rivers/crooked-0cb26b6fe990.json",
-    "sha256": "0cb26b6fe990ada9ec908488d4c8e3f8ac5c2df8d6b9757c42b81d8c2d033424"
+    "path": "rivers/crooked-a50cbc985587.json",
+    "sha256": "a50cbc9855876c23214f13b172e41b53446461f234e10a9f4cc94630238e6bd9"
    },
    "land": {
     "path": "rivers/crooked-land-5a47b94d4cc7.json",
@@ -775,8 +775,8 @@
    },
    "needs": 1,
    "data": {
-    "path": "rivers/centraldeschutes-79cff9f103a9.json",
-    "sha256": "79cff9f103a9e6fa3616a2963c97c14df5ce96a05166be4b665a381a99eaf85c"
+    "path": "rivers/centraldeschutes-cbc07e6f2940.json",
+    "sha256": "cbc07e6f2940123e70e217f70b43c3e5a0b7ca43833927a63b7e7bdc67f32112"
    }
   },
   {
@@ -786,8 +786,8 @@
    },
    "needs": 8,
    "data": {
-    "path": "rivers/harriet-d264647138fd.json",
-    "sha256": "d264647138fdbfdbf8c1d84c8319d041d37306d72a22cda2c416fc4368795f60"
+    "path": "rivers/harriet-2f5775df21ae.json",
+    "sha256": "2f5775df21ae27213e377f4dc19710789633b8a0c01c7f735c230cd4b5c1fa67"
    },
    "land": {
     "path": "rivers/harriet-land-20c62c59f7ba.json",
@@ -801,8 +801,8 @@
    },
    "needs": 6,
    "data": {
-    "path": "rivers/oakgrovefork-db9a554c3da4.json",
-    "sha256": "db9a554c3da42d9e35999cc5d5a53816dbcc78a8ccf08c392d1bcac79254df04"
+    "path": "rivers/oakgrovefork-15d0b6a3ced7.json",
+    "sha256": "15d0b6a3ced70a0eb364817904362bc49b5fd206a3a63310f57cb9e69cff824a"
    },
    "land": {
     "path": "rivers/oakgrovefork-land-dee5a2ee8501.json",
@@ -816,8 +816,8 @@
    },
    "needs": 6,
    "data": {
-    "path": "rivers/collawash-250a6edb4a97.json",
-    "sha256": "250a6edb4a97af610fc5ca9c9ff0b6ce77dfb4effc82d3d0bca74bf2082e136d"
+    "path": "rivers/collawash-5e1502867bd0.json",
+    "sha256": "5e1502867bd07b577ae211216cd7d8a1ca4dc642fb2e10bc424d6759b4d4c61c"
    },
    "land": {
     "path": "rivers/collawash-land-85bfa83a6160.json",
@@ -831,8 +831,8 @@
    },
    "needs": 8,
    "data": {
-    "path": "rivers/timothy-43e65b01f1cf.json",
-    "sha256": "43e65b01f1cfe131b814cf9805987a97486d990212b18d36d2439c4b953047b6"
+    "path": "rivers/timothy-50bff926f13d.json",
+    "sha256": "50bff926f13d9e0147ebeabdc8ebd460e9dac20ad4919dcc62292b2d043b7c04"
    },
    "land": {
     "path": "rivers/timothy-land-63795908ea7b.json",
@@ -846,8 +846,8 @@
    },
    "needs": 8,
    "data": {
-    "path": "rivers/trillium-2dc42512a65e.json",
-    "sha256": "2dc42512a65e968c5587900f2d7900b2e0aefabd3dace2cdd668c7296be9d919"
+    "path": "rivers/trillium-4f9d87593870.json",
+    "sha256": "4f9d875938707ab6e9e2ac69ef4fd2ce6bfc0a6780c8902170abf558346bdb52"
    },
    "land": {
     "path": "rivers/trillium-land-1803e5c78788.json",
@@ -861,8 +861,8 @@
    },
    "needs": 6,
    "data": {
-    "path": "rivers/owyhee-2d4837718cae.json",
-    "sha256": "2d4837718cae38f9325dcce716a3287b98fbc145999ed00d7efb3bec80227caa"
+    "path": "rivers/owyhee-de8ad875a967.json",
+    "sha256": "de8ad875a967a972eb673e764c5d5afcb9fb368c46f384d49eeaa98073ea1f21"
    },
    "land": {
     "path": "rivers/owyhee-land-e27abff9daf0.json",
@@ -876,8 +876,8 @@
    },
    "needs": 6,
    "data": {
-    "path": "rivers/whiteriver-fee09b77e1f9.json",
-    "sha256": "fee09b77e1f97a333603185c0dfab497539ea71e067168a53ae2a9c5ea93f942"
+    "path": "rivers/whiteriver-e11a098c8c42.json",
+    "sha256": "e11a098c8c42b0b6a06419463730cd6b332663c7d2dde2159d30f46f20120fe8"
    }
   },
   {
@@ -887,8 +887,8 @@
    },
    "needs": 1,
    "data": {
-    "path": "rivers/sfmckenzie-91ab2cca3f81.json",
-    "sha256": "91ab2cca3f8174e05b02e97975802e4de18a1fc11ab42f7e69b71504dee2e34d"
+    "path": "rivers/sfmckenzie-51b4e6e945bb.json",
+    "sha256": "51b4e6e945bbc2233a4d577718e6621261e1b10d3feb04747f13e0577f1d86c5"
    }
   },
   {
@@ -898,8 +898,8 @@
    },
    "needs": 1,
    "data": {
-    "path": "rivers/williamson-8f6d0836456e.json",
-    "sha256": "8f6d0836456e7e03a16f7b22b6bf77d6fb715135347f355204e7513160b3105f"
+    "path": "rivers/williamson-8b7dae6efe61.json",
+    "sha256": "8b7dae6efe61f6d522a565948c1a1d5bda04e3aefb71a04bcbe80bc717fa4b81"
    }
   },
   {
@@ -909,8 +909,8 @@
    },
    "needs": 1,
    "data": {
-    "path": "rivers/uppersfmckenzie-12342b2fba32.json",
-    "sha256": "12342b2fba32bd6c411997c2498715463f99bf1215fbb8bf40a9fb4fd86adea8"
+    "path": "rivers/uppersfmckenzie-5fec96a0ee05.json",
+    "sha256": "5fec96a0ee0508310d8dee5c2e79fd880d2343d604741fc2b53756ba70a179ec"
    },
    "land": {
     "path": "rivers/uppersfmckenzie-land-21ff9776813d.json",
@@ -924,8 +924,8 @@
    },
    "needs": 1,
    "data": {
-    "path": "rivers/wood-302908142ffb.json",
-    "sha256": "302908142ffb51fc2ad78ff4090d70c26b84aa622d65d0ccb28f5d94eab45fc0"
+    "path": "rivers/wood-23939e10c83c.json",
+    "sha256": "23939e10c83c5a1169bb29083680f6617dcc80def61cff572b652037ee0c8c0d"
    },
    "land": {
     "path": "rivers/wood-land-5ab2c7b278aa.json",
@@ -939,8 +939,8 @@
    },
    "needs": 1,
    "data": {
-    "path": "rivers/sprague-565f35511d9c.json",
-    "sha256": "565f35511d9c85680548ea907b27c3e787b9e897f9b45eef30d059f2fd8994b7"
+    "path": "rivers/sprague-9a70576e1e78.json",
+    "sha256": "9a70576e1e784d6e4b2869d809e89463de86832a488256c9d4a092dc5eadbba3"
    },
    "land": {
     "path": "rivers/sprague-land-1cbb647a3a65.json",
@@ -954,8 +954,8 @@
    },
    "needs": 4,
    "data": {
-    "path": "rivers/klamath-0f8851d2ef64.json",
-    "sha256": "0f8851d2ef6437b38e30babc43811b8ff9ee2acf1e7f914c3fef1e9eca98d9f0"
+    "path": "rivers/klamath-632c7df4af47.json",
+    "sha256": "632c7df4af4767f53c0a5581dff6b585a302d0c17569d23016cbe79aabaf73bf"
    },
    "land": {
     "path": "rivers/klamath-land-50df94ac6000.json",
@@ -969,12 +969,144 @@
    },
    "needs": 4,
    "data": {
-    "path": "rivers/blitzen-30081c5d0572.json",
-    "sha256": "30081c5d057208c9ad40e45b86301b93c5ab2c9ef3e93b4ee5fd33505dc784f8"
+    "path": "rivers/blitzen-0161e081c457.json",
+    "sha256": "0161e081c4574392a9bff3265f92a413ac65379bfff770c5995ff96023bfa3d5"
    },
    "land": {
     "path": "rivers/blitzen-land-ce0c06d60dc3.json",
     "sha256": "ce0c06d60dc3aad422d3a1f12d0b50e362e26c02e2cab0791cf8651222c4726e"
+   }
+  }
+ ],
+ "streams": [
+  {
+   "id": "streams-clackamas",
+   "rivers": {
+    "bedfordcreeknorthclackamas": "Bedford Creek",
+    "boyercreeknorthclackamas": "Boyer Creek",
+    "buckeyecreekcollawash": "Buckeye Creek",
+    "clearcreekclackamas": "Clear Creek",
+    "cripplecreekclackamas": "Cripple Creek",
+    "cubcreekclackamas": "Cub Creek",
+    "fawncreekclackamas": "Fawn Creek",
+    "fishcreekclackamas": "Fish Creek",
+    "hotspringsforkcollawash": "Hot Springs Fork",
+    "huntercreekclackamas": "Hunter Creek",
+    "lemiticreekclackamas": "Lemiti Creek",
+    "lowecreekclackamas": "Lowe Creek",
+    "memaloosecreeksouthclackamas": "Memaloose Creek",
+    "northforkclackamasriverclackamas": "North Fork Clackamas River",
+    "northforkeaglecreekeagle": "North Fork Eagle Creek",
+    "peavinecreekoakgroveclackamas": "Peavine Creek",
+    "rhododendroncreekclackamas": "Rhododendron Creek",
+    "roaringriverclackamas": "Roaring River",
+    "shellrockcreekoakgroveclackamas": "Shellrock Creek",
+    "southforkclackamasriverclackamas": "South Fork Clackamas River",
+    "southforkeaglecreekeagle": "South Fork Eagle Creek",
+    "southforkroaringriverroaring": "South Fork Roaring River",
+    "squirrelcreekclackamas": "Squirrel Creek",
+    "stonecreekoakgroveclackamas": "Stone Creek",
+    "troutcreekclackamas": "Trout Creek",
+    "washcreekfish": "Wash Creek"
+   },
+   "needs": 9,
+   "data": {
+    "path": "rivers/streams-clackamas-3d7e200a8788.json",
+    "sha256": "3d7e200a8788d49b04331ec31101fb40b3daf45bd96e32ab53738d0099d49aab"
+   }
+  },
+  {
+   "id": "streams-hood",
+   "rivers": {
+    "bearcreekmiddlehood": "Bear Creek",
+    "clarkcreekeasthood": "Clark Creek",
+    "coebranchclearbranch": "Coe Branch",
+    "coldspringcreekeasthood": "Cold Spring Creek",
+    "dogrivereasthood": "Dog River",
+    "eastforkhoodriverhood": "East Fork Hood River",
+    "evanscreekeasthood": "Evans Creek",
+    "meadowscreekeasthood": "Meadows Creek",
+    "middleforkfivemilecreekfivemile": "Middle Fork Fivemile Creek",
+    "middleforkhoodrivereasthood": "Middle Fork Hood River",
+    "northforkmillcreekmill": "North Fork Mill Creek",
+    "polalliecreekeasthood": "Polallie Creek",
+    "tonycreekmiddlehood": "Tony Creek",
+    "westforknealcreekneal": "West Fork Neal Creek"
+   },
+   "needs": 9,
+   "data": {
+    "path": "rivers/streams-hood-6a985a131ace.json",
+    "sha256": "6a985a131ace50a6ff4e4030c09450e7eea05d83191c4573de4d6438164feb0a"
+   }
+  },
+  {
+   "id": "streams-molalla",
+   "rivers": {
+    "campcreektablerock": "Camp Creek",
+    "canyoncreekmilk": "Canyon Creek",
+    "deadhorsecanyoncreeknorthmolalla": "Dead Horse Canyon Creek",
+    "gawleycreekmolalla": "Gawley Creek",
+    "lukenscreeknorthmolalla": "Lukens Creek",
+    "tablerockforkmolalla": "Table Rock Fork"
+   },
+   "needs": 9,
+   "data": {
+    "path": "rivers/streams-molalla-741b1d4ca22f.json",
+    "sha256": "741b1d4ca22f5e90eb665a5005af6e9f8bb7bed3c0efe8bd609fcf62eb6b5eec"
+   }
+  },
+  {
+   "id": "streams-sandy",
+   "rivers": {
+    "aldercreeksandy": "Alder Creek",
+    "bouldercreeksalmon": "Boulder Creek",
+    "bridalveilcreekcolumbia": "Bridal Veil Creek",
+    "campcreekzigzag": "Camp Creek",
+    "castcreeklost": "Cast Creek",
+    "cedarcreeksandy": "Cedar Creek",
+    "cheeneycreeksalmon": "Cheeney Creek",
+    "clearcreeksandy": "Clear Creek",
+    "clearforksandy": "Clear Fork",
+    "drawcreeksalmon": "Draw Creek",
+    "henrycreekzigzag": "Henry Creek",
+    "linneycreekdraw": "Linney Creek",
+    "lostcreeksandy": "Lost Creek",
+    "mackhallcreeksouthsalmon": "Mack Hall Creek",
+    "mudcreeksalmon": "Mud Creek",
+    "muddyforksandy": "Muddy Fork",
+    "salmonriversandy": "Salmon River",
+    "southforksalmonriversalmon": "South Fork Salmon River",
+    "stillcreekzigzag": "Still Creek",
+    "windcreekcamp": "Wind Creek",
+    "zigzagriversandy": "Zigzag River"
+   },
+   "needs": 9,
+   "data": {
+    "path": "rivers/streams-sandy-41d992b4b466.json",
+    "sha256": "41d992b4b46676435337445e4251759631e26b78f53c69468a54b32a8b4d448a"
+   }
+  },
+  {
+   "id": "streams-whiteriver",
+   "rivers": {
+    "badgercreektygh": "Badger Creek",
+    "barlowcreekwhite": "Barlow Creek",
+    "bouldercreekwhite": "Boulder Creek",
+    "clearcreekwhite": "Clear Creek",
+    "gatecreekrock": "Gate Creek",
+    "ironcreekwhite": "Iron Creek",
+    "jordancreektygh": "Jordan Creek",
+    "littlebadgercreekbadger": "Little Badger Creek",
+    "rockcreekwhite": "Rock Creek",
+    "southforkgatecreekgate": "South Fork Gate Creek",
+    "souvacreekgate": "Souva Creek",
+    "threemilecreekwhite": "Threemile Creek",
+    "tyghcreekwhite": "Tygh Creek"
+   },
+   "needs": 9,
+   "data": {
+    "path": "rivers/streams-whiteriver-15bbbfc14645.json",
+    "sha256": "15bbbfc14645091fa1cccbd3c76fdd04d2e2b87a2451051b6127b87842fdaa3c"
    }
   }
  ]
