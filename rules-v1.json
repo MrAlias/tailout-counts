@@ -1,6 +1,6 @@
 {
  "format": 1,
- "revision": 31,
+ "revision": 33,
  "checked": "2027-01-01",
  "books": [
   {
@@ -20472,6 +20472,1608 @@
       }
      }
     },
+    "bearcreekmiddlehood1": {
+     "name": "Bear Creek",
+     "zone": "Central",
+     "species": {
+      "steelhead": {
+       "seasons": [],
+       "text": "Closed all year for salmon and steelhead."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "Catch and release, artificial flies and lures only. Do not fish for bull trout, and release any you hook."
+      }
+     }
+    },
+    "clarkcreekeasthood1": {
+     "name": "Clark Creek",
+     "zone": "Central",
+     "species": {
+      "steelhead": {
+       "seasons": [],
+       "text": "Closed all year for salmon and steelhead."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "Catch and release, artificial flies and lures only. Do not fish for bull trout, and release any you hook."
+      }
+     }
+    },
+    "coebranchclearbranch1": {
+     "name": "Coe Branch",
+     "zone": "Central",
+     "species": {
+      "steelhead": {
+       "seasons": [],
+       "text": "Closed all year for salmon and steelhead."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "Catch and release, artificial flies and lures only. Do not fish for bull trout, and release any you hook."
+      }
+     }
+    },
+    "coldspringcreekeasthood1": {
+     "name": "Cold Spring Creek",
+     "zone": "Central",
+     "species": {
+      "steelhead": {
+       "seasons": [],
+       "text": "Closed all year for salmon and steelhead."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "Catch and release, artificial flies and lures only. Do not fish for bull trout, and release any you hook."
+      }
+     }
+    },
+    "dogrivereasthood1": {
+     "name": "Dog River",
+     "zone": "Central",
+     "species": {
+      "steelhead": {
+       "seasons": [],
+       "text": "Closed all year for salmon and steelhead."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "Catch and release, artificial flies and lures only. Do not fish for bull trout, and release any you hook."
+      }
+     }
+    },
+    "eastforkhoodriverhood1": {
+     "name": "East Fork Hood River",
+     "zone": "Central",
+     "species": {
+      "steelhead": {
+       "seasons": [],
+       "text": "Closed all year for salmon and steelhead."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "Catch and release, artificial flies and lures only. Do not fish for bull trout, and release any you hook."
+      }
+     }
+    },
+    "evanscreekeasthood1": {
+     "name": "Evans Creek",
+     "zone": "Central",
+     "species": {
+      "steelhead": {
+       "seasons": [],
+       "text": "Closed all year for salmon and steelhead."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "Catch and release, artificial flies and lures only. Do not fish for bull trout, and release any you hook."
+      }
+     }
+    },
+    "meadowscreekeasthood1": {
+     "name": "Meadows Creek",
+     "zone": "Central",
+     "species": {
+      "steelhead": {
+       "seasons": [],
+       "text": "Closed all year for salmon and steelhead."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "Catch and release, artificial flies and lures only. Do not fish for bull trout, and release any you hook."
+      }
+     }
+    },
+    "middleforkfivemilecreekfivemile1": {
+     "name": "Middle Fork Fivemile Creek",
+     "zone": "Central",
+     "species": {
+      "steelhead": {
+       "seasons": [],
+       "text": "Closed all year for salmon and steelhead."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "Catch and release, artificial flies and lures only. Do not fish for bull trout, and release any you hook."
+      }
+     }
+    },
+    "middleforkhoodrivereasthood1": {
+     "name": "Middle Fork Hood River",
+     "zone": "Central",
+     "species": {
+      "steelhead": {
+       "seasons": [],
+       "text": "Closed all year for salmon and steelhead."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "Catch and release, artificial flies and lures only. Do not fish for bull trout, and release any you hook."
+      }
+     }
+    },
+    "northforkmillcreekmill1": {
+     "name": "North Fork Mill Creek",
+     "zone": "Central",
+     "species": {
+      "steelhead": {
+       "seasons": [],
+       "text": "Closed all year for salmon and steelhead."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "Catch and release, artificial flies and lures only. Do not fish for bull trout, and release any you hook."
+      }
+     }
+    },
+    "polalliecreekeasthood1": {
+     "name": "Polallie Creek",
+     "zone": "Central",
+     "species": {
+      "steelhead": {
+       "seasons": [],
+       "text": "Closed all year for salmon and steelhead."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "Catch and release, artificial flies and lures only. Do not fish for bull trout, and release any you hook."
+      }
+     }
+    },
+    "tonycreekmiddlehood1": {
+     "name": "Tony Creek",
+     "zone": "Central",
+     "species": {
+      "steelhead": {
+       "seasons": [],
+       "text": "Closed all year for salmon and steelhead."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "Catch and release, artificial flies and lures only. Do not fish for bull trout, and release any you hook."
+      }
+     }
+    },
+    "westforknealcreekneal1": {
+     "name": "West Fork Neal Creek",
+     "zone": "Central",
+     "species": {
+      "steelhead": {
+       "seasons": [],
+       "text": "Closed all year for salmon and steelhead."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "Catch and release, artificial flies and lures only. Do not fish for bull trout, and release any you hook."
+      }
+     }
+    },
+    "badgercreektygh1": {
+     "name": "Badger Creek",
+     "zone": "Central",
+     "species": {
+      "steelhead": {
+       "seasons": [],
+       "text": "Closed all year for salmon and steelhead. The falls stop them anyway."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "2 trout a day, 8 inch minimum, artificial flies and lures only. A rainbow over 20 inches counts as a steelhead, so release it. The book sets no limit on brook or brown trout in streams. Do not fish for bull trout, and release any you hook."
+      }
+     }
+    },
+    "barlowcreekwhite1": {
+     "name": "Barlow Creek",
+     "zone": "Central",
+     "species": {
+      "steelhead": {
+       "seasons": [],
+       "text": "Closed all year for salmon and steelhead. The falls stop them anyway."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "2 trout a day, 8 inch minimum, artificial flies and lures only. A rainbow over 20 inches counts as a steelhead, so release it. The book sets no limit on brook or brown trout in streams. Do not fish for bull trout, and release any you hook."
+      }
+     }
+    },
+    "bouldercreekwhite1": {
+     "name": "Boulder Creek",
+     "zone": "Central",
+     "species": {
+      "steelhead": {
+       "seasons": [],
+       "text": "Closed all year for salmon and steelhead. The falls stop them anyway."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "2 trout a day, 8 inch minimum, artificial flies and lures only. A rainbow over 20 inches counts as a steelhead, so release it. The book sets no limit on brook or brown trout in streams. Do not fish for bull trout, and release any you hook."
+      }
+     }
+    },
+    "clearcreekwhite1": {
+     "name": "Clear Creek, below the reservation",
+     "zone": "Central",
+     "species": {
+      "steelhead": {
+       "seasons": [],
+       "text": "Closed all year for salmon and steelhead. The falls stop them anyway."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "2 trout a day, 8 inch minimum, artificial flies and lures only. A rainbow over 20 inches counts as a steelhead, so release it. The book sets no limit on brook or brown trout in streams. Do not fish for bull trout, and release any you hook."
+      }
+     }
+    },
+    "clearcreekwhite2": {
+     "name": "Clear Creek, on the reservation",
+     "zone": "Central",
+     "species": {
+      "steelhead": {
+       "seasons": [],
+       "text": "Treat it as closed. The bank is on a reservation, where the tribe sets the rules and Tailout does not have them."
+      },
+      "trout": {
+       "seasons": [],
+       "text": "Treat it as closed. The bank is on a reservation, where the tribe sets the rules and Tailout does not have them."
+      }
+     }
+    },
+    "clearcreekwhite3": {
+     "name": "Clear Creek, above the reservation",
+     "zone": "Central",
+     "species": {
+      "steelhead": {
+       "seasons": [],
+       "text": "Closed all year for salmon and steelhead. The falls stop them anyway."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "2 trout a day, 8 inch minimum, artificial flies and lures only. A rainbow over 20 inches counts as a steelhead, so release it. The book sets no limit on brook or brown trout in streams. Do not fish for bull trout, and release any you hook."
+      }
+     }
+    },
+    "gatecreekrock1": {
+     "name": "Gate Creek",
+     "zone": "Central",
+     "species": {
+      "steelhead": {
+       "seasons": [],
+       "text": "Closed all year for salmon and steelhead. The falls stop them anyway."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "2 trout a day, 8 inch minimum, artificial flies and lures only. A rainbow over 20 inches counts as a steelhead, so release it. The book sets no limit on brook or brown trout in streams. Do not fish for bull trout, and release any you hook."
+      }
+     }
+    },
+    "ironcreekwhite1": {
+     "name": "Iron Creek",
+     "zone": "Central",
+     "species": {
+      "steelhead": {
+       "seasons": [],
+       "text": "Closed all year for salmon and steelhead. The falls stop them anyway."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "2 trout a day, 8 inch minimum, artificial flies and lures only. A rainbow over 20 inches counts as a steelhead, so release it. The book sets no limit on brook or brown trout in streams. Do not fish for bull trout, and release any you hook."
+      }
+     }
+    },
+    "jordancreektygh1": {
+     "name": "Jordan Creek",
+     "zone": "Central",
+     "species": {
+      "steelhead": {
+       "seasons": [],
+       "text": "Closed all year for salmon and steelhead. The falls stop them anyway."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "2 trout a day, 8 inch minimum, artificial flies and lures only. A rainbow over 20 inches counts as a steelhead, so release it. The book sets no limit on brook or brown trout in streams. Do not fish for bull trout, and release any you hook."
+      }
+     }
+    },
+    "littlebadgercreekbadger1": {
+     "name": "Little Badger Creek",
+     "zone": "Central",
+     "species": {
+      "steelhead": {
+       "seasons": [],
+       "text": "Closed all year for salmon and steelhead. The falls stop them anyway."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "2 trout a day, 8 inch minimum, artificial flies and lures only. A rainbow over 20 inches counts as a steelhead, so release it. The book sets no limit on brook or brown trout in streams. Do not fish for bull trout, and release any you hook."
+      }
+     }
+    },
+    "rockcreekwhite1": {
+     "name": "Rock Creek",
+     "zone": "Central",
+     "species": {
+      "steelhead": {
+       "seasons": [],
+       "text": "Closed all year for salmon and steelhead. The falls stop them anyway."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "2 trout a day, 8 inch minimum, artificial flies and lures only. A rainbow over 20 inches counts as a steelhead, so release it. The book sets no limit on brook or brown trout in streams. Do not fish for bull trout, and release any you hook."
+      }
+     }
+    },
+    "southforkgatecreekgate1": {
+     "name": "South Fork Gate Creek",
+     "zone": "Central",
+     "species": {
+      "steelhead": {
+       "seasons": [],
+       "text": "Closed all year for salmon and steelhead. The falls stop them anyway."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "2 trout a day, 8 inch minimum, artificial flies and lures only. A rainbow over 20 inches counts as a steelhead, so release it. The book sets no limit on brook or brown trout in streams. Do not fish for bull trout, and release any you hook."
+      }
+     }
+    },
+    "souvacreekgate1": {
+     "name": "Souva Creek",
+     "zone": "Central",
+     "species": {
+      "steelhead": {
+       "seasons": [],
+       "text": "Closed all year for salmon and steelhead. The falls stop them anyway."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "2 trout a day, 8 inch minimum, artificial flies and lures only. A rainbow over 20 inches counts as a steelhead, so release it. The book sets no limit on brook or brown trout in streams. Do not fish for bull trout, and release any you hook."
+      }
+     }
+    },
+    "threemilecreekwhite1": {
+     "name": "Threemile Creek",
+     "zone": "Central",
+     "species": {
+      "steelhead": {
+       "seasons": [],
+       "text": "Closed all year for salmon and steelhead. The falls stop them anyway."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "2 trout a day, 8 inch minimum, artificial flies and lures only. A rainbow over 20 inches counts as a steelhead, so release it. The book sets no limit on brook or brown trout in streams. Do not fish for bull trout, and release any you hook."
+      }
+     }
+    },
+    "tyghcreekwhite1": {
+     "name": "Tygh Creek",
+     "zone": "Central",
+     "species": {
+      "steelhead": {
+       "seasons": [],
+       "text": "Closed all year for salmon and steelhead. The falls stop them anyway."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "01-01",
+         "12-31"
+        ]
+       ],
+       "text": "2 trout a day, 8 inch minimum, artificial flies and lures only. A rainbow over 20 inches counts as a steelhead, so release it. The book sets no limit on brook or brown trout in streams. Do not fish for bull trout, and release any you hook."
+      }
+     }
+    },
+    "bedfordcreeknorthclackamas1": {
+     "name": "Bedford Creek",
+     "zone": "Willamette",
+     "species": {
+      "steelhead": {
+       "seasons": [],
+       "text": "Closed all year for salmon and steelhead."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "Catch and release, artificial flies and lures only. The book sets no limit on brook or brown trout in streams. Do not fish for bull trout, and release any you hook."
+      }
+     }
+    },
+    "boyercreeknorthclackamas1": {
+     "name": "Boyer Creek",
+     "zone": "Willamette",
+     "species": {
+      "steelhead": {
+       "seasons": [],
+       "text": "Closed all year for salmon and steelhead."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "Catch and release, artificial flies and lures only. The book sets no limit on brook or brown trout in streams. Do not fish for bull trout, and release any you hook."
+      }
+     }
+    },
+    "buckeyecreekcollawash1": {
+     "name": "Buckeye Creek",
+     "zone": "Willamette",
+     "species": {
+      "steelhead": {
+       "seasons": [],
+       "text": "Closed all year for salmon and steelhead."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "Catch and release, artificial flies and lures only. The book sets no limit on brook or brown trout in streams. Do not fish for bull trout, and release any you hook."
+      }
+     }
+    },
+    "clearcreekclackamas1": {
+     "name": "Clear Creek",
+     "zone": "Willamette",
+     "species": {
+      "steelhead": {
+       "seasons": [],
+       "text": "Closed all year for salmon and steelhead."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "Catch and release, artificial flies and lures only. The book sets no limit on brook or brown trout in streams. Do not fish for bull trout, and release any you hook."
+      }
+     }
+    },
+    "cripplecreekclackamas1": {
+     "name": "Cripple Creek",
+     "zone": "Willamette",
+     "species": {
+      "steelhead": {
+       "seasons": [],
+       "text": "Closed all year for salmon and steelhead."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "Catch and release, artificial flies and lures only. The book sets no limit on brook or brown trout in streams. Do not fish for bull trout, and release any you hook."
+      }
+     }
+    },
+    "cubcreekclackamas1": {
+     "name": "Cub Creek",
+     "zone": "Willamette",
+     "species": {
+      "steelhead": {
+       "seasons": [],
+       "text": "Closed all year for salmon and steelhead."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "Catch and release, artificial flies and lures only. The book sets no limit on brook or brown trout in streams. Do not fish for bull trout, and release any you hook."
+      }
+     }
+    },
+    "fawncreekclackamas1": {
+     "name": "Fawn Creek",
+     "zone": "Willamette",
+     "species": {
+      "steelhead": {
+       "seasons": [],
+       "text": "Closed all year for salmon and steelhead."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "Catch and release, artificial flies and lures only. The book sets no limit on brook or brown trout in streams. Do not fish for bull trout, and release any you hook."
+      }
+     }
+    },
+    "fishcreekclackamas1": {
+     "name": "Fish Creek",
+     "zone": "Willamette",
+     "species": {
+      "steelhead": {
+       "seasons": [],
+       "text": "Closed all year for salmon and steelhead."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "Catch and release, artificial flies and lures only. The book sets no limit on brook or brown trout in streams. Do not fish for bull trout, and release any you hook."
+      }
+     }
+    },
+    "hotspringsforkcollawash1": {
+     "name": "Hot Springs Fork",
+     "zone": "Willamette",
+     "species": {
+      "steelhead": {
+       "seasons": [],
+       "text": "Closed all year for salmon and steelhead."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "Catch and release, artificial flies and lures only. The book sets no limit on brook or brown trout in streams. Do not fish for bull trout, and release any you hook."
+      }
+     }
+    },
+    "huntercreekclackamas1": {
+     "name": "Hunter Creek",
+     "zone": "Willamette",
+     "species": {
+      "steelhead": {
+       "seasons": [],
+       "text": "Closed all year for salmon and steelhead."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "Catch and release, artificial flies and lures only. The book sets no limit on brook or brown trout in streams. Do not fish for bull trout, and release any you hook."
+      }
+     }
+    },
+    "lemiticreekclackamas1": {
+     "name": "Lemiti Creek",
+     "zone": "Willamette",
+     "species": {
+      "steelhead": {
+       "seasons": [],
+       "text": "Closed all year for salmon and steelhead."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "Catch and release, artificial flies and lures only. The book sets no limit on brook or brown trout in streams. Do not fish for bull trout, and release any you hook."
+      }
+     }
+    },
+    "lowecreekclackamas1": {
+     "name": "Lowe Creek",
+     "zone": "Willamette",
+     "species": {
+      "steelhead": {
+       "seasons": [],
+       "text": "Closed all year for salmon and steelhead."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "Catch and release, artificial flies and lures only. The book sets no limit on brook or brown trout in streams. Do not fish for bull trout, and release any you hook."
+      }
+     }
+    },
+    "memaloosecreeksouthclackamas1": {
+     "name": "Memaloose Creek",
+     "zone": "Willamette",
+     "species": {
+      "steelhead": {
+       "seasons": [],
+       "text": "Closed all year for salmon and steelhead."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "Catch and release, artificial flies and lures only. The book sets no limit on brook or brown trout in streams. Do not fish for bull trout, and release any you hook."
+      }
+     }
+    },
+    "northforkclackamasriverclackamas1": {
+     "name": "North Fork Clackamas River",
+     "zone": "Willamette",
+     "species": {
+      "steelhead": {
+       "seasons": [],
+       "text": "Closed all year for salmon and steelhead."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "Catch and release, artificial flies and lures only. The book sets no limit on brook or brown trout in streams. Do not fish for bull trout, and release any you hook."
+      }
+     }
+    },
+    "northforkeaglecreekeagle1": {
+     "name": "North Fork Eagle Creek",
+     "zone": "Willamette",
+     "species": {
+      "steelhead": {
+       "seasons": [],
+       "text": "Closed all year for salmon and steelhead."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "Catch and release, artificial flies and lures only. The book sets no limit on brook or brown trout in streams. Do not fish for bull trout, and release any you hook."
+      }
+     }
+    },
+    "peavinecreekoakgroveclackamas1": {
+     "name": "Peavine Creek",
+     "zone": "Willamette",
+     "species": {
+      "steelhead": {
+       "seasons": [],
+       "text": "Closed all year for salmon and steelhead."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "2 trout a day, 8 inch minimum, artificial flies and lures only. Keep only 1 over 20 inches a day. A rainbow over 20 inches counts as a steelhead, so release it. The book sets no limit on brook or brown trout in streams. Do not fish for bull trout, and release any you hook."
+      }
+     }
+    },
+    "rhododendroncreekclackamas1": {
+     "name": "Rhododendron Creek",
+     "zone": "Willamette",
+     "species": {
+      "steelhead": {
+       "seasons": [],
+       "text": "Closed all year for salmon and steelhead."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "Catch and release, artificial flies and lures only. The book sets no limit on brook or brown trout in streams. Do not fish for bull trout, and release any you hook."
+      }
+     }
+    },
+    "roaringriverclackamas1": {
+     "name": "Roaring River",
+     "zone": "Willamette",
+     "species": {
+      "steelhead": {
+       "seasons": [],
+       "text": "Closed all year for salmon and steelhead."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "Catch and release, artificial flies and lures only. The book sets no limit on brook or brown trout in streams. Do not fish for bull trout, and release any you hook."
+      }
+     }
+    },
+    "shellrockcreekoakgroveclackamas1": {
+     "name": "Shellrock Creek",
+     "zone": "Willamette",
+     "species": {
+      "steelhead": {
+       "seasons": [],
+       "text": "Closed all year for salmon and steelhead."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "2 trout a day, 8 inch minimum, artificial flies and lures only. Keep only 1 over 20 inches a day. A rainbow over 20 inches counts as a steelhead, so release it. The book sets no limit on brook or brown trout in streams. Do not fish for bull trout, and release any you hook."
+      }
+     }
+    },
+    "southforkclackamasriverclackamas1": {
+     "name": "South Fork Clackamas River",
+     "zone": "Willamette",
+     "species": {
+      "steelhead": {
+       "seasons": [],
+       "text": "Closed all year for salmon and steelhead."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "Catch and release, artificial flies and lures only. The book sets no limit on brook or brown trout in streams. Do not fish for bull trout, and release any you hook."
+      }
+     }
+    },
+    "southforkeaglecreekeagle1": {
+     "name": "South Fork Eagle Creek",
+     "zone": "Willamette",
+     "species": {
+      "steelhead": {
+       "seasons": [],
+       "text": "Closed all year for salmon and steelhead."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "Catch and release, artificial flies and lures only. The book sets no limit on brook or brown trout in streams. Do not fish for bull trout, and release any you hook."
+      }
+     }
+    },
+    "southforkroaringriverroaring1": {
+     "name": "South Fork Roaring River",
+     "zone": "Willamette",
+     "species": {
+      "steelhead": {
+       "seasons": [],
+       "text": "Closed all year for salmon and steelhead."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "Catch and release, artificial flies and lures only. The book sets no limit on brook or brown trout in streams. Do not fish for bull trout, and release any you hook."
+      }
+     }
+    },
+    "squirrelcreekclackamas1": {
+     "name": "Squirrel Creek",
+     "zone": "Willamette",
+     "species": {
+      "steelhead": {
+       "seasons": [],
+       "text": "Closed all year for salmon and steelhead."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "Catch and release, artificial flies and lures only. The book sets no limit on brook or brown trout in streams. Do not fish for bull trout, and release any you hook."
+      }
+     }
+    },
+    "stonecreekoakgroveclackamas1": {
+     "name": "Stone Creek",
+     "zone": "Willamette",
+     "species": {
+      "steelhead": {
+       "seasons": [],
+       "text": "Closed all year for salmon and steelhead."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "2 trout a day, 8 inch minimum, artificial flies and lures only. Keep only 1 over 20 inches a day. A rainbow over 20 inches counts as a steelhead, so release it. The book sets no limit on brook or brown trout in streams. Do not fish for bull trout, and release any you hook."
+      }
+     }
+    },
+    "troutcreekclackamas1": {
+     "name": "Trout Creek",
+     "zone": "Willamette",
+     "species": {
+      "steelhead": {
+       "seasons": [],
+       "text": "Closed all year for salmon and steelhead."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "Catch and release, artificial flies and lures only. The book sets no limit on brook or brown trout in streams. Do not fish for bull trout, and release any you hook."
+      }
+     }
+    },
+    "washcreekfish1": {
+     "name": "Wash Creek",
+     "zone": "Willamette",
+     "species": {
+      "steelhead": {
+       "seasons": [],
+       "text": "Closed all year for salmon and steelhead."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "Catch and release, artificial flies and lures only. The book sets no limit on brook or brown trout in streams. Do not fish for bull trout, and release any you hook."
+      }
+     }
+    },
+    "campcreektablerock1": {
+     "name": "Camp Creek",
+     "zone": "Willamette",
+     "species": {
+      "steelhead": {
+       "seasons": [],
+       "text": "Closed all year for salmon and steelhead."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "Catch and release, artificial flies and lures only. The book sets no limit on brook or brown trout in streams. Do not fish for bull trout, and release any you hook."
+      }
+     }
+    },
+    "canyoncreekmilk1": {
+     "name": "Canyon Creek",
+     "zone": "Willamette",
+     "species": {
+      "steelhead": {
+       "seasons": [],
+       "text": "Closed all year for salmon and steelhead."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "Catch and release, artificial flies and lures only. The book sets no limit on brook or brown trout in streams. Do not fish for bull trout, and release any you hook."
+      }
+     }
+    },
+    "deadhorsecanyoncreeknorthmolalla1": {
+     "name": "Dead Horse Canyon Creek",
+     "zone": "Willamette",
+     "species": {
+      "steelhead": {
+       "seasons": [],
+       "text": "Closed all year for salmon and steelhead."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "Catch and release, artificial flies and lures only. The book sets no limit on brook or brown trout in streams. Do not fish for bull trout, and release any you hook."
+      }
+     }
+    },
+    "gawleycreekmolalla1": {
+     "name": "Gawley Creek",
+     "zone": "Willamette",
+     "species": {
+      "steelhead": {
+       "seasons": [],
+       "text": "Closed all year for salmon and steelhead."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "Catch and release, artificial flies and lures only. The book sets no limit on brook or brown trout in streams. Do not fish for bull trout, and release any you hook."
+      }
+     }
+    },
+    "lukenscreeknorthmolalla1": {
+     "name": "Lukens Creek",
+     "zone": "Willamette",
+     "species": {
+      "steelhead": {
+       "seasons": [],
+       "text": "Closed all year for salmon and steelhead."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "Catch and release, artificial flies and lures only. The book sets no limit on brook or brown trout in streams. Do not fish for bull trout, and release any you hook."
+      }
+     }
+    },
+    "tablerockforkmolalla1": {
+     "name": "Table Rock Fork",
+     "zone": "Willamette",
+     "species": {
+      "steelhead": {
+       "seasons": [],
+       "text": "Closed all year for salmon and steelhead."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "Catch and release, artificial flies and lures only. The book sets no limit on brook or brown trout in streams. Do not fish for bull trout, and release any you hook."
+      }
+     }
+    },
+    "aldercreeksandy1": {
+     "name": "Alder Creek",
+     "zone": "Willamette",
+     "species": {
+      "steelhead": {
+       "seasons": [],
+       "text": "Closed all year for salmon and steelhead."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "Catch and release, artificial flies and lures only. The book sets no limit on brook or brown trout in streams. Do not fish for bull trout, and release any you hook."
+      }
+     }
+    },
+    "bouldercreeksalmon1": {
+     "name": "Boulder Creek",
+     "zone": "Willamette",
+     "species": {
+      "steelhead": {
+       "seasons": [],
+       "text": "Closed all year for salmon and steelhead."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "Catch and release, artificial flies and lures only. The book sets no limit on brook or brown trout in streams. Do not fish for bull trout, and release any you hook."
+      }
+     }
+    },
+    "bridalveilcreekcolumbia1": {
+     "name": "Bridal Veil Creek, below the railroad",
+     "zone": "Willamette",
+     "species": {
+      "steelhead": {
+       "seasons": [],
+       "text": "Closed all year for salmon and steelhead."
+      },
+      "trout": {
+       "seasons": [],
+       "text": "Treat it as closed. Below the railroad the rules of the Columbia hold, and Tailout does not have them for this creek."
+      }
+     }
+    },
+    "bridalveilcreekcolumbia2": {
+     "name": "Bridal Veil Creek, above the railroad",
+     "zone": "Willamette",
+     "species": {
+      "steelhead": {
+       "seasons": [],
+       "text": "Closed all year for salmon and steelhead."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "Catch and release, artificial flies and lures only. The book sets no limit on brook or brown trout in streams. Do not fish for bull trout, and release any you hook."
+      }
+     }
+    },
+    "campcreekzigzag1": {
+     "name": "Camp Creek",
+     "zone": "Willamette",
+     "species": {
+      "steelhead": {
+       "seasons": [],
+       "text": "Closed all year for salmon and steelhead."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "Catch and release, artificial flies and lures only. The book sets no limit on brook or brown trout in streams. Do not fish for bull trout, and release any you hook."
+      }
+     }
+    },
+    "castcreeklost1": {
+     "name": "Cast Creek",
+     "zone": "Willamette",
+     "species": {
+      "steelhead": {
+       "seasons": [],
+       "text": "Closed all year for salmon and steelhead."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "Catch and release, artificial flies and lures only. The book sets no limit on brook or brown trout in streams. Do not fish for bull trout, and release any you hook."
+      }
+     }
+    },
+    "cedarcreeksandy1": {
+     "name": "Cedar Creek, mouth to above the hatchery intake",
+     "zone": "Willamette",
+     "note": "The closure ends at ODFW's markers, 100 ft above the hatchery's intake dam. The app's mile for them is an estimate, so look for the markers.",
+     "species": {
+      "steelhead": {
+       "seasons": [],
+       "text": "Closed all year."
+      },
+      "trout": {
+       "seasons": [],
+       "text": "Closed all year."
+      }
+     }
+    },
+    "cedarcreeksandy2": {
+     "name": "Cedar Creek, above the hatchery intake",
+     "zone": "Willamette",
+     "note": "The closure ends at ODFW's markers, 100 ft above the hatchery's intake dam. The app's mile for them is an estimate, so look for the markers.",
+     "species": {
+      "steelhead": {
+       "seasons": [],
+       "text": "Closed all year for salmon and steelhead."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "Catch and release, artificial flies and lures only. The book sets no limit on brook or brown trout in streams. Do not fish for bull trout, and release any you hook."
+      }
+     }
+    },
+    "cheeneycreeksalmon1": {
+     "name": "Cheeney Creek",
+     "zone": "Willamette",
+     "species": {
+      "steelhead": {
+       "seasons": [],
+       "text": "Closed all year for salmon and steelhead."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "Catch and release, artificial flies and lures only. The book sets no limit on brook or brown trout in streams. Do not fish for bull trout, and release any you hook."
+      }
+     }
+    },
+    "clearcreeksandy1": {
+     "name": "Clear Creek",
+     "zone": "Willamette",
+     "species": {
+      "steelhead": {
+       "seasons": [],
+       "text": "Closed all year for salmon and steelhead."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "Catch and release, artificial flies and lures only. The book sets no limit on brook or brown trout in streams. Do not fish for bull trout, and release any you hook."
+      }
+     }
+    },
+    "clearforksandy1": {
+     "name": "Clear Fork",
+     "zone": "Willamette",
+     "species": {
+      "steelhead": {
+       "seasons": [],
+       "text": "Closed all year for salmon and steelhead."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "Catch and release, artificial flies and lures only. The book sets no limit on brook or brown trout in streams. Do not fish for bull trout, and release any you hook."
+      }
+     }
+    },
+    "drawcreeksalmon1": {
+     "name": "Draw Creek",
+     "zone": "Willamette",
+     "species": {
+      "steelhead": {
+       "seasons": [],
+       "text": "Closed all year for salmon and steelhead."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "Catch and release, artificial flies and lures only. The book sets no limit on brook or brown trout in streams. Do not fish for bull trout, and release any you hook."
+      }
+     }
+    },
+    "henrycreekzigzag1": {
+     "name": "Henry Creek",
+     "zone": "Willamette",
+     "species": {
+      "steelhead": {
+       "seasons": [],
+       "text": "Closed all year for salmon and steelhead."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "Catch and release, artificial flies and lures only. The book sets no limit on brook or brown trout in streams. Do not fish for bull trout, and release any you hook."
+      }
+     }
+    },
+    "linneycreekdraw1": {
+     "name": "Linney Creek",
+     "zone": "Willamette",
+     "species": {
+      "steelhead": {
+       "seasons": [],
+       "text": "Closed all year for salmon and steelhead."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "Catch and release, artificial flies and lures only. The book sets no limit on brook or brown trout in streams. Do not fish for bull trout, and release any you hook."
+      }
+     }
+    },
+    "lostcreeksandy1": {
+     "name": "Lost Creek",
+     "zone": "Willamette",
+     "species": {
+      "steelhead": {
+       "seasons": [],
+       "text": "Closed all year for salmon and steelhead."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "Catch and release, artificial flies and lures only. The book sets no limit on brook or brown trout in streams. Do not fish for bull trout, and release any you hook."
+      }
+     }
+    },
+    "mackhallcreeksouthsalmon1": {
+     "name": "Mack Hall Creek",
+     "zone": "Willamette",
+     "species": {
+      "steelhead": {
+       "seasons": [],
+       "text": "Closed all year for salmon and steelhead."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "Catch and release, artificial flies and lures only. The book sets no limit on brook or brown trout in streams. Do not fish for bull trout, and release any you hook."
+      }
+     }
+    },
+    "mudcreeksalmon1": {
+     "name": "Mud Creek",
+     "zone": "Willamette",
+     "species": {
+      "steelhead": {
+       "seasons": [],
+       "text": "Closed all year for salmon and steelhead."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "Catch and release, artificial flies and lures only. The book sets no limit on brook or brown trout in streams. Do not fish for bull trout, and release any you hook."
+      }
+     }
+    },
+    "muddyforksandy1": {
+     "name": "Muddy Fork",
+     "zone": "Willamette",
+     "species": {
+      "steelhead": {
+       "seasons": [],
+       "text": "Closed all year for salmon and steelhead."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "Catch and release, artificial flies and lures only. The book sets no limit on brook or brown trout in streams. Do not fish for bull trout, and release any you hook."
+      }
+     }
+    },
+    "salmonriversandy1": {
+     "name": "Salmon River, mouth to Final Falls",
+     "zone": "Willamette",
+     "species": {
+      "steelhead": {
+       "seasons": [],
+       "text": "Closed all year for salmon and steelhead."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "Catch and release, artificial flies and lures only. The book sets no limit on brook or brown trout in streams. Do not fish for bull trout, and release any you hook."
+      }
+     }
+    },
+    "salmonriversandy2": {
+     "name": "Salmon River, above Final Falls",
+     "zone": "Willamette",
+     "species": {
+      "steelhead": {
+       "seasons": [],
+       "text": "Closed all year for salmon and steelhead."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "2 trout a day, 8 inch minimum, artificial flies and lures only. Keep only 1 over 20 inches a day. A rainbow over 20 inches counts as a steelhead, so release it. The book sets no limit on brook or brown trout in streams. Do not fish for bull trout, and release any you hook."
+      }
+     }
+    },
+    "southforksalmonriversalmon1": {
+     "name": "South Fork Salmon River",
+     "zone": "Willamette",
+     "species": {
+      "steelhead": {
+       "seasons": [],
+       "text": "Closed all year for salmon and steelhead."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "Catch and release, artificial flies and lures only. The book sets no limit on brook or brown trout in streams. Do not fish for bull trout, and release any you hook."
+      }
+     }
+    },
+    "stillcreekzigzag1": {
+     "name": "Still Creek",
+     "zone": "Willamette",
+     "species": {
+      "steelhead": {
+       "seasons": [],
+       "text": "Closed all year for salmon and steelhead."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "Catch and release, artificial flies and lures only. The book sets no limit on brook or brown trout in streams. Do not fish for bull trout, and release any you hook."
+      }
+     }
+    },
+    "windcreekcamp1": {
+     "name": "Wind Creek",
+     "zone": "Willamette",
+     "species": {
+      "steelhead": {
+       "seasons": [],
+       "text": "Closed all year for salmon and steelhead."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "Catch and release, artificial flies and lures only. The book sets no limit on brook or brown trout in streams. Do not fish for bull trout, and release any you hook."
+      }
+     }
+    },
+    "zigzagriversandy1": {
+     "name": "Zigzag River",
+     "zone": "Willamette",
+     "species": {
+      "steelhead": {
+       "seasons": [],
+       "text": "Closed all year for salmon and steelhead."
+      },
+      "trout": {
+       "seasons": [
+        [
+         "05-22",
+         "10-31"
+        ]
+       ],
+       "text": "Catch and release, artificial flies and lures only. The book sets no limit on brook or brown trout in streams. Do not fish for bull trout, and release any you hook."
+      }
+     }
+    },
     "c1": {
      "name": "Clackamas River, mouth to River Mill Dam",
      "zone": "Willamette",
@@ -26440,9 +28042,9 @@
    "river": "clackamas",
    "lo": 56,
    "hi": 68.8,
-   "text": "Closed after the 2026 Austin Fire. Forest Road 46 is open, but leaving it toward the river is prohibited. The order runs through December 31, 2026, or until the Forest Service changes it.",
+   "text": "Closed after the 2026 Austin Fire. Forest Road 46 is open, but leaving it toward the river is prohibited. The order's end date, December 31, 2026, has passed, but it may have been extended. Treat this water as closed until you have checked.",
    "url": "https://fs.usda.gov/r06/mthood/alerts/clackamas-river-rd-fire-closures",
-   "check": "The Forest Service may have extended or lifted the fire closure. Read the order before going."
+   "check": "Read the fire closure order or call the Clackamas River Ranger District before going."
   }
  ],
  "notices": [
@@ -26493,7 +28095,47 @@
    "lo": 0,
    "hi": 0.3,
    "short": "Land across Road 63 is closed",
-   "text": "The land east of Forest Road 63 at the mouth is closed after the 2026 Austin Fire. Stay on the river side of the road. The order ran through December 31, 2026, or until the Forest Service changes it, so read it before going.",
+   "text": "The land east of Forest Road 63 at the mouth is closed after the 2026 Austin Fire. Stay on the river side of the road. The order's end date, December 31, 2026, has passed, but it may have been extended. Treat that land as closed until you have checked.",
+   "url": "https://fs.usda.gov/r06/mthood/alerts/clackamas-river-rd-fire-closures"
+  },
+  {
+   "river": "coldspringcreekeasthood",
+   "lo": 0,
+   "hi": 1.5,
+   "short": "The trail along this creek is closed",
+   "text": "The Forest Service has closed the trail to Tamanawas Falls, its trailhead and the north part of the East Fork Trail, because the slope above is unstable. It expects that to last through March 31, 2027, so read the alert before you go.",
+   "url": "https://www.fs.usda.gov/r06/mthood/alerts/tamanawas-falls-trail-closed-due-instability-hazards"
+  },
+  {
+   "river": "eastforkhoodriverhood",
+   "lo": 16.9,
+   "hi": 17.9,
+   "short": "Part of the trail along this river is closed",
+   "text": "The Forest Service has closed the trail to Tamanawas Falls, its trailhead and the north part of the East Fork Trail, because the slope above is unstable. It expects that to last through March 31, 2027, so read the alert before you go.",
+   "url": "https://www.fs.usda.gov/r06/mthood/alerts/tamanawas-falls-trail-closed-due-instability-hazards"
+  },
+  {
+   "river": "lowecreekclackamas",
+   "lo": 0,
+   "hi": 4.3,
+   "short": "Forest Road 4670 is closed",
+   "text": "Forest Road 4670, whose side roads lead up to this creek, is closed after the 2026 Austin Fire, and so is the land beside Forest Road 46 below it. The order's end date, December 31, 2026, has passed, but it may have been extended. Treat the road and that land as closed until you have checked.",
+   "url": "https://fs.usda.gov/r06/mthood/alerts/clackamas-river-rd-fire-closures"
+  },
+  {
+   "river": "rhododendroncreekclackamas",
+   "lo": 0,
+   "hi": 4,
+   "short": "Forest Road 4670 is closed",
+   "text": "Forest Road 4670, whose side roads lead up to this creek, is closed after the 2026 Austin Fire, and so is the land beside Forest Road 46 below it. The order's end date, December 31, 2026, has passed, but it may have been extended. Treat the road and that land as closed until you have checked.",
+   "url": "https://fs.usda.gov/r06/mthood/alerts/clackamas-river-rd-fire-closures"
+  },
+  {
+   "river": "fawncreekclackamas",
+   "lo": 0,
+   "hi": 2.9,
+   "short": "Forest Road 4670 is closed",
+   "text": "Forest Road 4670, whose side roads lead up to this creek, is closed after the 2026 Austin Fire, and so is the land beside Forest Road 46 below it. The order's end date, December 31, 2026, has passed, but it may have been extended. Treat the road and that land as closed until you have checked.",
    "url": "https://fs.usda.gov/r06/mthood/alerts/clackamas-river-rd-fire-closures"
   }
  ],
@@ -27427,6 +29069,433 @@
    "blitzen",
    4.6,
    22.8
+  ]
+ },
+ "streamSpans": {
+  "bedfordcreeknorthclackamas1": [
+   "bedfordcreeknorthclackamas",
+   0,
+   3.3
+  ],
+  "boyercreeknorthclackamas1": [
+   "boyercreeknorthclackamas",
+   0,
+   3.1
+  ],
+  "buckeyecreekcollawash1": [
+   "buckeyecreekcollawash",
+   0,
+   3.3
+  ],
+  "clearcreekclackamas1": [
+   "clearcreekclackamas",
+   0,
+   30
+  ],
+  "cripplecreekclackamas1": [
+   "cripplecreekclackamas",
+   0,
+   4.3
+  ],
+  "cubcreekclackamas1": [
+   "cubcreekclackamas",
+   0,
+   6.7
+  ],
+  "fawncreekclackamas1": [
+   "fawncreekclackamas",
+   0,
+   2.9
+  ],
+  "fishcreekclackamas1": [
+   "fishcreekclackamas",
+   0,
+   13.3
+  ],
+  "hotspringsforkcollawash1": [
+   "hotspringsforkcollawash",
+   0,
+   14
+  ],
+  "huntercreekclackamas1": [
+   "huntercreekclackamas",
+   0,
+   4.4
+  ],
+  "lemiticreekclackamas1": [
+   "lemiticreekclackamas",
+   0,
+   4.9
+  ],
+  "lowecreekclackamas1": [
+   "lowecreekclackamas",
+   0,
+   4.3
+  ],
+  "memaloosecreeksouthclackamas1": [
+   "memaloosecreeksouthclackamas",
+   0,
+   8.6
+  ],
+  "northforkclackamasriverclackamas1": [
+   "northforkclackamasriverclackamas",
+   0,
+   14.3
+  ],
+  "northforkeaglecreekeagle1": [
+   "northforkeaglecreekeagle",
+   0,
+   13.8
+  ],
+  "peavinecreekoakgroveclackamas1": [
+   "peavinecreekoakgroveclackamas",
+   0,
+   4
+  ],
+  "rhododendroncreekclackamas1": [
+   "rhododendroncreekclackamas",
+   0,
+   4
+  ],
+  "roaringriverclackamas1": [
+   "roaringriverclackamas",
+   0,
+   12.6
+  ],
+  "shellrockcreekoakgroveclackamas1": [
+   "shellrockcreekoakgroveclackamas",
+   0,
+   7
+  ],
+  "southforkclackamasriverclackamas1": [
+   "southforkclackamasriverclackamas",
+   0,
+   9.1
+  ],
+  "southforkeaglecreekeagle1": [
+   "southforkeaglecreekeagle",
+   0,
+   6.1
+  ],
+  "southforkroaringriverroaring1": [
+   "southforkroaringriverroaring",
+   0,
+   3.3
+  ],
+  "squirrelcreekclackamas1": [
+   "squirrelcreekclackamas",
+   0,
+   3.3
+  ],
+  "stonecreekoakgroveclackamas1": [
+   "stonecreekoakgroveclackamas",
+   0,
+   3.4
+  ],
+  "troutcreekclackamas1": [
+   "troutcreekclackamas",
+   0,
+   3.4
+  ],
+  "washcreekfish1": [
+   "washcreekfish",
+   0,
+   4.7
+  ],
+  "bearcreekmiddlehood1": [
+   "bearcreekmiddlehood",
+   0,
+   3
+  ],
+  "clarkcreekeasthood1": [
+   "clarkcreekeasthood",
+   0,
+   4.2
+  ],
+  "coebranchclearbranch1": [
+   "coebranchclearbranch",
+   0,
+   3.4
+  ],
+  "coldspringcreekeasthood1": [
+   "coldspringcreekeasthood",
+   0,
+   5.6
+  ],
+  "dogrivereasthood1": [
+   "dogrivereasthood",
+   0,
+   8.5
+  ],
+  "eastforkhoodriverhood1": [
+   "eastforkhoodriverhood",
+   0,
+   28.7
+  ],
+  "evanscreekeasthood1": [
+   "evanscreekeasthood",
+   0,
+   9.5
+  ],
+  "meadowscreekeasthood1": [
+   "meadowscreekeasthood",
+   0,
+   3.4
+  ],
+  "middleforkfivemilecreekfivemile1": [
+   "middleforkfivemilecreekfivemile",
+   0,
+   7.1
+  ],
+  "middleforkhoodrivereasthood1": [
+   "middleforkhoodrivereasthood",
+   0,
+   9.4
+  ],
+  "northforkmillcreekmill1": [
+   "northforkmillcreekmill",
+   0,
+   13.4
+  ],
+  "polalliecreekeasthood1": [
+   "polalliecreekeasthood",
+   0,
+   3.8
+  ],
+  "tonycreekmiddlehood1": [
+   "tonycreekmiddlehood",
+   0,
+   8
+  ],
+  "westforknealcreekneal1": [
+   "westforknealcreekneal",
+   0,
+   9
+  ],
+  "campcreektablerock1": [
+   "campcreektablerock",
+   0,
+   3.5
+  ],
+  "canyoncreekmilk1": [
+   "canyoncreekmilk",
+   0,
+   9.2
+  ],
+  "deadhorsecanyoncreeknorthmolalla1": [
+   "deadhorsecanyoncreeknorthmolalla",
+   0,
+   8
+  ],
+  "gawleycreekmolalla1": [
+   "gawleycreekmolalla",
+   0,
+   6
+  ],
+  "lukenscreeknorthmolalla1": [
+   "lukenscreeknorthmolalla",
+   0,
+   8.1
+  ],
+  "tablerockforkmolalla1": [
+   "tablerockforkmolalla",
+   0,
+   12.7
+  ],
+  "aldercreeksandy1": [
+   "aldercreeksandy",
+   0,
+   3.9
+  ],
+  "bouldercreeksalmon1": [
+   "bouldercreeksalmon",
+   0,
+   5.4
+  ],
+  "bridalveilcreekcolumbia1": [
+   "bridalveilcreekcolumbia",
+   0,
+   0.1
+  ],
+  "bridalveilcreekcolumbia2": [
+   "bridalveilcreekcolumbia",
+   0.1,
+   4.4
+  ],
+  "campcreekzigzag1": [
+   "campcreekzigzag",
+   0,
+   8.4
+  ],
+  "castcreeklost1": [
+   "castcreeklost",
+   0,
+   3.1
+  ],
+  "cedarcreeksandy1": [
+   "cedarcreeksandy",
+   0,
+   1
+  ],
+  "cedarcreeksandy2": [
+   "cedarcreeksandy",
+   1,
+   14.4
+  ],
+  "cheeneycreeksalmon1": [
+   "cheeneycreeksalmon",
+   0,
+   4.7
+  ],
+  "clearcreeksandy1": [
+   "clearcreeksandy",
+   0,
+   7
+  ],
+  "clearforksandy1": [
+   "clearforksandy",
+   0,
+   4.7
+  ],
+  "drawcreeksalmon1": [
+   "drawcreeksalmon",
+   0,
+   3.3
+  ],
+  "henrycreekzigzag1": [
+   "henrycreekzigzag",
+   0,
+   3.1
+  ],
+  "linneycreekdraw1": [
+   "linneycreekdraw",
+   0,
+   3.9
+  ],
+  "lostcreeksandy1": [
+   "lostcreeksandy",
+   0,
+   9.2
+  ],
+  "mackhallcreeksouthsalmon1": [
+   "mackhallcreeksouthsalmon",
+   0,
+   2.9
+  ],
+  "mudcreeksalmon1": [
+   "mudcreeksalmon",
+   0,
+   5.1
+  ],
+  "muddyforksandy1": [
+   "muddyforksandy",
+   0,
+   4.2
+  ],
+  "salmonriversandy1": [
+   "salmonriversandy",
+   0,
+   14.2
+  ],
+  "salmonriversandy2": [
+   "salmonriversandy",
+   14.2,
+   33.7
+  ],
+  "southforksalmonriversalmon1": [
+   "southforksalmonriversalmon",
+   0,
+   4.5
+  ],
+  "stillcreekzigzag1": [
+   "stillcreekzigzag",
+   0,
+   15.8
+  ],
+  "windcreekcamp1": [
+   "windcreekcamp",
+   0,
+   3.8
+  ],
+  "zigzagriversandy1": [
+   "zigzagriversandy",
+   0,
+   12.5
+  ],
+  "badgercreektygh1": [
+   "badgercreektygh",
+   0,
+   23.1
+  ],
+  "barlowcreekwhite1": [
+   "barlowcreekwhite",
+   0,
+   6.2
+  ],
+  "bouldercreekwhite1": [
+   "bouldercreekwhite",
+   0,
+   10.9
+  ],
+  "clearcreekwhite1": [
+   "clearcreekwhite",
+   0,
+   8.4
+  ],
+  "clearcreekwhite2": [
+   "clearcreekwhite",
+   8.4,
+   10.1
+  ],
+  "clearcreekwhite3": [
+   "clearcreekwhite",
+   10.1,
+   12.2
+  ],
+  "gatecreekrock1": [
+   "gatecreekrock",
+   0,
+   12.8
+  ],
+  "ironcreekwhite1": [
+   "ironcreekwhite",
+   0,
+   4.4
+  ],
+  "jordancreektygh1": [
+   "jordancreektygh",
+   0,
+   14.5
+  ],
+  "littlebadgercreekbadger1": [
+   "littlebadgercreekbadger",
+   0,
+   6.5
+  ],
+  "rockcreekwhite1": [
+   "rockcreekwhite",
+   0,
+   13.4
+  ],
+  "southforkgatecreekgate1": [
+   "southforkgatecreekgate",
+   0,
+   3.3
+  ],
+  "souvacreekgate1": [
+   "souvacreekgate",
+   0,
+   5.4
+  ],
+  "threemilecreekwhite1": [
+   "threemilecreekwhite",
+   0,
+   19.3
+  ],
+  "tyghcreekwhite1": [
+   "tyghcreekwhite",
+   0,
+   17.5
   ]
  }
 }
